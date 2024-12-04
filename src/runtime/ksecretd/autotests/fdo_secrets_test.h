@@ -28,7 +28,6 @@ private Q_SLOTS:
     void createLockUnlockCollection();
     void items();
     void session();
-    void sessionWithShortDhSecret();
     void sessionWithShortClientPublicKey();
     void sessionWithMsbSetClientPublicKey();
     void attributes();

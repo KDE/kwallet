@@ -13,9 +13,11 @@
 #include <QHash>
 #include <QPointer>
 #include <QString>
-#include <QtCrypto>
 
 #include "kwalletdbuscontext.h"
+
+#include <botan/secmem.h>
+#include <botan/symkey.h>
 
 #define FDO_SECRETS_SERVICE_OBJECT "/org/freedesktop/secrets"
 #define FDO_ALIAS_PATH "/org/freedesktop/secrets/aliases/"
@@ -30,7 +32,7 @@ class FreedesktopSecret
 public:
     FreedesktopSecret() = default;
 
-    FreedesktopSecret(QDBusObjectPath iSession, const QCA::SecureArray &iValue, QString iMimeType)
+    FreedesktopSecret(QDBusObjectPath iSession, const Botan::secure_vector<uint8_t> &iValue, QString iMimeType)
         : session(std::move(iSession))
         , value(iValue)
         , mimeType(std::move(iMimeType))
@@ -41,8 +43,8 @@ public:
     friend const QDBusArgument &operator>>(const QDBusArgument &arg, FreedesktopSecret &secret);
 
     QDBusObjectPath session;
-    QCA::SecureArray parameters;
-    QCA::SecureArray value;
+    Botan::secure_vector<uint8_t> parameters;
+    Botan::secure_vector<uint8_t> value;
     QString mimeType;
 };
 
@@ -97,7 +99,6 @@ Q_DECLARE_METATYPE(FreedesktopSecret)
 Q_DECLARE_METATYPE(FreedesktopSecretMap)
 Q_DECLARE_METATYPE(PropertiesMap)
 Q_DECLARE_METATYPE(StrStrMap)
-Q_DECLARE_METATYPE(QCA::SecureArray)
 
 class KWalletFreedesktopSession;
 class KWalletFreedesktopSessionAlgorithm;
@@ -171,14 +172,11 @@ private Q_SLOTS:
 
 private:
     std::unique_ptr<KWalletFreedesktopSessionAlgorithm> createSessionAlgorithmPlain() const;
-    std::unique_ptr<KWalletFreedesktopSessionAlgorithm> createSessionAlgorithmDhAes(const QByteArray &clientKey) const;
+    std::unique_ptr<KWalletFreedesktopSessionAlgorithm> createSessionAlgorithmDhAes(const Botan::SymmetricKey &clientKey) const;
     QString createSession(std::unique_ptr<KWalletFreedesktopSessionAlgorithm> algorithm);
     QString defaultWalletName();
 
 private:
-    // must come first for the proper construction/destruction order
-    QCA::Initializer m_init;
-
     std::map<QString, std::unique_ptr<KWalletFreedesktopSession>> m_sessions;
     std::map<QString, std::unique_ptr<KWalletFreedesktopCollection>> m_collections;
     std::map<QString, std::unique_ptr<KWalletFreedesktopPrompt>> m_prompts;
@@ -217,10 +215,8 @@ QDataStream &operator>>(QDataStream &stream, QDBusObjectPath &value);
 const QDBusArgument &operator>>(const QDBusArgument &arg, PropertiesMap &value);
 QDBusArgument &operator<<(QDBusArgument &arg, const PropertiesMap &value);
 
-QDataStream &operator<<(QDataStream &stream, const QCA::SecureArray &value);
-QDataStream &operator>>(QDataStream &stream, QCA::SecureArray &value);
-QDBusArgument &operator<<(QDBusArgument &arg, const QCA::SecureArray &value);
-const QDBusArgument &operator>>(const QDBusArgument &arg, QCA::SecureArray &buf);
+QDBusArgument &operator<<(QDBusArgument &arg, const Botan::secure_vector<uint8_t> &value);
+const QDBusArgument &operator>>(const QDBusArgument &arg, Botan::secure_vector<uint8_t> &buf);
 
 void explicit_zero_mem(void *data, size_t size);
 

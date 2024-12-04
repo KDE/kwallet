@@ -11,7 +11,8 @@
 #include <QDBusContext>
 #include <QDBusObjectPath>
 #include <QDBusServiceWatcher>
-#include <QtCrypto>
+
+#include <botan/symkey.h>
 
 #define FDO_SECRETS_SESSION_PATH FDO_SECRETS_SERVICE_OBJECT "/session/"
 
@@ -74,18 +75,19 @@ public:
 class KWalletFreedesktopSessionAlgorithmDhAes : public KWalletFreedesktopSessionAlgorithm
 {
 public:
-    KWalletFreedesktopSessionAlgorithmDhAes(const QCA::PublicKey &publicKey, QCA::SymmetricKey symmetricKey);
+    KWalletFreedesktopSessionAlgorithmDhAes(const QByteArray &publicKey, const Botan::SymmetricKey &symmetricKey);
 
+    static Botan::secure_vector<uint8_t> normalizeUnsignedDhValue(std::span<const uint8_t> value);
     static QByteArray normalizeUnsignedDhValue(QByteArray value);
-    static QCA::BigInteger decodeUnsignedDhValue(const QByteArray &value);
+    static Botan::secure_vector<uint8_t> decodeUnsignedDhValue(const Botan::SymmetricKey &value);
 
     QByteArray negotiationOutput() const override;
     bool encrypt(FreedesktopSecret &secret) const override;
     bool decrypt(FreedesktopSecret &secret) const override;
 
 private:
-    QCA::PublicKey m_publicKey;
-    QCA::SymmetricKey m_symmetricKey;
+    QByteArray m_publicKey;
+    Botan::SymmetricKey m_symmetricKey;
 };
 
 #endif

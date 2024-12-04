@@ -6,8 +6,34 @@
 */
 #include "kwalletfreedesktopsession.h"
 
+#include "botan_helper.h"
+#include "ksecretd_debug.h"
 #include "kwalletfreedesktopsessionadaptor.h"
 #include <QDBusConnection>
+
+#include <botan/block_cipher.h>
+#include <botan/cipher_mode.h>
+#include <botan/filters.h>
+#include <botan/hex.h>
+#include <botan/pipe.h>
+#include <botan/system_rng.h>
+
+Botan::secure_vector<uint8_t> KWalletFreedesktopSessionAlgorithmDhAes::normalizeUnsignedDhValue(std::span<const uint8_t> value)
+{
+    // Secret Service uses unsigned 1024-bit DH public keys on the wire. Normalize to exactly 128 bytes to match.
+    if (value.size() < FDO_DH_PUBLIC_KEY_SIZE) {
+        QByteArray ba = botanToQba(value);
+        ba.prepend(FDO_DH_PUBLIC_KEY_SIZE - value.size(), '\0');
+        return Botan::secure_vector<uint8_t>(ba.cbegin(), ba.cend());
+    }
+    if (value.size() > FDO_DH_PUBLIC_KEY_SIZE) {
+        // Keep the 128 least-significant bytes.
+        QByteArray ba = botanToQba(value);
+        ba = ba.last(FDO_DH_PUBLIC_KEY_SIZE);
+        return Botan::secure_vector<uint8_t>(ba.cbegin(), ba.cend());
+    }
+    return Botan::secure_vector<uint8_t>(value.begin(), value.end());
+}
 
 QByteArray KWalletFreedesktopSessionAlgorithmDhAes::normalizeUnsignedDhValue(QByteArray value)
 {
@@ -22,13 +48,13 @@ QByteArray KWalletFreedesktopSessionAlgorithmDhAes::normalizeUnsignedDhValue(QBy
     return value;
 }
 
-QCA::BigInteger KWalletFreedesktopSessionAlgorithmDhAes::decodeUnsignedDhValue(const QByteArray &value)
+Botan::secure_vector<uint8_t> KWalletFreedesktopSessionAlgorithmDhAes::decodeUnsignedDhValue(const Botan::SymmetricKey &value)
 {
-    auto normalized = normalizeUnsignedDhValue(value);
+    auto normalized = normalizeUnsignedDhValue(botanToQba(value));
     if (!normalized.isEmpty() && (static_cast<unsigned char>(normalized.front()) & 0x80U)) {
         normalized.prepend('\0');
     }
-    return QCA::BigInteger(QCA::SecureArray(normalized));
+    return Botan::secure_vector<uint8_t>(normalized.cbegin(), normalized.cend());
 }
 
 KWalletFreedesktopSession::KWalletFreedesktopSession(KWalletFreedesktopService *service,
@@ -109,7 +135,7 @@ QByteArray KWalletFreedesktopSessionAlgorithmPlain::negotiationOutput() const
 
 bool KWalletFreedesktopSessionAlgorithmPlain::encrypt(FreedesktopSecret &secret) const
 {
-    secret.parameters = QByteArray();
+    secret.parameters = {};
     return true;
 }
 
@@ -118,48 +144,56 @@ bool KWalletFreedesktopSessionAlgorithmPlain::decrypt(FreedesktopSecret &) const
     return true;
 }
 
-KWalletFreedesktopSessionAlgorithmDhAes::KWalletFreedesktopSessionAlgorithmDhAes(const QCA::PublicKey &publicKey, QCA::SymmetricKey symmetricKey)
+KWalletFreedesktopSessionAlgorithmDhAes::KWalletFreedesktopSessionAlgorithmDhAes(const QByteArray &publicKey, const Botan::SymmetricKey &symmetricKey)
     : m_publicKey(publicKey)
-    , m_symmetricKey(std::move(symmetricKey))
+    , m_symmetricKey(symmetricKey)
 {
 }
 
 QByteArray KWalletFreedesktopSessionAlgorithmDhAes::negotiationOutput() const
 {
-    return normalizeUnsignedDhValue(m_publicKey.toDH().y().toArray().toByteArray());
+    return normalizeUnsignedDhValue(m_publicKey);
 }
 
 bool KWalletFreedesktopSessionAlgorithmDhAes::encrypt(FreedesktopSecret &secret) const
 {
-    auto initVector = QCA::InitializationVector(FDO_SECRETS_CIPHER_KEY_SIZE);
-    auto cipher = QCA::Cipher(QStringLiteral("aes128"), QCA::Cipher::CBC, QCA::Cipher::PKCS7, QCA::Encode, m_symmetricKey, initVector);
-    QCA::SecureArray result;
-    result.append(cipher.update(QCA::MemoryRegion(secret.value)));
-    if (cipher.ok()) {
-        result.append(cipher.final());
-        if (cipher.ok()) {
-            secret.value = std::move(result);
-            secret.parameters = initVector;
-            return true;
-        }
+    const Botan::InitializationVector iv(Botan::system_rng(), FDO_SECRETS_CIPHER_KEY_SIZE);
+    const auto cipher = Botan::get_cipher("AES-128/CBC/PKCS7", m_symmetricKey, iv, Botan::Cipher_Dir::Encryption);
+
+    if (!cipher) {
+        qCWarning(KSECRETD_LOG) << "Failed to create cipher for encrypting";
+        return false;
     }
-    return false;
+
+    Botan::Pipe pipe(cipher);
+
+    pipe.start_msg();
+    pipe.write(secret.value);
+    pipe.end_msg();
+
+    secret.value = pipe.read_all();
+    secret.parameters = iv.bits_of();
+
+    return true;
 }
 
 bool KWalletFreedesktopSessionAlgorithmDhAes::decrypt(FreedesktopSecret &secret) const
 {
-    auto cipher =
-        QCA::Cipher(QStringLiteral("aes128"), QCA::Cipher::CBC, QCA::Cipher::PKCS7, QCA::Decode, m_symmetricKey, QCA::InitializationVector(secret.parameters));
-    QCA::SecureArray result;
-    result.append(cipher.update(QCA::MemoryRegion(secret.value)));
-    if (cipher.ok()) {
-        result.append(cipher.final());
-        if (cipher.ok()) {
-            secret.value = std::move(result);
-            return true;
-        }
+    const Botan::InitializationVector iv(secret.parameters);
+    const auto cipher = Botan::get_cipher("AES-128/CBC/PKCS7", m_symmetricKey, iv, Botan::Cipher_Dir::Decryption);
+
+    if (!cipher) {
+        qCWarning(KSECRETD_LOG) << "Failed to create cipher for decrypting";
+        return false;
     }
-    return false;
+
+    Botan::Pipe pipe(cipher);
+
+    pipe.process_msg(secret.value);
+
+    secret.value = Botan::secure_vector<uint8_t>(pipe.read_all());
+
+    return true;
 }
 
 #include "moc_kwalletfreedesktopsession.cpp"

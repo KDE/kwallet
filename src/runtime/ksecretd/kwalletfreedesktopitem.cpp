@@ -6,6 +6,7 @@
 */
 #include "kwalletfreedesktopitem.h"
 
+#include "botan_helper.h"
 #include "ksecretd.h"
 #include "ksecretd_debug.h"
 #include "kwallet.h"
@@ -124,7 +125,7 @@ FreedesktopSecret KWalletFreedesktopItem::getSecret(const QDBusConnection &conne
     if (entryType == KWallet::Wallet::Password) {
         auto password = backend()->readPassword(fdoCollection()->walletHandle(), entryLocation.folder, entryLocation.key);
         auto bytes = password.toUtf8();
-        fdoSecret = FreedesktopSecret(session, bytes, mimeType);
+        fdoSecret = FreedesktopSecret(session, Botan::secure_vector<uint8_t>(bytes.cbegin(), bytes.cend()), mimeType);
         explicit_zero_mem(bytes.data(), bytes.size());
         explicit_zero_mem(password.data(), password.size() * sizeof(QChar));
     } else if (entryType == KWallet::Wallet::Map) {
@@ -136,11 +137,12 @@ FreedesktopSecret KWalletFreedesktopItem::getSecret(const QDBusConnection &conne
         for (auto it = map.constBegin(); it != map.constEnd(); it++) {
             obj.insert(it.key(), it.value());
         }
-        fdoSecret = FreedesktopSecret(session, QJsonDocument(obj).toJson(QJsonDocument::Compact), mimeType);
+        const auto json = QJsonDocument(obj).toJson(QJsonDocument::Compact);
+        fdoSecret = FreedesktopSecret(session, Botan::secure_vector<uint8_t>(json.cbegin(), json.cend()), mimeType);
         explicit_zero_mem(serializedMap.data(), serializedMap.size());
     } else {
         auto bytes = backend()->readEntry(fdoCollection()->walletHandle(), entryLocation.folder, entryLocation.key);
-        fdoSecret = FreedesktopSecret(session, bytes, mimeType);
+        fdoSecret = FreedesktopSecret(session, Botan::secure_vector<uint8_t>(bytes.cbegin(), bytes.cend()), mimeType);
         explicit_zero_mem(bytes.data(), bytes.size());
     }
 
@@ -178,7 +180,7 @@ void KWalletFreedesktopItem::SetSecret(const FreedesktopSecret &secret)
     }
 
     if (xdgSchema == QStringLiteral("org.kde.KWallet.Password") || secret.mimeType.startsWith(QStringLiteral("text/"))) {
-        auto bytes = decrypted.value.toByteArray();
+        QByteArray bytes = botanToQba(decrypted.value);
         if (!bytes.isValidUtf8()) {
             explicit_zero_mem(bytes.data(), bytes.size());
             sendErrorReply(QDBusError::ErrorType::InvalidArgs,
@@ -192,7 +194,7 @@ void KWalletFreedesktopItem::SetSecret(const FreedesktopSecret &secret)
         explicit_zero_mem(bytes.data(), bytes.size());
         explicit_zero_mem(str.data(), str.size() * sizeof(QChar));
     } else {
-        auto bytes = decrypted.value.toByteArray();
+        QByteArray bytes = botanToQba(decrypted.value);
         backend()->writeEntry(fdoCollection()->walletHandle(), entryLocation.folder, entryLocation.key, bytes, KWallet::Wallet::Stream);
     }
 }
