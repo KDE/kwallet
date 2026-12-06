@@ -1,0 +1,766 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kwalletd6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 00:51+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: ksecretd/knewwalletdialog.cpp:51
+#, kde-format
+msgid ""
+"<qt>KDE has requested to create a new wallet named '<b>%1</b>'. This is used "
+"to securely store sensitive data, such as account passwords. Choose the type "
+"of the new wallet below or click Cancel to deny the application's request.</"
+"qt>"
+msgstr ""
+"<qt>KDE '<b>%1</b>' nomli yangi hamyon yaratişni söradi. U hisob parollari "
+"kabi maxfiy maʼlumotlarni xavfsiz saqlaş uçun işlatiladi. Quyida yangi "
+"hamyon turini tanlang yoki ilova sörovini rad etiş uçun Bekor qiliş "
+"tugmasini bosing.</qt>"
+
+#: ksecretd/knewwalletdialog.cpp:115 ksecretd/knewwalletdialog.cpp:122
+#: ksecretd/kwalletwizard.cpp:151 ksecretd/kwalletwizard.cpp:157
+#, kde-format
+msgid ""
+"The GpgME library failed to initialize for the OpenPGP protocol. Please "
+"check your system's configuration then try again."
+msgstr ""
+"GpgME kutubxonasini OpenPGP protokoli uçun işga tuşirib bölmadi. Tizim "
+"konfiguratsiyasini tekşiring va qayta urinib köring."
+
+#: ksecretd/knewwalletdialog.cpp:176
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"No suitable GPG encryption keys were found. To create one, choose one of the "
+"following options:<list><item>Install Kleopatra and use it to create a new "
+"key. See these <link url='https://docs.kde.org/stable_kf6/en/kleopatra/"
+"kleopatra/functions-newkey.html'>instructions</link>.</item><item>Open a "
+"terminal and enter <command>gpg --full-gen-key</command>.</item><item>Go "
+"back and use Blowfish encryption instead, which only requires a password.</"
+"item></list>"
+msgstr ""
+"Mos keladigan GPG şifrlaş kalitlari topilmadi. Kalit yaratiş uçun quyidagi "
+"variantlardan birini tanlang:<list><item>Kleopatra dasturini örnating va "
+"undan yangi kalit yaratiş uçun foydalaning. Uşbu <link url='https://docs.kde."
+"org/stable_kf6/en/kleopatra/kleopatra/functions-newkey.html'>körsatmalarga</"
+"link> qarang.</item><item>Terminalni oçing va <command>gpg --full-gen-key</"
+"command> buyruğini kiriting.</item><item>Orqaga qayting va faqat parol talab "
+"qiladigan Blowfiş şifrlaşidan foydalaning.</item></list>"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ksecretd/knewwalletdialoggpg.ui:17
+#, kde-format
+msgid "Select the signing key from the list below:"
+msgstr "Quyidagi röyxatdan imzolaş kalitini tanlang:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ksecretd/knewwalletdialoggpg.ui:24
+#, kde-format
+msgid ""
+"<html><head/><body><p><span style=\" font-weight:600;\">Note:</span> this "
+"list shows only &quot;ultimate-level&quot; trusted keys</p></body></html>"
+msgstr ""
+"<html><head/><body><p><span style=\" font-weight:600;\">Eslatma:</span> bu "
+"röyxatda faqat &quot;eng yuqori darajadagi&quot; işonçli kalitlar "
+"körsatiladi</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QTableWidget, listCertificates)
+#: ksecretd/knewwalletdialoggpg.ui:59
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#. i18n: ectx: property (text), widget (QTableWidget, listCertificates)
+#: ksecretd/knewwalletdialoggpg.ui:64
+#, kde-format
+msgid "E-Mail"
+msgstr "Elektron poçta"
+
+#. i18n: ectx: property (text), widget (QTableWidget, listCertificates)
+#: ksecretd/knewwalletdialoggpg.ui:69
+#, kde-format
+msgid "Key-ID"
+msgstr "Kalit ID-si"
+
+#. i18n: ectx: property (text), widget (QPushButton, reloadCertificates)
+#: ksecretd/knewwalletdialoggpg.ui:77
+#, kde-format
+msgid "Refresh"
+msgstr "Yangilaş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, reloadCertificates)
+#: ksecretd/knewwalletdialoggpg.ui:80
+#, kde-format
+msgid "Refresh the list of GPG certificates."
+msgstr "GPG sertifikatlari röyxatini yangilaş."
+
+#. i18n: ectx: property (comment), widget (KTitleWidget, ktitlewidget)
+#: ksecretd/knewwalletdialogintro.ui:17 ksecretd/kwalletwizardpageintro.ui:17
+#, kde-format
+msgid "The KDE Wallet System"
+msgstr "KDE Hamyon tizimi"
+
+#. i18n: ectx: property (text), widget (QLabel, labelIntro)
+#: ksecretd/knewwalletdialogintro.ui:30
+#, no-c-format, kde-format
+msgid ""
+"<html><head/><body><p>The application '<span style=\" font-weight:600;\">%1</"
+"span>' has requested to open the KDE wallet. This is used to securely store "
+"sensitive data, such as account passwords. Choose the type of the new wallet "
+"below or click Cancel to deny the application's request.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>'<span style=\" font-weight:600;\">%1</span>' ilovasi "
+"KDE hamyonini oçişni söradi. U hisob parollari kabi maxfiy maʼlumotlarni "
+"xavfsiz saqlaş uçun işlatiladi. Quyida yangi hamyon turini tanlang yoki "
+"ilova sörovini rad etiş uçun Bekor qiliş tugmasini bosing.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioBlowfish)
+#. i18n: ectx: property (text), widget (QRadioButton, _radioBlowfish)
+#: ksecretd/knewwalletdialogintro.ui:66
+#: ksecretd/kwalletwizardpagepasswordgpg.ui:55
+#, kde-format
+msgid "Blowfish encryption"
+msgstr "Blowfish şifrlaşi"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: ksecretd/knewwalletdialogintro.ui:73
+#: ksecretd/kwalletwizardpagepasswordgpg.ui:62
+#, kde-format
+msgid ""
+"Password-protected, so it does not require the setup of encryption keys."
+msgstr ""
+"Parol bilan himoyalangan, şuning uçun şifrlaş kalitlarini sozlaşni talab "
+"qilmaydi."
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioGpg)
+#. i18n: ectx: property (text), widget (QRadioButton, _radioGpg)
+#: ksecretd/knewwalletdialogintro.ui:80
+#: ksecretd/kwalletwizardpagepasswordgpg.ui:72
+#, kde-format
+msgid "GPG encryption"
+msgstr "GPG şifrlaşi"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: ksecretd/knewwalletdialogintro.ui:90
+#, kde-format
+msgid "More secure, but requires the setup of GPG encryption keys."
+msgstr "Xavfsizroq, lekin GPG şifrlaş kalitlarini sozlaşni talab qiladi."
+
+#: ksecretd/ksecretd.cpp:334
+#, kde-format
+msgid ""
+"<qt>KDE has requested to open the wallet '<b>%1</b>'. Please enter the "
+"password for this wallet below.</qt>"
+msgstr ""
+"<qt>KDE '<b>%1</b>' hamyonini oçişni söradi. Iltimos, uşbu hamyon uçun "
+"parolni quyida kiriting.</qt>"
+
+#. i18n( "&Open" ), "wallet-open"));
+#: ksecretd/ksecretd.cpp:342 ksecretd/ksecretd.cpp:429
+#: ksecretd/ksecretd.cpp:573 ksecretd/ksecretd.cpp:596
+#: ksecretd/ksecretd.cpp:607 ksecretd/ksecretd.cpp:612
+#: ksecretd/ksecretd.cpp:899 ksecretd/main.cpp:279 ksecretd/main.cpp:281
+#, kde-format
+msgid "KDE Wallet Service"
+msgstr "KDE Qopçiq xizmati"
+
+#: ksecretd/ksecretd.cpp:356
+#, kde-format
+msgid "An application has requested to open a wallet (%1)."
+msgstr "Ilova hamyonni oçişni söradi (%1)."
+
+#: ksecretd/ksecretd.cpp:357
+#, kde-format
+msgctxt ""
+"Text of a button for switching to the (unnamed) application requesting a "
+"password"
+msgid "Switch there"
+msgstr "U yerga ötiş"
+
+#: ksecretd/ksecretd.cpp:373 ksecretd/ksecretd.cpp:439
+#, kde-format
+msgid ""
+"<qt>Error opening the wallet '<b>%1</b>'. Please try again.<br />(Error code "
+"%2: %3)</qt>"
+msgstr ""
+"<qt>'<b>%1</b>' hamyonini oçişda xato. Iltimos, qayta urinib köring.<br /"
+">(Xato kodi %2: %3)</qt>"
+
+#: ksecretd/ksecretd.cpp:420
+#, kde-format
+msgid ""
+"KDE has requested to open the wallet. This is used to store sensitive data "
+"in a secure fashion. Please enter a password to use with this wallet or "
+"click cancel to deny the application's request."
+msgstr ""
+"KDE hamyonni oçişni söradi. U maxfiy maʼlumotlarni xavfsiz tarzda saqlaş "
+"uçun işlatiladi. Uşbu hamyon bilan işlatiş uçun parolni kiriting yoki ilova "
+"sörovini rad etiş uçun bekor qiliş tugmasini bosing."
+
+#: ksecretd/ksecretd.cpp:425
+#, kde-format
+msgid ""
+"<qt>KDE has requested to create a new wallet named '<b>%1</b>'. Please "
+"choose a password for this wallet, or cancel to deny the application's "
+"request.</qt>"
+msgstr ""
+"<qt>KDE '<b>%1</b>' nomli yangi hamyon yaratişni söradi. Uşbu hamyon uçun "
+"parol tanlang yoki ilova sörovini rad etiş uçun bekor qiling.</qt>"
+
+#: ksecretd/ksecretd.cpp:572
+#, kde-format
+msgid ""
+"Unable to open wallet. The wallet must be opened in order to change the "
+"password."
+msgstr ""
+"Hamyonni oçib bölmadi. Parolni özgartiriş uçun hamyon oçiq bölişi kerak."
+
+#: ksecretd/ksecretd.cpp:588
+#, kde-format
+msgid ""
+"<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
+"<b>GPG</b> tools to change the passphrase associated to that key.</qt>"
+msgstr ""
+"<qt><b>%1</b> hamyoni <b>%2</b> GPG kaliti yordamida şifrlangan. Uşbu kalit "
+"bilan boğliq parol iborasini özgartiriş uçun <b>GPG</b> vositalaridan "
+"foydalaning.</qt>"
+
+#: ksecretd/ksecretd.cpp:595
+#, kde-format
+msgid "<qt>Please choose a new password for the wallet '<b>%1</b>'.</qt>"
+msgstr "<qt>'<b>%1</b>' hamyoni uçun yangi parol tanlang.</qt>"
+
+#: ksecretd/ksecretd.cpp:607
+#, kde-format
+msgid "Error re-encrypting the wallet. Password was not changed."
+msgstr "Hamyonni qayta şifrlaşda xato. Parol özgarmadi."
+
+#: ksecretd/ksecretd.cpp:612
+#, kde-format
+msgid "Error reopening the wallet. Data may be lost."
+msgstr "Hamyonni qayta oçişda xato. Maʼlumotlar yöqolişi mumkin."
+
+#: ksecretd/ksecretd.cpp:898
+#, kde-format
+msgid ""
+"There have been repeated failed attempts to gain access to a wallet. An "
+"application may be misbehaving."
+msgstr ""
+"Hamyonga kiriş uçun takroriy muvaffaqiyatsiz urinişlar böldi. Ilova notöğri "
+"işlayotgan bölişi mumkin."
+
+#: ksecretd/kwalletwizard.cpp:40
+#, kde-format
+msgid "KWallet"
+msgstr "KWallet"
+
+#: ksecretd/kwalletwizard.cpp:272
+#, kde-format
+msgid "<qt>Password is empty.  <b>(WARNING: Insecure)</b></qt>"
+msgstr "<qt>Parol böş.  <b>(OGOHLANTIRIŞ: Xavfsiz emas)</b></qt>"
+
+#: ksecretd/kwalletwizard.cpp:274
+#, kde-format
+msgid "Passwords match."
+msgstr "Parollar mos keladi."
+
+#: ksecretd/kwalletwizard.cpp:277
+#, kde-format
+msgid "Passwords do not match."
+msgstr "Parollar mos kelmaydi."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2_3)
+#: ksecretd/kwalletwizardpageexplanation.ui:17
+#, kde-format
+msgid ""
+"<html><head/><body><p>The KDE Wallet system stores your data in a <span "
+"style=\" font-style:italic;\">wallet</span> file on your local hard disk. "
+"The data is encrypted using your chosen method: the Blowfish algorithm with "
+"your password as the key, or GPG with an encryption key. When a wallet is "
+"opened, the wallet manager will launch and display an icon in the system "
+"tray. You can use this application to manage all of your wallets. It even "
+"permits you to drag-and-drop wallets and their contents, allowing you to "
+"easily copy a wallet to a remote system.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>KDE Hamyon tizimi maʼlumotlaringizni mahalliy qattiq "
+"diskingizdagi <span style=\" font-style:italic;\">hamyon</span> faylida "
+"saqlaydi. Maʼlumotlar siz tanlagan usul yordamida şifrlanadi: kalit sifatida "
+"parolingiz bilan Blowfish algoritmi yoki şifrlaş kaliti bilan GPG. Hamyon "
+"oçilganda, hamyon boşqaruvçisi işga tuşadi va tizim lotogida belgini "
+"körsatadi. Barça hamyonlaringizni boşqariş uçun uşbu ilovadan "
+"foydalanişingiz mumkin. U hatto hamyonlarni va ularning tarkibini sudrab "
+"taşlaş imkonini beradi, bu esa hamyonni masofaviy tizimga osonlik bilan "
+"nusxalaş imkonini beradi.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ksecretd/kwalletwizardpagegpgkey.ui:24
+#, kde-format
+msgid ""
+"<html><head/><body><p>The GPG-based wallet uses a GPG encryption key to "
+"securely encrypt data on disk. The key must be available when the wallet is "
+"decrypted or your wallet will not be accessible. For example, if you choose "
+"a SmartCard-based encryption key, you will be prompted to insert it and "
+"enter its associated PIN when attempting to open the wallet. <span style=\" "
+"font-weight:600;\">Note:</span> this list contains only &quot;ultimate-"
+"level&quot; trusted keys.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>GPG-ga asoslangan hamyon diskdagi maʼlumotlarni "
+"xavfsiz şifrlaş uçun GPG şifrlaş kalitidan foydalanadi. Hamyon şifrdan "
+"çiqarilganda kalit mavjud bölişi kerak, aks holda hamyoningizga kirib "
+"bölmaydi. Masalan, agar siz SmartCard-ga asoslangan şifrlaş kalitini "
+"tanlasangiz, hamyonni oçişga uringanda uni kiritişingiz va unga tegişli PIN "
+"kodni terişingiz söraladi. <span style=\" font-weight:600;\">Eslatma:</span> "
+"bu röyxatda faqat &quot;eng yuqori darajadagi&quot; işonçli kalitlar mavjud."
+"</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ksecretd/kwalletwizardpagegpgkey.ui:42
+#, kde-format
+msgid "Select GPG encryption key:"
+msgstr "GPG şifrlaş kalitini tanlang:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ksecretd/kwalletwizardpagegpgkey.ui:81
+#, kde-format
+msgid ""
+"Unable to locate at least one GPG encryption key. KDE Wallet needs a GPG "
+"encryption key to securely store passwords or other sensitive data on disk. "
+"If you still want to setup a GPG-based wallet, exit this wizard, create an "
+"encryption key and return to this wizard. Otherwise, you can return to the "
+"previous page and select Blowfish encryption, which does not require an "
+"encryption key."
+msgstr ""
+"Kamida bitta GPG şifrlaş kalitini topib bölmadi. KDE Hamyoniga parollarni "
+"yoki boşqa maxfiy maʼlumotlarni diskda xavfsiz saqlaş uçun GPG şifrlaş "
+"kaliti kerak. Agar siz hali ham GPG-ga asoslangan hamyonni sozlamoqçi "
+"bölsangiz, uşbu ustadan çiqing, şifrlaş kalitini yarating va uşbu ustaga "
+"qayting. Aks holda, oldingi sahifaga qaytişingiz va şifrlaş kalitini talab "
+"qilmaydigan Blowfish şifrlaşini tanlaşingiz mumkin."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: ksecretd/kwalletwizardpageintro.ui:30
+#, kde-format
+msgid ""
+"Welcome to KWallet, the KDE Wallet System. KWallet allows you to store your "
+"passwords and other sensitive information on disk in an encrypted file, "
+"preventing unauthorized access. This wizard will help you set up KWallet for "
+"the first time."
+msgstr ""
+"KDE Hamyon tizimi bölgan KWallet-ga xuş kelibsiz. KWallet parollaringizni va "
+"boşqa maxfiy maʼlumotlarni diskda şifrlangan faylda saqlaş imkonini beradi "
+"va ruxsatsiz kirişning oldini oladi. Uşbu usta KWallet-ni birinçi marta "
+"sozlaşga yordam beradi."
+
+#. i18n: ectx: property (text), widget (QRadioButton, _basic)
+#: ksecretd/kwalletwizardpageintro.ui:69
+#, kde-format
+msgid "&Basic setup (recommended)"
+msgstr "&Asosiy sozlaş (tavsiya etiladi)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, _advanced)
+#: ksecretd/kwalletwizardpageintro.ui:79
+#, kde-format
+msgid "&Advanced setup"
+msgstr "&Kengaytirilgan sozlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
+#: ksecretd/kwalletwizardpageoptions.ui:16
+#, kde-format
+msgid ""
+"KWallet lets you adjust the security of your personal data. While the "
+"default settings work for most users, you can modify them if needed. "
+"Additional adjustments can be made on the KWallet settings page."
+msgstr ""
+"KWallet şaxsiy maʼlumotlaringiz xavfsizligini sozlaş imkonini beradi. "
+"Standart sozlamalar köpçilik foydalanuvçilar uçun mos kelsa-da, zarur "
+"bölganda ularni özgartirişingiz mumkin. Qöşimça sozlaşlarni KWallet "
+"sozlamalari sahifasida amalga oşiriş mumkin."
+
+#. i18n: ectx: property (text), widget (QCheckBox, _closeIdle)
+#: ksecretd/kwalletwizardpageoptions.ui:48
+#, kde-format
+msgid "Automatically close idle wallets"
+msgstr "Faol bölmagan hamyonlarni avtomatik yopiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, _networkWallet)
+#: ksecretd/kwalletwizardpageoptions.ui:55
+#, kde-format
+msgid "Store network passwords and local passwords in separate wallet files"
+msgstr ""
+"Tarmoq parollari va mahalliy parollarni alohida hamyon fayllarida saqlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: ksecretd/kwalletwizardpagepassword.ui:16
+#, kde-format
+msgid ""
+"Various applications may request access to the KDE wallet to store "
+"passwords, web form data, or cookies. To allow this, enable the wallet and "
+"set a password. Note that the password <i>cannot</i> be recovered if lost "
+"and grants full access to all information stored in the wallet."
+msgstr ""
+"Turli ilovalar parollar, veb-forma maʼlumotlari yoki kukilarni saqlaş uçun "
+"KDE hamyoniga kirişni söraşi mumkin. Bunga ruxsat beriş uçun hamyonni yoqing "
+"va parol örnating. Eʼtibor bering, agar parol yöqolsa, uni tiklab "
+"<i>bölmaydi</i> va u hamyonda saqlangan barça maʼlumotlarga töliq kiriş "
+"huquqini beradi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, _useWallet)
+#: ksecretd/kwalletwizardpagepassword.ui:29
+#: ksecretd/kwalletwizardpagepasswordgpg.ui:30
+#, kde-format
+msgid "Use the KDE wallet to store sensitive information"
+msgstr "Maxfiy maʼlumotlarni saqlaş uçun KDE hamyonidan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
+#: ksecretd/kwalletwizardpagepassword.ui:88
+#: ksecretd/kwalletwizardpagepasswordgpg.ui:120
+#, kde-format
+msgid "Enter a new password:"
+msgstr "Yangi parolni kiriting:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2_3)
+#: ksecretd/kwalletwizardpagepassword.ui:104
+#: ksecretd/kwalletwizardpagepasswordgpg.ui:136
+#, kde-format
+msgid "Verify password:"
+msgstr "Parolni tasdiqlang:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: ksecretd/kwalletwizardpagepasswordgpg.ui:17
+#, kde-format
+msgid ""
+"<html><head/><body><p>Various applications may request access to the KDE "
+"wallet to store passwords, web form data, or cookies. To allow this, enable "
+"the wallet and choose an encryption method. </p><p>GPG encryption is more "
+"secure, but you must have at least one encryption key configured on your "
+"system.</p><p>If you choose the classic format, note that the password <span "
+"style=\" font-style:italic;\">cannot</span> be recovered if lost and grants "
+"full access to all information stored in the wallet.</p></body></html>"
+msgstr ""
+"<html><head/><body><p>Turli ilovalar parollar, veb-forma maʼlumotlari yoki "
+"kukilarni saqlaş uçun KDE hamyoniga kirişni söraşi mumkin. Bunga ruxsat "
+"beriş uçun hamyonni yoqing va şifrlaş usulini tanlang. </p><p>GPG şifrlaşi "
+"xavfsizroq, ammo tizimingizda kamida bitta şifrlaş kaliti sozlangan bölişi "
+"kerak.</p><p>Agar siz klassik formatni tanlasangiz, eʼtibor bering, parol "
+"yöqolsa uni tiklab <span style=\" font-style:italic;\">bölmaydi</span> va u "
+"hamyonda saqlangan barça maʼlumotlarga töliq kiriş huquqini beradi.</p></"
+"body></html>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, _groupBox)
+#: ksecretd/kwalletwizardpagepasswordgpg.ui:46
+#, kde-format
+msgid "Encryption type"
+msgstr "Şifrlaş turi"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: ksecretd/kwalletwizardpagepasswordgpg.ui:82
+#, kde-format
+msgid "More secure but requires the setup of GPG encryption keys."
+msgstr "Xavfsizroq, lekin GPG şifrlaş kalitlarini sozlaşni talab qiladi."
+
+#: ksecretd/main.cpp:283
+#, kde-format
+msgid "(C) 2002-2025, The KDE Developers"
+msgstr "(C) 2002-2025, KDE dasturçilari"
+
+#: ksecretd/main.cpp:284
+#, kde-format
+msgid "Valentin Rusu"
+msgstr "Valentin Rusu"
+
+#: ksecretd/main.cpp:284
+#, kde-format
+msgid "Former Maintainer, GPG backend support"
+msgstr "Sobiq taʼminlovçi, GPG bekend qöllab-quvvatlovi"
+
+#: ksecretd/main.cpp:285
+#, kde-format
+msgid "Michael Leupold"
+msgstr "Maykl Lyupold"
+
+#: ksecretd/main.cpp:285
+#, kde-format
+msgid "Former Maintainer"
+msgstr "Oldingi taʼminotçi"
+
+#: ksecretd/main.cpp:286
+#, kde-format
+msgid "George Staikos"
+msgstr "(C) 2004, Jorj Staykos (George Staikos)"
+
+#: ksecretd/main.cpp:286
+#, kde-format
+msgid "Former maintainer"
+msgstr "Oldingi taʼminotçi"
+
+#: ksecretd/main.cpp:287
+#, kde-format
+msgid "Thiago Maceira"
+msgstr "Thiago Maceira"
+
+#: ksecretd/main.cpp:287
+#, kde-format
+msgid "D-Bus Interface"
+msgstr "D-Bus interfeysi"
+
+#: kwalletbackend/backendpersisthandler.cpp:395
+#, kde-format
+msgid ""
+"<qt>Error when attempting to initialize OpenPGP while attempting to save the "
+"wallet <b>%1</b>. Error code is <b>%2</b>. Please fix your system "
+"configuration, then try again.</qt>"
+msgstr ""
+"<qt><b>%1</b> hamyonini saqlaşga uriniş paytida OpenPGP-ni işga tuşirişda "
+"xato yuz berdi. Xato kodi: <b>%2</b>. Tizim konfiguratsiyasini tuzating va "
+"qayta urinib köring.</qt>"
+
+#: kwalletbackend/backendpersisthandler.cpp:407
+#, kde-format
+msgid ""
+"<qt>Error when attempting to initialize OpenPGP while attempting to save the "
+"wallet <b>%1</b>. Please fix your system configuration, then try again.</qt>"
+msgstr ""
+"<qt><b>%1</b> hamyonini saqlaşga uriniş paytida OpenPGP-ni işga tuşirişda "
+"xato yuz berdi. Tizim konfiguratsiyasini tuzating va qayta urinib köring.</"
+"qt>"
+
+#: kwalletbackend/backendpersisthandler.cpp:461
+#, kde-format
+msgid ""
+"<qt>Encryption error while attempting to save the wallet <b>%1</b>. Error "
+"code is <b>%2 (%3)</b>. Please fix your system configuration, then try "
+"again. This error may occur if you are not using a full trust GPG key. "
+"Please ensure you have the secret key for the key you are using.</qt>"
+msgstr ""
+"<qt><b>%1</b> hamyonini saqlaşga urinişda şifrlaş xatosi. Xato kodi: <b>%2 "
+"(%3)</b>. Tizim konfiguratsiyasini tuzating va qayta urinib köring. Bu xato "
+"töliq işonçli GPG kalitidan foydalanmayotgan bölsangiz yuz berişi mumkin. "
+"Foydalanayotgan kalitingiz uçun maxfiy kalitingiz borligiga işonç hosil "
+"qiling.</qt>"
+
+#: kwalletbackend/backendpersisthandler.cpp:478
+#, kde-format
+msgid ""
+"<qt>File handling error while attempting to save the wallet <b>%1</b>. Error "
+"was <b>%2</b>. Please fix your system configuration, then try again.</qt>"
+msgstr ""
+"<qt><b>%1</b> hamyonini saqlaşga urinişda fayl bilan işlaş xatosi. Xato: <b>"
+"%2</b>. Tizim konfiguratsiyasini tuzating va qayta urinib köring.</qt>"
+
+#: kwalletbackend/backendpersisthandler.cpp:500
+#, kde-format
+msgid ""
+"<qt>Error when attempting to initialize OpenPGP while attempting to open the "
+"wallet <b>%1</b>. Error code is <b>%2</b>. Please fix your system "
+"configuration, then try again.</qt>"
+msgstr ""
+"<qt><b>%1</b> hamyonini oçişga uriniş paytida OpenPGP-ni işga tuşirişda xato "
+"yuz berdi. Xato kodi: <b>%2</b>. Tizim konfiguratsiyasini tuzating va qayta "
+"urinib köring.</qt>"
+
+#: kwalletbackend/backendpersisthandler.cpp:522
+#, kde-format
+msgid ""
+"<qt>Error when attempting to initialize OpenPGP while attempting to open the "
+"wallet <b>%1</b>. Please fix your system configuration, then try again.</qt>"
+msgstr ""
+"<qt><b>%1</b> hamyonini oçişga uriniş paytida OpenPGP-ni işga tuşirişda xato "
+"yuz berdi. Tizim konfiguratsiyasini tuzating va qayta urinib köring.</qt>"
+
+#: kwalletbackend/backendpersisthandler.cpp:535
+#, kde-format
+msgid "Retry"
+msgstr "Qayta uriniş"
+
+#: kwalletbackend/backendpersisthandler.cpp:540
+#, kde-format
+msgid ""
+"<qt>Error when attempting to decrypt the wallet <b>%1</b> using GPG. If "
+"you're using a SmartCard, please ensure it's inserted then try again."
+"<br><br>GPG error was <b>%2</b></qt>"
+msgstr ""
+"<qt>GPG yordamida <b>%1</b> hamyonini şifrdan çiqarişga urinişda xato yuz "
+"berdi. Agar SmartCard işlatayotgan bölsangiz, u kiritilganligiga işonç hosil "
+"qiling va qayta urinib köring.<br><br>GPG xatosi: <b>%2</b></qt>"
+
+#: kwalletbackend/backendpersisthandler.cpp:544
+#, kde-format
+msgid "kwalletd GPG backend"
+msgstr "kwalletd GPG bekendi"
+
+#: kwalletbackend/backendpersisthandler.cpp:590
+#, kde-format
+msgid ""
+"<qt>Error when attempting to open the wallet <b>%1</b>. The wallet was "
+"encrypted using the GPG Key ID <b>%2</b> but this key was not found on your "
+"system.</qt>"
+msgstr ""
+"<qt><b>%1</b> hamyonini oçişga urinişda xato. Hamyon <b>%2</b> GPG kalit ID-"
+"si yordamida şifrlangan, ammo bu kalit tizimingizda topilmadi.</qt>"
+
+#: kwalletbackend/kwalletbackend.cc:286
+#, kde-format
+msgid "Already open."
+msgstr "Allaqaçon oçiq."
+
+#: kwalletbackend/kwalletbackend.cc:288
+#, kde-format
+msgid "Error opening file."
+msgstr "Faylni oçişda xato yuz berdi."
+
+#: kwalletbackend/kwalletbackend.cc:290
+#, kde-format
+msgid "Not a wallet file."
+msgstr "Hamyon fayli emas."
+
+#: kwalletbackend/kwalletbackend.cc:292
+#, kde-format
+msgid "Unsupported file format revision."
+msgstr "Qöllab-quvvatlanmaydigan fayl formati versiyasi."
+
+#: kwalletbackend/kwalletbackend.cc:296
+#, kde-format
+msgid "Unknown encryption scheme."
+msgstr "Nomaʼlum şifrlaş sxemasi."
+
+#: kwalletbackend/kwalletbackend.cc:298
+#, kde-format
+msgid "Corrupt file?"
+msgstr "Fayl buzuqmi?"
+
+#: kwalletbackend/kwalletbackend.cc:300
+#, kde-format
+msgid "Error validating wallet integrity. Possibly corrupted."
+msgstr "Hamyon butunligini tekşirişda xato. Ehtimol buzilgan."
+
+#: kwalletbackend/kwalletbackend.cc:304
+#, kde-format
+msgid "Read error - possibly incorrect password."
+msgstr "Öqiş xatosi — ehtimol parol notöğri."
+
+#: kwalletbackend/kwalletbackend.cc:306
+#, kde-format
+msgid "Decryption error."
+msgstr "Şifrdan çiqariş xatosi."
+
+#: kwalletbackend/kwalletbackend.cc:486
+#, kde-format
+msgid ""
+"Failed to sync wallet <b>%1</b> to disk. Error codes are:\n"
+"RC <b>%2</b>\n"
+"SF <b>%3</b>. Please file a BUG report using this information to bugs.kde.org"
+msgstr ""
+"<b>%1</b> hamyonini disk bilan sinxronlab bölmadi. Xato kodlari:\n"
+"RC <b>%2</b>\n"
+"SF <b>%3</b>. Iltimos, uşbu maʼlumotlardan foydalanib bugs.kde.org saytiga "
+"xato haqida hisobot yuboring"
+
+#: kwalletd/kwalletd.cpp:103
+#, kde-format
+msgid "Migrating the wallet \"%1\". Please provide the password to unlock."
+msgstr "\"%1\" hamyoni köçirilmoqda. Qulfdan çiqariş uçun parolni kiriting."
+
+#: kwalletd/main.cpp:31
+#, kde-format
+msgid "kwalletd"
+msgstr "kwalletd"
+
+#: kwalletd/main.cpp:33
+#, kde-format
+msgid "A KWallet compatibility service, wrapping upon Secret Service"
+msgstr "Secret Service ustiga qurilgan KWallet moslik xizmati"
+
+#: kwalletd/main.cpp:35
+#, kde-format
+msgid "(C) 2025, The KDE Developers"
+msgstr "(C) 2025, KDE dasturçilari"
+
+#: kwalletd/main.cpp:37
+#, kde-format
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: kwalletd/main.cpp:37
+#, kde-format
+msgid "Author"
+msgstr "Muallif"
+
+#: kwalletd/secretserviceclient.cpp:262
+#, kde-format
+msgid "Item not found"
+msgstr "Element topilmadi"
+
+#: kwalletd/secretserviceclient.cpp:282
+#, kde-format
+msgid "Could not connect to Secret Service"
+msgstr "Secret Service bilan boğlanib bölmadi"
+
+#: kwalletd/secretserviceclient.cpp:482
+#, kde-format
+msgid "Unable to unlock collectionName %1"
+msgstr "%1 töplam nomini qulfdan çiqarib bölmadi"
+
+#: kwalletd/secretserviceclient.cpp:575
+#, kde-format
+msgid "No collections"
+msgstr "Töplamlar yöq"
+
+#: kwalletd/secretserviceclient.cpp:612 kwalletd/secretserviceclient.cpp:659
+#: kwalletd/secretserviceclient.cpp:762
+#, kde-format
+msgid "No entries"
+msgstr "Yozuvlar yöq"
+
+#: kwalletd/secretserviceclient.cpp:677
+#, kde-format
+msgid "Entry not found, key: %1, folder: %2"
+msgstr "Yozuv topilmadi, kalit: %1, jild: %2"
+
+#: kwalletd/secretserviceclient.cpp:786
+#, kde-format
+msgid "Unable to unlock item"
+msgstr "Elementni qulfdan çiqarib bölmadi"
+
+#: kwalletd/secretserviceclient.cpp:829 kwalletd/secretserviceclient.cpp:947
+#, kde-format
+msgid "Entry to rename not found"
+msgstr "Nomini özgartiriş uçun yozuv topilmadi"
+
+#: kwalletd/secretserviceclient.cpp:836
+#, kde-format
+msgid "Entry named %1 in folder %2 and wallet %3 already exists."
+msgstr "%3 hamyonining %2 jildida %1 nomli yozuv allaqaçon mavjud."
+
+#: kwalletd/secretserviceclient.cpp:851 kwalletd/secretserviceclient.cpp:866
+#, kde-format
+msgid "Entry to rename incomplete"
+msgstr "Nomini özgartiriş uçun yozuv töliq emas"
+
+#: kwalletd/secretserviceclient.cpp:911
+#, kde-format
+msgid "Failed to create SecretValue"
+msgstr "SecretValue yaratib bölmadi"
