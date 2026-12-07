@@ -12,7 +12,7 @@ msgstr ""
 "Project-Id-Version: kwalletd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-05 00:51+0000\n"
-"PO-Revision-Date: 2026-02-25 16:16+0200\n"
+"PO-Revision-Date: 2026-11-06 19:35+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -33,12 +33,7 @@ msgid "Your emails"
 msgstr "translator@legisign.org,karvonen.jorma@gmail.com,lasse.liehu@gmail.com"
 
 #: ksecretd/knewwalletdialog.cpp:51
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt>KDE has requested to create a new wallet named '<b>%1</b>'. This is "
-#| "used to store sensitive data in a secure fashion. Please choose the new "
-#| "wallet's type below or click cancel to deny the application's request.</"
-#| "qt>"
+#, kde-format
 msgid ""
 "<qt>KDE has requested to create a new wallet named '<b>%1</b>'. This is used "
 "to securely store sensitive data, such as account passwords. Choose the type "
@@ -46,8 +41,9 @@ msgid ""
 "qt>"
 msgstr ""
 "<qt>KDE pyytää luoda uuden lompakon nimeltä ”<b>%1</b>”. Sitä käytetään "
-"tallentamaan arkaluonteinen tieto turvallisesti. Valitse uuden lompakon "
-"tyyppi alta tai torju sovelluksen pyyntö painamalla Peru.</qt>"
+"tallettamaan turvatusti arkaluonteista tietoa kuten tilien salasanoja."
+"Valitse uuden lompakon tyyppi alta tai hylkää sovelluksen pyyntö painamalla "
+"Peru.</qt>"
 
 #: ksecretd/knewwalletdialog.cpp:115 ksecretd/knewwalletdialog.cpp:122
 #: ksecretd/kwalletwizard.cpp:151 ksecretd/kwalletwizard.cpp:157
@@ -71,20 +67,22 @@ msgid ""
 "back and use Blowfish encryption instead, which only requires a password.</"
 "item></list>"
 msgstr ""
+"Sopivia GPG-salausavaimia ei löytynyt. Voit käyttää yhtä seuraavista "
+"tavoista:<list><item>Asenna Kleopatra ja luo uusi avain sillä. Ks. näitä "
+"<link url='https://docs.kde.org/stable_kf6/en/kleopatra/kleopatra/functions-"
+"newkey.html'>ohjeita</link>.</item><item>Avaa pääte ja kirjoita <command>gpg "
+"--full-gen-key</command>.</item><item>Palaa ja käytä sen sijaan Blowfish-"
+"salausta, joka vaatii vain salasanan.</item></list>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ksecretd/knewwalletdialoggpg.ui:17
-#, fuzzy, kde-format
-#| msgid "Please select the signing key from the list below:"
+#, kde-format
 msgid "Select the signing key from the list below:"
 msgstr "Valitse allekirjoitusavain alla olevasta luettelosta:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ksecretd/knewwalletdialoggpg.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><span style=\" font-weight:600;\">NOTE:</span> this "
-#| "list shows only &quot;ultimate-level&quot; trusted keys</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p><span style=\" font-weight:600;\">Note:</span> this "
 "list shows only &quot;ultimate-level&quot; trusted keys</p></body></html>"
@@ -115,13 +113,13 @@ msgstr "Avaintunniste"
 #: ksecretd/knewwalletdialoggpg.ui:77
 #, kde-format
 msgid "Refresh"
-msgstr ""
+msgstr "Virkistä"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, reloadCertificates)
 #: ksecretd/knewwalletdialoggpg.ui:80
 #, kde-format
 msgid "Refresh the list of GPG certificates."
-msgstr ""
+msgstr "Virkistä GPG-varmenteiden luettelo."
 
 #. i18n: ectx: property (comment), widget (KTitleWidget, ktitlewidget)
 #: ksecretd/knewwalletdialogintro.ui:17 ksecretd/kwalletwizardpageintro.ui:17
@@ -131,12 +129,7 @@ msgstr "KDE-lompakkojärjestelmä"
 
 #. i18n: ectx: property (text), widget (QLabel, labelIntro)
 #: ksecretd/knewwalletdialogintro.ui:30
-#, fuzzy, no-c-format, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The application '<span style=\" font-weight:600;\">"
-#| "%1</span>' has requested to open the KDE wallet. This is used to store "
-#| "sensitive data in a secure fashion. Please choose the new wallet's type "
-#| "below or click cancel to deny the application's request.</p></body></html>"
+#, no-c-format, kde-format
 msgid ""
 "<html><head/><body><p>The application '<span style=\" font-weight:600;\">%1</"
 "span>' has requested to open the KDE wallet. This is used to securely store "
@@ -144,18 +137,17 @@ msgid ""
 "below or click Cancel to deny the application's request.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>”<span style=\" font-weight:600;\">%1</span>” pyytää "
-"avata KDE:n lompakon. Sitä käytetään tallentamaan arkaluonteinen tieto "
-"turvallisesti. Valitse uuden lompakon tyyppi alta tai torju sovelluksen "
-"pyyntö painamalla Peru.</p></body></html>"
+"avata KDE:n lompakon. Sitä käytetään tallentamaan arkaluonteinen tieto kuten "
+"tilien salasanat turvatusti. Valitse uuden lompakon tyyppi alta tai torju "
+"sovelluksen pyyntö painamalla Peru.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioBlowfish)
 #. i18n: ectx: property (text), widget (QRadioButton, _radioBlowfish)
 #: ksecretd/knewwalletdialogintro.ui:66
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:55
-#, fuzzy, kde-format
-#| msgid "Classic, blowfish encrypted file"
+#, kde-format
 msgid "Blowfish encryption"
-msgstr "Perinteinen, Blowfish-salattu tiedosto"
+msgstr "Blowfish-salaus"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/knewwalletdialogintro.ui:73
@@ -163,7 +155,7 @@ msgstr "Perinteinen, Blowfish-salattu tiedosto"
 #, kde-format
 msgid ""
 "Password-protected, so it does not require the setup of encryption keys."
-msgstr ""
+msgstr "Salasanasuojattu, joten ei vaati salausavainten asettamista."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioGpg)
 #. i18n: ectx: property (text), widget (QRadioButton, _radioGpg)
@@ -171,13 +163,13 @@ msgstr ""
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:72
 #, kde-format
 msgid "GPG encryption"
-msgstr ""
+msgstr "GPG-salaus"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/knewwalletdialogintro.ui:90
 #, kde-format
 msgid "More secure, but requires the setup of GPG encryption keys."
-msgstr ""
+msgstr "Turvallisempi, mutta vaatii GPG-salausavainten asettamisen."
 
 #: ksecretd/ksecretd.cpp:334
 #, kde-format
@@ -247,17 +239,13 @@ msgstr ""
 "oltava auki."
 
 #: ksecretd/ksecretd.cpp:588
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
-#| "<b>GPG</b> tools (such as <b>kleopatra</b>) to change the passphrase "
-#| "associated to that key.</qt>"
+#, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
 "<b>GPG</b> tools to change the passphrase associated to that key.</qt>"
 msgstr ""
 "<qt>Lompakko <b>%1</b> on salattu GPG-avaimella <b>%2</b>. Vaihda avaimeen "
-"kytketty salasana <b>GPG</b>-työkalulla (kuten <b>kleopatra</b>).</qt>"
+"kytketty salasana <b>GPG</b>-työkaluilla.</qt>"
 
 #: ksecretd/ksecretd.cpp:595
 #, kde-format
@@ -305,17 +293,7 @@ msgstr "Salasanat eivät täsmää."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_3)
 #: ksecretd/kwalletwizardpageexplanation.ui:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The KDE Wallet system stores your data in a <span "
-#| "style=\" font-style:italic;\">wallet</span> file on your local hard disk. "
-#| "The data is only written in the encrypted form of your choice - blowfish "
-#| "algorithm with your password as the key or using a GPG encryption key. "
-#| "When a wallet is opened, the wallet manager application will launch and "
-#| "display an icon in the system tray. You can use this application to "
-#| "manage all of your wallets. It even permits you to drag wallets and "
-#| "wallet contents, allowing you to easily copy a wallet to a remote system."
-#| "</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>The KDE Wallet system stores your data in a <span "
 "style=\" font-style:italic;\">wallet</span> file on your local hard disk. "
@@ -326,26 +304,19 @@ msgid ""
 "permits you to drag-and-drop wallets and their contents, allowing you to "
 "easily copy a wallet to a remote system.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>KDE:n lompakkojärjestelmä tallentaa tietosi <span "
-"style=\" font-style:italic;\">lompakkotiedostoon</span> paikallisella "
-"kiintolevyllä. Tieto kirjoitetaan salattuna valitsemallasi tavalla: joko "
-"Blowfish-algoritmilla käyttäen salasanaasi avaimena tai käyttäen GPG-"
-"salausavainta. Kun lompakko on auki, lompakonhallintasovellus käynnistyy ja "
-"näyttää ilmoitusalueella kuvakkeen. Voit hallita kaikkia lompakkojasi tällä "
-"sovelluksella. Voit myös vetää hiirellä lompakkoja ja lompakkojen sisältöjä, "
-"joten lompakon kopiointi toiselle koneelle on helppoa.</p></body></html>"
+"<html><head/><body><p>KDE:n lompakkojärjestelmä tallentaa tietosi "
+"paikallisen kiintolevyn <span style=\" font-style:italic;"
+"\">lompakkotiedostoon</span>. Tieto kirjoitetaan salatusti valitsemallasi "
+"tavalla: joko Blowfish-algoritmilla käyttäen salasanaasi avaimena tai GPG-"
+"salausavaimella. Kun lompakko avataan, lompakonhallinta käynnistyy ja "
+"näyttää ilmoitusalueella kuvakkeen. Tällä sovelluksella voi hallita kaikkia "
+"lompakkoja. Se sallii myös lompakkojen ja niiden sisällön vetämisen ja "
+"pudotuksen, joten lompakko on helppo kopioida etäjärjestelmään.</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ksecretd/kwalletwizardpagegpgkey.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The GPG-based wallet use a GPG encryption key to "
-#| "securely encrypt data on disk. The key must be available when decrypting "
-#| "is needed or your wallet will not be accessible. For example, if you "
-#| "choose a SmartCard-based encryption key, the GPG system will prompt you "
-#| "to enter it and its associated PIN when attempting to open the wallet. "
-#| "<span style=\" font-weight:600;\">NOTE:</span> this list contains only "
-#| "&quot;ultimate-level&quot; trusted keys.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>The GPG-based wallet uses a GPG encryption key to "
 "securely encrypt data on disk. The key must be available when the wallet is "
@@ -355,31 +326,23 @@ msgid ""
 "font-weight:600;\">Note:</span> this list contains only &quot;ultimate-"
 "level&quot; trusted keys.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>GPG:hen perustuva lompakko salaa tiedot turvallisesti "
-"levylle GPG-salauksella. Avaimen on oltava käytettävissä salausta "
-"purettaessa tai lompakon sisältöön ei pääse käsiksi. Jos esimerkiksi "
-"valitset SmartCard-pohjaisen salausavaimen, GPG-järjestelmä pyytää antamaan "
-"sen sekä sen PIN-koodin lompakkoa avattaessa. <span style=\" font-weight:600;"
+"<html><head/><body><p>GPG-pohjainen lompakko käyttää tiedon turvattuun "
+"salaamiseen GPG-salausavainta. Avaimen on oltava käytettävissä salausta "
+"purettaessa, tai lompakon sisältöön ei pääse käsiksi. Jos esimerkiksi "
+"valitset SmartCard-pohjaisen salausavaimen, sinua pyydetään antamaan se ja "
+"siihen liittyvä PIN lompakkoa avattaessa. <span style=\" font-weight:600;"
 "\">HUOM!</span> luettelossa ovat vain ”ultimate-level”-tasoisesti luotetut "
 "avaimet.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ksecretd/kwalletwizardpagegpgkey.ui:42
-#, fuzzy, kde-format
-#| msgid "Select encryption GPG key:"
+#, kde-format
 msgid "Select GPG encryption key:"
 msgstr "Valitse GPG-salausavain:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ksecretd/kwalletwizardpagegpgkey.ui:81
-#, fuzzy, kde-format
-#| msgid ""
-#| "Unable to locate at least one <b>encrypting GPG key</b>. KDE Wallet needs "
-#| "such <b>encrypting key</b> to securely store passwords or other sensitive "
-#| "data on disk. If you still want to setup a GPG-based wallet, then cancel "
-#| "this wizard, set-up an <b>encrypting GPG key</b>, then retry this "
-#| "assistant. Otherwise, you may still click back, then choose a classic, "
-#| "blowfish encrypted file format on the previous page."
+#, kde-format
 msgid ""
 "Unable to locate at least one GPG encryption key. KDE Wallet needs a GPG "
 "encryption key to securely store passwords or other sensitive data on disk. "
@@ -388,30 +351,25 @@ msgid ""
 "previous page and select Blowfish encryption, which does not require an "
 "encryption key."
 msgstr ""
-"Yhtään <b>GPG-salausavainta</b> ei löytynyt. Tallentaakseen salasanat ja "
-"muut arkaluontoiset tiedot levylle KDE:n lompakko vaatii <b>salausavaimen</"
-"b>. Jos yhä haluat käyttää GPG:hen perustuvaa lompakkoa, poistu toiminnosta, "
-"luo uusi <b>GPG-salausavain</b> ja yritä uudelleen. Muussa tapauksessa palaa "
-"edelliselle sivulle ja valitse perinteinen Blowfish-salattu tiedostomuoto."
+"GPG-salausavaimia ei löytynyt. Tallettaakseen salasanat ja muun "
+"arkaluontoisen tiedon KDE:n lompakko vaatii GPG-salausavaimen. Jos yhä "
+"haluat käyttää GPG-pohjaista lompakkoa, poistu opastetusta toiminnosta, luo "
+"uusi salausavain ja aloita alusta. Muussa tapauksessa palaa edelliselle "
+"sivulle ja valitse Blowfish-salaus, joka ei vaadi salausavainta."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: ksecretd/kwalletwizardpageintro.ui:30
-#, fuzzy, kde-format
-#| msgid ""
-#| "Welcome to KWallet, the KDE Wallet System.  KWallet allows you to store "
-#| "your passwords and other personal information on disk in an encrypted "
-#| "file, preventing others from viewing the information.  This wizard will "
-#| "tell you about KWallet and help you configure it for the first time."
+#, kde-format
 msgid ""
 "Welcome to KWallet, the KDE Wallet System. KWallet allows you to store your "
 "passwords and other sensitive information on disk in an encrypted file, "
 "preventing unauthorized access. This wizard will help you set up KWallet for "
 "the first time."
 msgstr ""
-"Tervetuloa KWalletiin, KDE:n lompakkojärjestelmään. KWallet antaa sinun "
-"tallentaa salasanasi ja muut yksityiset tiedot levylle salattuun tiedostoon, "
-"mikä estää muita pääsemästä niihin käsiksi. Tämä opastettu toiminto kertoo "
-"sinulle KWalletista ja auttaa määrittämään sen ensi kertaa varten."
+"Tervetuloa KWalletiin, KDE:n lompakkojärjestelmään. KWalletilla voi "
+"tallettaa salasanat ja muut yksityiset tiedot salattuun tiedostoon, mikä "
+"estää niiden luvattoman käytön. Tämä opastettu toiminto auttaa asettamaan "
+"KWalletin ensi kertaa."
 
 #. i18n: ectx: property (text), widget (QRadioButton, _basic)
 #: ksecretd/kwalletwizardpageintro.ui:69
@@ -433,6 +391,9 @@ msgid ""
 "default settings work for most users, you can modify them if needed. "
 "Additional adjustments can be made on the KWallet settings page."
 msgstr ""
+"KWalletilla voi säätää henkilökohtaisten tietojen tietosuojaa. Oletusasetus "
+"riittää useimmille, mutta sitä voi säätää tarvittaessa. Lisäsäätöjä voi "
+"tehdä KWalletin asetussivulla."
 
 #. i18n: ectx: property (text), widget (QCheckBox, _closeIdle)
 #: ksecretd/kwalletwizardpageoptions.ui:48
@@ -448,35 +409,25 @@ msgstr "Tallenna verkon ja paikalliset salasanat eri lompakkotiedostoihin"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: ksecretd/kwalletwizardpagepassword.ui:16
-#, fuzzy, kde-format
-#| msgid ""
-#| "Various applications may attempt to use the KDE wallet to store passwords "
-#| "or other information such as web form data and cookies.  If you would "
-#| "like these applications to use the wallet, you must enable it now and "
-#| "choose a password.  The password you choose <i>cannot</i> be recovered if "
-#| "it is lost, and will allow anyone who knows it to obtain all the "
-#| "information contained in the wallet."
+#, kde-format
 msgid ""
 "Various applications may request access to the KDE wallet to store "
 "passwords, web form data, or cookies. To allow this, enable the wallet and "
 "set a password. Note that the password <i>cannot</i> be recovered if lost "
 "and grants full access to all information stored in the wallet."
 msgstr ""
-"Eri sovellukset voivat käyttää KDE:n lompakkoa tallentamaan salasanoja tai "
-"muuta tietoa, kuten web-lomakkeiden dataa tai evästeitä. Jos haluat näiden "
-"sovellusten käyttävän lompakkoa, salli se nyt ja valitse salasana. "
-"Valitsemaasi salasanaa <i>ei voi</i> selvittää, jos se katoaa. Lisäksi "
-"kaikki sen tietävät pääsevät käsiksi kaikkeen lompakkoon tallennettuun "
-"tietoon."
+"Eri sovellukset voivat pyytää KDE:n lompakkoa tallettamaan salasanoja, "
+"verkkolomakkeiden tietoja tai evästeitä. Tämän voi sallia ottamalla lompakon "
+"käyttöön ja asettamalla salasanan. Huomaa, että salasanaa <i>ei voi</i> "
+"palauttaa, jos se katoaa. Lisäksi kaikki sen tietävät pääsevät käsiksi "
+"kaikkeen lompakkoon tallennettuun tietoon."
 
 #. i18n: ectx: property (text), widget (QCheckBox, _useWallet)
 #: ksecretd/kwalletwizardpagepassword.ui:29
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:30
-#, fuzzy, kde-format
-#| msgid "Yes, I wish to use the KDE wallet to store my personal information."
+#, kde-format
 msgid "Use the KDE wallet to store sensitive information"
-msgstr ""
-"Kyllä, haluan käyttää yksityistietojeni tallentamiseen KDE:n lompakkoa."
+msgstr "Käytä KDE:n lompakkoa arkaluontoisen tiedon tallettamiseen"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
 #: ksecretd/kwalletwizardpagepassword.ui:88
@@ -494,17 +445,7 @@ msgstr "Vahvista salasana:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Various applications may attempt to use the KDE "
-#| "wallet to store passwords or other information such as web form data and "
-#| "cookies. If you would like these applications to use the wallet, you must "
-#| "enable it now and choose method for its encryption.</p><p>GPG method is "
-#| "more secure, but you must have configured at least one encrypting key on "
-#| "your system.</p><p>If you choose the classic format, be warned that the "
-#| "password you choose <span style=\" font-style:italic;\">cannot</span> be "
-#| "recovered if it is lost, and will allow anyone who knows it to obtain all "
-#| "the information contained in the wallet.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Various applications may request access to the KDE "
 "wallet to store passwords, web form data, or cookies. To allow this, enable "
@@ -515,26 +456,25 @@ msgid ""
 "full access to all information stored in the wallet.</p></body></html>"
 msgstr ""
 "<html><head/><body> <p>Eri sovellukset voivat käyttää KDE:n lompakkoa "
-"tallentamaan salasanoja tai muuta tietoa, kuten web-lomakkeiden dataa tai "
-"evästeitä. Jos haluat näiden sovellusten käyttävän lompakkoa, salli se nyt "
-"ja valitse sen salaustapa.</p><p>GPG-tapa on turvallisempi, mutta "
-"järjestelmässäsi on oltava vähintään yksi salausavain.</p><p>Jos valitset "
-"perinteisen tavan, huomaa, että valitsemaasi salasanaa <i>ei voi</i> "
-"selvittää, jos se katoaa. Lisäksi kaikki sen tietävät pääsevät käsiksi "
+"tallettamaan salasanoja tai muuta tietoa, kuten verkkosivujen tietoja tai "
+"evästeitä. Tämän voi sallia ottamalla lompakon käyttöön ja valitsemalla "
+"salaustavan.</p><p>GPG-tapa on turvatumpi, mutta järjestelmässä on oltava "
+"vähintään yksi asetettu salausavain.</p><p>Jos valitset perinteisen tavan, "
+"huomaa, että valitsemaasi salasanaa <span style:italic;\">ei voi</span> "
+"palauttaa, jos se katoaa. Lisäksi kaikki sen tietävät pääsevät käsiksi "
 "kaikkeen lompakkoon tallennettuun tietoon.</p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, _groupBox)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:46
-#, fuzzy, kde-format
-#| msgid "Decryption error."
+#, kde-format
 msgid "Encryption type"
-msgstr "Virhe salausta purettaessa"
+msgstr "Salaustapa"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:82
 #, kde-format
 msgid "More secure but requires the setup of GPG encryption keys."
-msgstr ""
+msgstr "Turvallisempi, mutta vaatii GPG-salausavainten asettamisen."
 
 #: ksecretd/main.cpp:283
 #, kde-format
