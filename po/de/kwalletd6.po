@@ -5,20 +5,21 @@
 # SPDX-FileCopyrightText: 2013 Benjamin Weis <benjamin.weis@gmx.com>
 # SPDX-FileCopyrightText: 2018, 2025 Frank Steinmetzger <Warp_7@gmx.de>
 # SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
+# SPDX-FileCopyrightText: 2026 Alois Spitzbart <spitz234@hotmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kwalletd6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-05 00:51+0000\n"
-"PO-Revision-Date: 2026-05-16 15:20+0200\n"
-"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
+"PO-Revision-Date: 2026-12-06 12:38+0100\n"
+"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 25.12.3\n"
+"X-Generator: Lokalize 26.08.1\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -31,12 +32,7 @@ msgid "Your emails"
 msgstr "kde-i18n-de@kde.org"
 
 #: ksecretd/knewwalletdialog.cpp:51
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt>KDE has requested to create a new wallet named '<b>%1</b>'. This is "
-#| "used to store sensitive data in a secure fashion. Please choose the new "
-#| "wallet's type below or click cancel to deny the application's request.</"
-#| "qt>"
+#, kde-format
 msgid ""
 "<qt>KDE has requested to create a new wallet named '<b>%1</b>'. This is used "
 "to securely store sensitive data, such as account passwords. Choose the type "
@@ -44,9 +40,9 @@ msgid ""
 "qt>"
 msgstr ""
 "<qt>KDE hat die Erstellung eines neuen Passwortspeicher namens „<b>%1</b>“ "
-"angefordert. Diese wird für die Speicherung sensibler Daten verwendet. Bitte "
-"wählen Sie den Typ des neuen Passwortspeichers aus oder brechen Sie die "
-"Anforderung des Programms ab.</qt>"
+"angefordert. Dieser wird für die Speicherung sensibler Daten, wie "
+"Passwörter, verwendet. Wählen Sie unten den Typ des neuen Passwortspeichers "
+"aus oder brechen Sie die Anforderung des Programms ab.</qt>"
 
 #: ksecretd/knewwalletdialog.cpp:115 ksecretd/knewwalletdialog.cpp:122
 #: ksecretd/kwalletwizard.cpp:151 ksecretd/kwalletwizard.cpp:157
@@ -74,23 +70,20 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ksecretd/knewwalletdialoggpg.ui:17
-#, fuzzy, kde-format
-#| msgid "Please select the signing key from the list below:"
+#, kde-format
 msgid "Select the signing key from the list below:"
-msgstr "Bitte wählen Sie den Schlüssel zum Signieren aus der folgenden Liste:"
+msgstr "Wählen Sie den Schlüssel zum Signieren aus der folgenden Liste:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ksecretd/knewwalletdialoggpg.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><span style=\" font-weight:600;\">NOTE:</span> this "
-#| "list shows only &quot;ultimate-level&quot; trusted keys</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p><span style=\" font-weight:600;\">Note:</span> this "
 "list shows only &quot;ultimate-level&quot; trusted keys</p></body></html>"
 msgstr ""
 "<html><head/><body><p><span style=\" font-weight:600;\">Hinweis:</span> "
-"Diese Liste enthält nur „sehr“ vertrauenswürdige Schlüssel</p></body></html>"
+"Diese Liste zeigt nur Schlüssel, denen ultimativ vertraut wird</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QTableWidget, listCertificates)
 #: ksecretd/knewwalletdialoggpg.ui:59
@@ -114,7 +107,7 @@ msgstr "Schlüssel-Kennung"
 #: ksecretd/knewwalletdialoggpg.ui:77
 #, kde-format
 msgid "Refresh"
-msgstr ""
+msgstr "Aktualisieren"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, reloadCertificates)
 #: ksecretd/knewwalletdialoggpg.ui:80
@@ -152,10 +145,9 @@ msgstr ""
 #. i18n: ectx: property (text), widget (QRadioButton, _radioBlowfish)
 #: ksecretd/knewwalletdialogintro.ui:66
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:55
-#, fuzzy, kde-format
-#| msgid "Classic, blowfish encrypted file"
+#, kde-format
 msgid "Blowfish encryption"
-msgstr "Klassische mit Blowfish verschlüsselte Datei"
+msgstr "Blowfish-Verschlüsselung"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/knewwalletdialogintro.ui:73
@@ -171,7 +163,7 @@ msgstr ""
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:72
 #, kde-format
 msgid "GPG encryption"
-msgstr ""
+msgstr "GPG-Verschlüsselung"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/knewwalletdialogintro.ui:90
@@ -251,18 +243,14 @@ msgstr ""
 "erfolgen, um das Passwort ändern zu können."
 
 #: ksecretd/ksecretd.cpp:588
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
-#| "<b>GPG</b> tools (such as <b>kleopatra</b>) to change the passphrase "
-#| "associated to that key.</qt>"
+#, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
 "<b>GPG</b> tools to change the passphrase associated to that key.</qt>"
 msgstr ""
-"<qt>Der Passwortspeicher <b>%1</b> ist mit GPG-Schlüssel <b>%2</b> "
-"verschlüsselt. Bitte verwenden Sie Programme für <b>GPG</b> wie zum Beispiel "
-"<b>Kleopatra</b>, um die Passphrase für diesen Schlüssel zu ändern.</qt>"
+"<qt>Der Passwortspeicher <b>%1</b> ist mit dem GPG-Schlüssel <b>%2</b> "
+"verschlüsselt. Bitte verwenden Sie Programme für <b>GPG</b> (wie z. B. "
+"<b>Kleopatra</b>), um die Passphrase für diesen Schlüssel zu ändern.</qt>"
 
 #: ksecretd/ksecretd.cpp:595
 #, kde-format
