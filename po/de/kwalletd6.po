@@ -4,22 +4,22 @@
 # SPDX-FileCopyrightText: 2010-2011, 2013, 2016 Frederik Schwarzer <schwarzer@kde.org>
 # SPDX-FileCopyrightText: 2013 Benjamin Weis <benjamin.weis@gmx.com>
 # SPDX-FileCopyrightText: 2018, 2025 Frank Steinmetzger <Warp_7@gmx.de>
-# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 # SPDX-FileCopyrightText: 2026 Alois Spitzbart <spitz234@hotmail.com>
+# SPDX-FileCopyrightText: 2026 Philipp Kiemle <l10n.daphipz@fastmail.de>
 msgid ""
 msgstr ""
 "Project-Id-Version: kwalletd6\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-05 00:51+0000\n"
-"PO-Revision-Date: 2026-12-06 12:38+0100\n"
-"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
+"PO-Revision-Date: 2026-12-11 15:50+0100\n"
+"Last-Translator: Philipp Kiemle <l10n.daphipz@fastmail.de>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.08.1\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -39,10 +39,11 @@ msgid ""
 "of the new wallet below or click Cancel to deny the application's request.</"
 "qt>"
 msgstr ""
-"<qt>KDE hat die Erstellung eines neuen Passwortspeicher namens „<b>%1</b>“ "
+"<qt>KDE hat die Erstellung eines neuen Passwortspeichers namens „<b>%1</b>“ "
 "angefordert. Dieser wird für die Speicherung sensibler Daten, wie "
 "Passwörter, verwendet. Wählen Sie unten den Typ des neuen Passwortspeichers "
-"aus oder brechen Sie die Anforderung des Programms ab.</qt>"
+"aus oder klicken Sie auf „Abbrechen“, um die Anfrage der Anwendung "
+"abzulehnen.</qt>"
 
 #: ksecretd/knewwalletdialog.cpp:115 ksecretd/knewwalletdialog.cpp:122
 #: ksecretd/kwalletwizard.cpp:151 ksecretd/kwalletwizard.cpp:157
@@ -67,6 +68,15 @@ msgid ""
 "back and use Blowfish encryption instead, which only requires a password.</"
 "item></list>"
 msgstr ""
+"Es wurden keine geeigneten GPG-Verschlüsselungsschlüssel gefunden. Um einen "
+"zu erstellen, wählen Sie eine der folgenden Optionen:"
+"<list><item>Installieren Sie Kleopatra und erstellen Sie damit einen neuen "
+"Schlüssel. Befolgen Sie dazu diese <link url='https://docs.kde.org/"
+"stable_kf6/en/kleopatra/kleopatra/functions-newkey.html'>Anleitung</link>.</"
+"item><item>Öffnen Sie ein Terminal und geben Sie <command>gpg --full-gen-"
+"key</command> ein.</item><item>Gehen Sie zurück und verwenden Sie "
+"stattdessen die Blowfish-Verschlüsselung, für die lediglich ein Passwort "
+"erforderlich ist.</item></list>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ksecretd/knewwalletdialoggpg.ui:17
@@ -113,7 +123,7 @@ msgstr "Aktualisieren"
 #: ksecretd/knewwalletdialoggpg.ui:80
 #, kde-format
 msgid "Refresh the list of GPG certificates."
-msgstr ""
+msgstr "Die Liste der GPG-Zertifikate aktualisieren."
 
 #. i18n: ectx: property (comment), widget (KTitleWidget, ktitlewidget)
 #: ksecretd/knewwalletdialogintro.ui:17 ksecretd/kwalletwizardpageintro.ui:17
@@ -123,23 +133,18 @@ msgstr "Passwortverwaltung für KDE"
 
 #. i18n: ectx: property (text), widget (QLabel, labelIntro)
 #: ksecretd/knewwalletdialogintro.ui:30
-#, fuzzy, no-c-format, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The application '<span style=\" font-weight:600;\">"
-#| "%1</span>' has requested to open the KDE wallet. This is used to store "
-#| "sensitive data in a secure fashion. Please choose the new wallet's type "
-#| "below or click cancel to deny the application's request.</p></body></html>"
+#, no-c-format, kde-format
 msgid ""
 "<html><head/><body><p>The application '<span style=\" font-weight:600;\">%1</"
 "span>' has requested to open the KDE wallet. This is used to securely store "
 "sensitive data, such as account passwords. Choose the type of the new wallet "
 "below or click Cancel to deny the application's request.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Das Programm „<span style=\" font-weight:600;\">%1</"
-"span>“ hat die Öffnung des Passwortspeichers angefordert. Diese wird für die "
-"Speicherung sensibler Daten verwendet. Bitte wählen Sie den Typ des neuen "
-"Passwortspeichers aus, oder brechen Sie die Anforderung des Programms ab.</"
-"p></body></html>"
+"<html><head/><body><p>Die Anwendung „<span style=\" font-weight:600;\">%1</"
+"span>“ hat das Öffnen des KDE-Passwortspeichers angefordert. Dieser wird für "
+"die sichere Speicherung sensibler Daten, wie Passwörter, verwendet. Bitte "
+"wählen Sie unten den Typ des neuen Passwortspeichers aus, oder klicken Sie "
+"auf Abbrechen, um die Anfrage der Anwendung abzulehnen.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioBlowfish)
 #. i18n: ectx: property (text), widget (QRadioButton, _radioBlowfish)
@@ -156,6 +161,8 @@ msgstr "Blowfish-Verschlüsselung"
 msgid ""
 "Password-protected, so it does not require the setup of encryption keys."
 msgstr ""
+"Passwortgeschützt, sodass keine Verschlüsselungsschlüssel eingerichtet "
+"werden müssen."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioGpg)
 #. i18n: ectx: property (text), widget (QRadioButton, _radioGpg)
@@ -170,6 +177,8 @@ msgstr "GPG-Verschlüsselung"
 #, kde-format
 msgid "More secure, but requires the setup of GPG encryption keys."
 msgstr ""
+"Sicherer, erfordert jedoch die Einrichtung von GPG-"
+"Verschlüsselungsschlüsseln."
 
 #: ksecretd/ksecretd.cpp:334
 #, kde-format
@@ -192,7 +201,7 @@ msgstr "KDE-Dienst für Passwortspeicher"
 #: ksecretd/ksecretd.cpp:356
 #, kde-format
 msgid "An application has requested to open a wallet (%1)."
-msgstr "Ein Programm verlangt Zugriff auf einen Passwortspeicher (%1)."
+msgstr "Eine Anwendung hat das Öffnen eines Passwortspeichers angefragt (%1)."
 
 #: ksecretd/ksecretd.cpp:357
 #, kde-format
@@ -218,9 +227,10 @@ msgid ""
 "in a secure fashion. Please enter a password to use with this wallet or "
 "click cancel to deny the application's request."
 msgstr ""
-"KDE hat die Öffnung des Passwortspeichers angefordert. Diese wird für die "
-"Speicherung sensibler Daten verwendet. Bitte geben Sie ein Passwort für den "
-"Passwortspeicher ein oder brechen Sie die Anforderung des Programms ab."
+"KDE hat das Öffnen des Passwortspeichers angefordert. Dieser wird für die "
+"sichere Speicherung sensibler Daten verwendet. Bitte geben Sie ein Passwort "
+"für diesen Passwortspeicher ein oder klicken Sie auf „Abbrechen“, um die "
+"Anfrage der Anwendung abzulehnen."
 
 #: ksecretd/ksecretd.cpp:425
 #, kde-format
@@ -229,9 +239,9 @@ msgid ""
 "choose a password for this wallet, or cancel to deny the application's "
 "request.</qt>"
 msgstr ""
-"<qt>KDE hat das Anlegen eines neuen Passwortspeicher mit dem Namen „<b>%1</"
-"b>“ angefordert. Bitte geben Sie ein Passwort für den Passwortspeicher ein, "
-"oder brechen Sie die Anforderung des Programms ab.</qt>"
+"<qt>KDE hat das Anlegen eines neuen Passwortspeichers namens „<b>%1</b>“ "
+"angefordert. Bitte geben Sie ein Passwort für den Passwortspeicher ein oder "
+"klicken Sie auf „Abbrechen“, um die Anfrage der Anwendung abzulehnen.</qt>"
 
 #: ksecretd/ksecretd.cpp:572
 #, kde-format
@@ -239,8 +249,8 @@ msgid ""
 "Unable to open wallet. The wallet must be opened in order to change the "
 "password."
 msgstr ""
-"Das Öffnen des Passwortspeichers ist nicht möglich. Die Öffnung muss "
-"erfolgen, um das Passwort ändern zu können."
+"Das Öffnen des Passwortspeichers ist nicht möglich. Das Öffnen ist "
+"erforderlich, um das Passwort ändern zu können."
 
 #: ksecretd/ksecretd.cpp:588
 #, kde-format
@@ -249,7 +259,7 @@ msgid ""
 "<b>GPG</b> tools to change the passphrase associated to that key.</qt>"
 msgstr ""
 "<qt>Der Passwortspeicher <b>%1</b> ist mit dem GPG-Schlüssel <b>%2</b> "
-"verschlüsselt. Bitte verwenden Sie Programme für <b>GPG</b> (wie z. B. "
+"verschlüsselt. Bitte verwenden Sie Anwendungen für <b>GPG</b> (wie z. B. "
 "<b>Kleopatra</b>), um die Passphrase für diesen Schlüssel zu ändern.</qt>"
 
 #: ksecretd/ksecretd.cpp:595
@@ -270,8 +280,8 @@ msgstr ""
 #, kde-format
 msgid "Error reopening the wallet. Data may be lost."
 msgstr ""
-"Fehler beim erneuten Öffnen des Passwortspeicher. Möglicherweise sind Daten "
-"verloren gegangen."
+"Fehler beim erneuten Öffnen des Passwortspeichers. Möglicherweise sind Daten "
+"verlorengegangen."
 
 #: ksecretd/ksecretd.cpp:898
 #, kde-format
@@ -280,12 +290,12 @@ msgid ""
 "application may be misbehaving."
 msgstr ""
 "Es gab mehrere vergebliche Versuche, den Passwortspeicher zu öffnen. "
-"Möglicherweise liegt eine Fehlfunktion eines Programms vor."
+"Möglicherweise liegt eine Fehlfunktion einer Anwendung vor."
 
 #: ksecretd/kwalletwizard.cpp:40
 #, kde-format
 msgid "KWallet"
-msgstr "KWallet-Passwortspeicher"
+msgstr "KWallet"
 
 #: ksecretd/kwalletwizard.cpp:272
 #, kde-format
@@ -306,17 +316,7 @@ msgstr "Die Passwörter stimmen nicht überein."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_3)
 #: ksecretd/kwalletwizardpageexplanation.ui:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The KDE Wallet system stores your data in a <span "
-#| "style=\" font-style:italic;\">wallet</span> file on your local hard disk. "
-#| "The data is only written in the encrypted form of your choice - blowfish "
-#| "algorithm with your password as the key or using a GPG encryption key. "
-#| "When a wallet is opened, the wallet manager application will launch and "
-#| "display an icon in the system tray. You can use this application to "
-#| "manage all of your wallets. It even permits you to drag wallets and "
-#| "wallet contents, allowing you to easily copy a wallet to a remote system."
-#| "</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>The KDE Wallet system stores your data in a <span "
 "style=\" font-style:italic;\">wallet</span> file on your local hard disk. "
@@ -327,28 +327,21 @@ msgid ""
 "permits you to drag-and-drop wallets and their contents, allowing you to "
 "easily copy a wallet to a remote system.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Das Passwortspeicher-System speichert Ihre Daten in "
-"einer <span style=\" font-style:italic;\">Passwortspeicher</span>-Datei auf "
-"Ihrer lokalen Festplatte. Diese Daten werden ausschließlich in "
-"verschlüsselter Form abgelegt und verwenden dabei den Blowfish-Algorithmus "
-"mit Ihrem Passwort als Schlüssel oder die GPG-Verschlüsselung. Sobald ein "
-"Passwortspeicher geöffnet wird, startet das Verwaltungsprogramm und zeigt "
-"ein entsprechendes Symbol im Systemabschnitt der Kontrollleiste an. Sie "
-"können dieses Programm verwenden, um alle Ihre Passwortspeicher zu "
-"verwalten. Es erlaubt Ihnen z. B. Passwortspeicher und ihren Inhalt per "
-"„Ziehen und Ablegen“ auf einen Fremdrechner zu kopieren.</p></body></html>"
+"<html><head/><body><p>Das KDE-Passwortspeicher-System speichert Ihre Daten "
+"in einer <span style=\" font-style:italic;\">Passwortspeicher</span>-Datei "
+"auf Ihrer lokalen Festplatte. Diese Daten werden mit einer durch Sie "
+"ausgewählten Methode verschlüsselt – entweder per Blowfish-Algorithmus mit "
+"Ihrem Passwort als Schlüssel oder per GPG mit einem "
+"Verschlüsselungsschlüssel. Sobald ein Passwortspeicher geöffnet wird, "
+"startet die Passwortspeicherverwaltung und zeigt ein entsprechendes Symbol "
+"im Systemabschnitt der Kontrollleiste an. Sie können diese Anwendung "
+"verwenden, um alle Ihre Passwortspeicher zu verwalten. Sie erlaubt Ihnen "
+"sogar, Passwortspeicher und deren Inhalt per „Ziehen und Ablegen“ auf einen "
+"entfernten Rechner zu kopieren.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ksecretd/kwalletwizardpagegpgkey.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The GPG-based wallet use a GPG encryption key to "
-#| "securely encrypt data on disk. The key must be available when decrypting "
-#| "is needed or your wallet will not be accessible. For example, if you "
-#| "choose a SmartCard-based encryption key, the GPG system will prompt you "
-#| "to enter it and its associated PIN when attempting to open the wallet. "
-#| "<span style=\" font-weight:600;\">NOTE:</span> this list contains only "
-#| "&quot;ultimate-level&quot; trusted keys.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>The GPG-based wallet uses a GPG encryption key to "
 "securely encrypt data on disk. The key must be available when the wallet is "
@@ -359,31 +352,24 @@ msgid ""
 "level&quot; trusted keys.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Der Passwortspeicher mit GPG-Verschlüsselung verwendet "
-"einen GPG-Schlüssel, um Daten sicher auf der Festplatte zu verschlüsseln. "
-"Dieser Schlüssel muss verfügbar sein, wenn eine Entschlüsselung gebraucht "
-"wird, ansonsten haben Sie keinen Zugriff auf Ihren Passwortspeicher. "
-"Verwenden Sie zum Beispiel einen Schlüssel auf einer Chipkarte, benötigen "
-"Sie diese Chipkarte und die zugehörige PIN, um den Passwortspeicher zu "
-"öffnen. <span style=\" font-weight:600;\">Hinweis:</span> Diese Liste "
-"enthält nur „sehr“ vertrauenswürdige Schlüssel.</p></body></html>"
+"einen GPG-Verschlüsselungsschlüssel, um Daten sicher auf der Festplatte zu "
+"verschlüsseln. Dieser Schlüssel muss verfügbar sein, wenn der "
+"Passwortspeicher entschlüsselt wird, andernfalls haben Sie keinen Zugriff "
+"darauf. Verwenden Sie zum Beispiel einen Schlüssel auf einer Smartcard, "
+"werden Sie dazu aufgefordert, sie einzustecken und die zugehörige PIN "
+"einzugeben, um den Passwortspeicher zu öffnen. <span style=\" font-"
+"weight:600;\">Hinweis:</span> Diese Liste zeigt nur Schlüssel, denen "
+"ultimativ vertraut wird.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ksecretd/kwalletwizardpagegpgkey.ui:42
-#, fuzzy, kde-format
-#| msgid "Select encryption GPG key:"
+#, kde-format
 msgid "Select GPG encryption key:"
-msgstr "Auswahl des GPG-Schlüssels zur Verschlüsselung:"
+msgstr "GPG-Verschlüsselungschlüssel auswählen:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ksecretd/kwalletwizardpagegpgkey.ui:81
-#, fuzzy, kde-format
-#| msgid ""
-#| "Unable to locate at least one <b>encrypting GPG key</b>. KDE Wallet needs "
-#| "such <b>encrypting key</b> to securely store passwords or other sensitive "
-#| "data on disk. If you still want to setup a GPG-based wallet, then cancel "
-#| "this wizard, set-up an <b>encrypting GPG key</b>, then retry this "
-#| "assistant. Otherwise, you may still click back, then choose a classic, "
-#| "blowfish encrypted file format on the previous page."
+#, kde-format
 msgid ""
 "Unable to locate at least one GPG encryption key. KDE Wallet needs a GPG "
 "encryption key to securely store passwords or other sensitive data on disk. "
@@ -392,33 +378,29 @@ msgid ""
 "previous page and select Blowfish encryption, which does not require an "
 "encryption key."
 msgstr ""
-"Es wurde kein <b>GPG-Schlüssel</b> gefunden. Der KDE-Passwortspeicher "
-"benötigt diesen <b>Schlüssel</b>, um Passwörter oder andere private Daten "
-"sicher auf der Festplatte zu speichern. Möchten Sie trotzdem einen "
-"Passwortspeicher einrichten, der GPG verwendet, dann beenden Sie diesen "
-"Assistenten. Erstellen Sie einen <b>GPG-Schlüssel</b> und starten Sie diesen "
-"Assistenten erneut. Ansonsten klicken Sie auf „Zurück“ und wählen dann das "
-"klassische Blowfish-Verschlüsselungformat auf der vorherigen Seite."
+"Es wurde kein GPG-Verschlüsselungsschlüssel gefunden. Der KDE-"
+"Passwortspeicher benötigt einen Schlüssel, um Passwörter oder andere "
+"sensiblen Daten sicher auf der Festplatte zu speichern. Möchten Sie trotzdem "
+"einen Passwortspeicher einrichten, der GPG verwendet, beenden Sie diesen "
+"Assistenten. Erstellen Sie dann einen GPG-Verschlüsselungsschlüssel und "
+"starten Sie diesen Assistenten erneut. Andernfalls klicken Sie auf „Zurück“ "
+"und wählen Sie dann die Blowfish-Verschlüsselung, die keinen "
+"Verschlüsselungsschlüssel benötigt."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: ksecretd/kwalletwizardpageintro.ui:30
-#, fuzzy, kde-format
-#| msgid ""
-#| "Welcome to KWallet, the KDE Wallet System.  KWallet allows you to store "
-#| "your passwords and other personal information on disk in an encrypted "
-#| "file, preventing others from viewing the information.  This wizard will "
-#| "tell you about KWallet and help you configure it for the first time."
+#, kde-format
 msgid ""
 "Welcome to KWallet, the KDE Wallet System. KWallet allows you to store your "
 "passwords and other sensitive information on disk in an encrypted file, "
 "preventing unauthorized access. This wizard will help you set up KWallet for "
 "the first time."
 msgstr ""
-"Willkommen bei KWallet, der Passwortspeicher-System für KDE. KWallet "
-"ermöglicht Ihnen die Speicherung von Passwörtern und anderer persönlicher "
+"Willkommen bei KWallet, dem Passwortspeicher-System für KDE. KWallet "
+"ermöglicht Ihnen die Speicherung von Passwörtern und anderer sensibler "
 "Informationen in einer verschlüsselten Datei auf der Festplatte und "
-"verhindert damit, dass Dritte diese Daten einsehen können. Dieser Assistent "
-"informiert Sie über KWallet und hilft Ihnen bei der ersten Einrichtung."
+"verhindert damit unbefugten Zugriff. Dieser Assistent hilft Ihnen bei der "
+"Ersteinrichtung von KWallet."
 
 #. i18n: ectx: property (text), widget (QRadioButton, _basic)
 #: ksecretd/kwalletwizardpageintro.ui:69
@@ -440,6 +422,10 @@ msgid ""
 "default settings work for most users, you can modify them if needed. "
 "Additional adjustments can be made on the KWallet settings page."
 msgstr ""
+"Mit KWallet können Sie die Sicherheit Ihrer persönlichen Daten anpassen. Die "
+"Standardeinstellungen sind für die meisten Nutzer ausreichend, können aber "
+"bei Bedarf geändert werden. Weitere Anpassungen können auf der "
+"Einstellungsseite von KWallet vorgenommen werden."
 
 #. i18n: ectx: property (text), widget (QCheckBox, _closeIdle)
 #: ksecretd/kwalletwizardpageoptions.ui:48
@@ -456,37 +442,28 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: ksecretd/kwalletwizardpagepassword.ui:16
-#, fuzzy, kde-format
-#| msgid ""
-#| "Various applications may attempt to use the KDE wallet to store passwords "
-#| "or other information such as web form data and cookies.  If you would "
-#| "like these applications to use the wallet, you must enable it now and "
-#| "choose a password.  The password you choose <i>cannot</i> be recovered if "
-#| "it is lost, and will allow anyone who knows it to obtain all the "
-#| "information contained in the wallet."
+#, kde-format
 msgid ""
 "Various applications may request access to the KDE wallet to store "
 "passwords, web form data, or cookies. To allow this, enable the wallet and "
 "set a password. Note that the password <i>cannot</i> be recovered if lost "
 "and grants full access to all information stored in the wallet."
 msgstr ""
-"Verschiedene Programme werden möglicherweise versuchen, den Passwortspeicher "
-"zu verwenden und Passwörter oder andere Informationen darin zu speichern, "
-"wie z. B. Daten aus Webformularen oder Cookies. Wenn Sie das zulassen "
-"möchten, müssen Sie diese Einstellung jetzt aktivieren und ein Passwort "
-"wählen. Das Passwort lässt sich <i>nicht</i> wiederherstellen, falls es "
-"verloren geht und ermöglicht jedem, der es kennt, den Zugriff auf sämtliche "
-"Daten im Passwortspeicher."
+"Verschiedene Anwendungen fordern möglicherweise Zugriff auf den KDE-"
+"Passwortspeicher an, um Passwörter, Daten aus Webformularen oder Cookies "
+"darin zu speichern. Um dies zuzulassen, aktivieren Sie den Passwortspeicher "
+"und legen Sie ein Passwort fest. Beachten Sie, dass das Passwort <i>nicht</"
+"i> wiederhergestellt werden kann, falls es verloren geht, und dass es "
+"uneingeschränkten Zugriff auf alle im Passwortspeicher gespeicherten "
+"Informationen gewährt."
 
 #. i18n: ectx: property (text), widget (QCheckBox, _useWallet)
 #: ksecretd/kwalletwizardpagepassword.ui:29
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:30
-#, fuzzy, kde-format
-#| msgid "Yes, I wish to use the KDE wallet to store my personal information."
+#, kde-format
 msgid "Use the KDE wallet to store sensitive information"
 msgstr ""
-"Ja, ich möchte den Passwortspeicher von KDE für meine persönlichen "
-"Informationen verwenden."
+"Den Passwortspeicher von KDE für die Speicherung sensibler Daten verwenden"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
 #: ksecretd/kwalletwizardpagepassword.ui:88
@@ -504,17 +481,7 @@ msgstr "Passwort überprüfen:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Various applications may attempt to use the KDE "
-#| "wallet to store passwords or other information such as web form data and "
-#| "cookies. If you would like these applications to use the wallet, you must "
-#| "enable it now and choose method for its encryption.</p><p>GPG method is "
-#| "more secure, but you must have configured at least one encrypting key on "
-#| "your system.</p><p>If you choose the classic format, be warned that the "
-#| "password you choose <span style=\" font-style:italic;\">cannot</span> be "
-#| "recovered if it is lost, and will allow anyone who knows it to obtain all "
-#| "the information contained in the wallet.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Various applications may request access to the KDE "
 "wallet to store passwords, web form data, or cookies. To allow this, enable "
@@ -524,30 +491,31 @@ msgid ""
 "style=\" font-style:italic;\">cannot</span> be recovered if lost and grants "
 "full access to all information stored in the wallet.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Verschiedene Programme werden möglicherweise "
-"versuchen, den Passwortspeicher zu verwenden und Passwörter oder andere "
-"Informationen darin zu speichern, wie z. B. Daten aus Webformularen oder "
-"Cookies. Wenn Sie das zulassen möchten, müssen Sie diese Einstellung jetzt "
-"aktivieren und das Verfahren zur Verschlüsselung auswählen.</p><p>GPG ist "
-"sicherer, aber Sie müssen mindestens einen GPG-Schlüssel auf Ihrem System "
-"eingerichtet haben.</p><p>Wenn Sie das klassische Verfahren mit einem "
-"Passwort wählen, denken Sie daran, dass sich das Passwort <span style=\" "
-"font-style:italic;\">nicht</span> wiederherstellen lässt, falls es verloren "
-"geht. Außerdem hat jeder, der das Passwort kennt, Zugriff auf sämtliche "
-"Daten im Passwortspeicher.</p></body></html>"
+"<html><head/><body><p>Verschiedene Anwendungen fordern möglicherweise "
+"Zugriff auf den KDE-Passwortspeicher an, um Passwörter, Daten aus "
+"Webformularen oder Cookies darin zu speichern. Um dies zuzulassen, "
+"aktivieren Sie den Passwortspeicher und legen Sie ein "
+"Verschlüsselungsverfahren fest.</p><p>GPG-Verschlüsselung ist sicherer, Sie "
+"benötigen aber mindestens einen eingerichteten Verschlüsselungsschlüssel auf "
+"Ihrem System.</p><p>Wenn Sie das klassische Verfahren wählen, beachten Sie, "
+"dass das Passwort <span style=\" font-style:italic;\">nicht</span> "
+"wiederhergestellt werden kann, falls es verloren geht, und dass es "
+"uneingeschränkten Zugriff auf alle im Passwortspeicher gespeicherten "
+"Informationen gewährt.</p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, _groupBox)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:46
-#, fuzzy, kde-format
-#| msgid "Decryption error."
+#, kde-format
 msgid "Encryption type"
-msgstr "Entschlüsselungsfehler."
+msgstr "Verschlüsselungstyp"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:82
 #, kde-format
 msgid "More secure but requires the setup of GPG encryption keys."
 msgstr ""
+"Sicherer, erfordert jedoch die Einrichtung von GPG-"
+"Verschlüsselungsschlüsseln."
 
 #: ksecretd/main.cpp:283
 #, kde-format
@@ -628,7 +596,7 @@ msgstr ""
 "Systemeinrichtung und versuchen es dann erneut. Der Fehler kann auftreten, "
 "wenn Sie einen nicht vollständig vertrauenswürdigen GPG-Schlüssel verwenden. "
 "Überprüfen Sie, ob Sie den geheimen Schlüssel für den verwendeten Schlüssel "
-"haben.</qt>"
+"besitzen.</qt>"
 
 #: kwalletbackend/backendpersisthandler.cpp:478
 #, kde-format
