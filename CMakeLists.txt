@@ -29,11 +29,12 @@ include(ECMMarkNonGuiExecutable)
 include(ECMGenerateQDoc)
 include(ECMInstalledLibraryCheck)
 
-option(BUILD_KSECRETD "Build the ksecretd daemon" ON)
 if(NOT WIN32 AND NOT APPLE)
     option(BUILD_KWALLETD "Build the kwallet daemon" ON)
+    option(BUILD_KSECRETD "Build the ksecretd daemon" ON)
 else()
     set(BUILD_KWALLETD OFF)
+    set(BUILD_KSECRETD OFF)
 endif()
 option(BUILD_KWALLET_QUERY "Build kwallet-query tool" ON)
 
@@ -60,12 +61,6 @@ ecm_set_disabled_deprecation_versions(
     QT 6.11.0
     KF 6.33.0
 )
-
-if (WIN32)
-    set(EXPORT_LEGACY_API 1)
-else()
-    set(EXPORT_LEGACY_API 0)
-endif()
 
 if(BUILD_KSECRETD OR BUILD_KWALLETD OR BUILD_KWALLET_QUERY)
     ki18n_install(po)
