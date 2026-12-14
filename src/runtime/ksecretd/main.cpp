@@ -25,7 +25,6 @@
 #include "kwalletbackend.h"
 #include "kwalletfreedesktopservice.h"
 
-#ifndef Q_OS_WIN
 #include <sys/socket.h>
 #include <sys/types.h>
 #include <sys/un.h>
@@ -41,9 +40,7 @@
 #define BSIZE 1000
 static int pipefd = 0;
 static int socketfd = 0;
-#endif
 
-#ifndef Q_OS_WIN
 // Waits until the PAM_MODULE sends the hash
 static char *waitForHash()
 {
@@ -144,9 +141,7 @@ char *checkPamModule(int argc, char **argv)
 
     return hash;
 }
-#endif
 
-#ifndef Q_OS_WIN
 /**
  * Ties the lifetime of a session-scoped instance to its logind session,
  * allowing the session to close cleanly.
@@ -257,16 +252,13 @@ private Q_SLOTS:
         }
     }
 };
-#endif
 
 int main(int argc, char **argv)
 {
     char *hash = nullptr;
-#ifndef Q_OS_WIN
     if (getenv("PAM_KWALLET5_LOGIN")) {
         hash = checkPamModule(argc, argv);
     }
-#endif
 
     QCoreApplication::setAttribute(Qt::AA_DisableSessionManager);
     QApplication app(argc, argv);
@@ -315,14 +307,12 @@ int main(int argc, char **argv)
     KSecretD secretd;
     qCDebug(KSECRETD_LOG) << "ksecretd6 started";
 
-#ifndef Q_OS_WIN
     // An instance running in a logind session scope must not outlive
     // that session; the watcher stays inert for instances owned by the
     // user manager.
     // Set by pam_systemd, passed by the KWallet PAM module with `execve`.
     const QString pamSessionId = hash ? qEnvironmentVariable("XDG_SESSION_ID") : QString();
     const SessionCloseWatcher sessionCloseWatcher(pamSessionId);
-#endif
 
     if (hash) {
         QByteArray passHash(hash, PBKDF2_SHA512_KEYSIZE);
@@ -338,6 +328,4 @@ int main(int argc, char **argv)
     return app.exec();
 }
 
-#ifndef Q_OS_WIN
 #include "main.moc"
-#endif

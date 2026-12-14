@@ -34,12 +34,6 @@
 #include <assert.h>
 #include <cerrno>
 
-// quick fix to get random numbers on win32
-#ifdef Q_OS_WIN //krazy:exclude=cpp
-#include <windows.h>
-#include <wincrypt.h>
-#endif
-
 #define KWALLETSTORAGE_VERSION_MAJOR       0
 #define KWALLETSTORAGE_VERSION_MINOR       1
 

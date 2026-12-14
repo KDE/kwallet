@@ -18,10 +18,6 @@
 #include <QWidget>
 #include <string.h>
 
-#ifdef Q_OS_WIN
-#include <windows.h>
-#endif
-
 [[maybe_unused]] int DBUS_SECRET_SERVICE_META_TYPE_REGISTER = []() {
     qDBusRegisterMetaType<StrStrMap>();
     qDBusRegisterMetaType<QMap<QString, QString>>();

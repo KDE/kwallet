@@ -144,30 +144,17 @@ endif(Gpgmepp_FOUND)
 ecm_mark_nongui_executable(ksecretd)
 install(TARGETS ksecretd  ${KF_INSTALL_TARGETS_DEFAULT_ARGS})
 
-if(WIN32)
-    configure_file(org.kde.kwalletd5.service.win.in
-                   ${CMAKE_CURRENT_BINARY_DIR}/org.kde.kwalletd5.service)
-    configure_file(org.kde.kwalletd6.service.win.in
-                   ${CMAKE_CURRENT_BINARY_DIR}/org.kde.kwalletd6.service)
-    install(
-        FILES
-            ${CMAKE_CURRENT_BINARY_DIR}/org.kde.kwalletd5.service
-            ${CMAKE_CURRENT_BINARY_DIR}/org.kde.kwalletd6.service
-        DESTINATION ${KDE_INSTALL_DBUSSERVICEDIR}
-    )
-else()
-    configure_file(org.kde.secretservicecompat.service.in
-                   ${CMAKE_CURRENT_BINARY_DIR}/org.kde.secretservicecompat.service)
-    configure_file(org.freedesktop.impl.portal.desktop.kwallet.service.in
-                   ${CMAKE_CURRENT_BINARY_DIR}/org.freedesktop.impl.portal.desktop.kwallet.service)
+configure_file(org.kde.secretservicecompat.service.in
+                ${CMAKE_CURRENT_BINARY_DIR}/org.kde.secretservicecompat.service)
+configure_file(org.freedesktop.impl.portal.desktop.kwallet.service.in
+                ${CMAKE_CURRENT_BINARY_DIR}/org.freedesktop.impl.portal.desktop.kwallet.service)
 
-    install(
-        FILES
-            ${CMAKE_CURRENT_BINARY_DIR}/org.kde.secretservicecompat.service
-            ${CMAKE_CURRENT_BINARY_DIR}/org.freedesktop.impl.portal.desktop.kwallet.service
-        DESTINATION ${KDE_INSTALL_DBUSSERVICEDIR}
-    )
-endif()
+install(
+    FILES
+        ${CMAKE_CURRENT_BINARY_DIR}/org.kde.secretservicecompat.service
+        ${CMAKE_CURRENT_BINARY_DIR}/org.freedesktop.impl.portal.desktop.kwallet.service
+    DESTINATION ${KDE_INSTALL_DBUSSERVICEDIR}
+)
 
 ########### install files ###############
 install( FILES ksecretd.notifyrc DESTINATION  ${KDE_INSTALL_KNOTIFYRCDIR} )

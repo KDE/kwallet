@@ -11,13 +11,10 @@ link_directories(${LIBSECRET_LIBRARY_DIRS})
 include_directories(${CMAKE_CURRENT_SOURCE_DIR}/../kwalletbackend)
 include_directories(${CMAKE_CURRENT_BINARY_DIR}/../kwalletbackend)
 
-
-if(NOT WIN32)
-    configure_file(org.kde.kwalletd5.service.in
-                   ${CMAKE_CURRENT_BINARY_DIR}/org.kde.kwalletd5.service)
-    configure_file(org.kde.kwalletd6.service.in
-                   ${CMAKE_CURRENT_BINARY_DIR}/org.kde.kwalletd6.service)
-endif()
+configure_file(org.kde.kwalletd5.service.in
+                ${CMAKE_CURRENT_BINARY_DIR}/org.kde.kwalletd5.service)
+configure_file(org.kde.kwalletd6.service.in
+                ${CMAKE_CURRENT_BINARY_DIR}/org.kde.kwalletd6.service)
 
 install(
     FILES
