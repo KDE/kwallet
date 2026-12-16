@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwalletd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2009-01-02 17:05+0530\n"
 "Last-Translator: Runa Bhattacharjee <runab@redhat.com>\n"
 "Language-Team: Bengali INDIA <fedora-trans-bn_IN@redhat.com>\n"
@@ -176,9 +176,9 @@ msgstr ""
 
 #. i18n( "&Open" ), "wallet-open"));
 #: ksecretd/ksecretd.cpp:342 ksecretd/ksecretd.cpp:429
-#: ksecretd/ksecretd.cpp:573 ksecretd/ksecretd.cpp:596
-#: ksecretd/ksecretd.cpp:607 ksecretd/ksecretd.cpp:612
-#: ksecretd/ksecretd.cpp:899 ksecretd/main.cpp:279 ksecretd/main.cpp:281
+#: ksecretd/ksecretd.cpp:562 ksecretd/ksecretd.cpp:585
+#: ksecretd/ksecretd.cpp:596 ksecretd/ksecretd.cpp:601
+#: ksecretd/ksecretd.cpp:888 ksecretd/main.cpp:271 ksecretd/main.cpp:273
 #, kde-format
 msgid "KDE Wallet Service"
 msgstr "KDE Wallet পরিসেবা"
@@ -228,37 +228,37 @@ msgstr ""
 "অনুগ্রহ করে এই ওয়ালেটের জন্য একটি পাসওয়ার্ড নির্বাচন করুন অথবা অ্যাপ্লিকেশনের এই "
 "অনুরোধ নাকচ করার জন্য বাতিল টিপুন।</qt>"
 
-#: ksecretd/ksecretd.cpp:572
+#: ksecretd/ksecretd.cpp:561
 #, kde-format
 msgid ""
 "Unable to open wallet. The wallet must be opened in order to change the "
 "password."
 msgstr "ওয়ালেট খুলতে ব্যর্থ। পাসওয়ার্ড পরিবর্তনের জন্য ওয়ালেট খোলা আবশ্যক।"
 
-#: ksecretd/ksecretd.cpp:588
+#: ksecretd/ksecretd.cpp:577
 #, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
 "<b>GPG</b> tools to change the passphrase associated to that key.</qt>"
 msgstr ""
 
-#: ksecretd/ksecretd.cpp:595
+#: ksecretd/ksecretd.cpp:584
 #, kde-format
 msgid "<qt>Please choose a new password for the wallet '<b>%1</b>'.</qt>"
 msgstr ""
 "<qt>অনুগ্রহ করে, ওয়ালেট '<b>%1</b>'-র জন্য একটি নতুন পাসওয়ার্ড নির্মাণ করুন।</qt>"
 
-#: ksecretd/ksecretd.cpp:607
+#: ksecretd/ksecretd.cpp:596
 #, kde-format
 msgid "Error re-encrypting the wallet. Password was not changed."
 msgstr "ওয়ালেট পুনরায় এনক্রিপ্ট করতে ব্যর্থ। পাসওয়ার্ড পরিবর্তন করা হয়নি।"
 
-#: ksecretd/ksecretd.cpp:612
+#: ksecretd/ksecretd.cpp:601
 #, kde-format
 msgid "Error reopening the wallet. Data may be lost."
 msgstr "ওয়ালেট পুনরায় খুলতে ব্যর্থ। তথ্য হারিয়ে যেতে পারে।"
 
-#: ksecretd/ksecretd.cpp:898
+#: ksecretd/ksecretd.cpp:887
 #, kde-format
 msgid ""
 "There have been repeated failed attempts to gain access to a wallet. An "
@@ -433,49 +433,49 @@ msgstr "ডিক্রিপশন সংক্রান্ত ত্রুট�
 msgid "More secure but requires the setup of GPG encryption keys."
 msgstr ""
 
-#: ksecretd/main.cpp:283
+#: ksecretd/main.cpp:275
 #, kde-format
 msgid "(C) 2002-2025, The KDE Developers"
 msgstr ""
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Valentin Rusu"
 msgstr ""
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, fuzzy, kde-format
 #| msgid "Former maintainer"
 msgid "Former Maintainer, GPG backend support"
 msgstr "পূর্ববর্তী মেইন্টেনার"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Michael Leupold"
 msgstr "মাইকেল লিউপোল্ড"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, fuzzy, kde-format
 #| msgid "Former maintainer"
 msgid "Former Maintainer"
 msgstr "পূর্ববর্তী মেইন্টেনার"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "George Staikos"
 msgstr "জর্জ স্টাইকস"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "Former maintainer"
 msgstr "পূর্ববর্তী মেইন্টেনার"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "Thiago Maceira"
 msgstr "থিয়াগো ম্যাসেইরা"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, fuzzy, kde-format
 #| msgid "DBus Interface"
 msgid "D-Bus Interface"
@@ -553,52 +553,52 @@ msgid ""
 "system.</qt>"
 msgstr ""
 
-#: kwalletbackend/kwalletbackend.cc:286
+#: kwalletbackend/kwalletbackend.cc:280
 #, kde-format
 msgid "Already open."
 msgstr "বর্তমানে খোলা"
 
-#: kwalletbackend/kwalletbackend.cc:288
+#: kwalletbackend/kwalletbackend.cc:282
 #, kde-format
 msgid "Error opening file."
 msgstr "ফাইল খুলতে ব্যর্থ।"
 
-#: kwalletbackend/kwalletbackend.cc:290
+#: kwalletbackend/kwalletbackend.cc:284
 #, kde-format
 msgid "Not a wallet file."
 msgstr "wallet ফাইল নয়।"
 
-#: kwalletbackend/kwalletbackend.cc:292
+#: kwalletbackend/kwalletbackend.cc:286
 #, kde-format
 msgid "Unsupported file format revision."
 msgstr "পরিবর্ধিত ফাইলের বিন্যাস সমর্থিত নয়।"
 
-#: kwalletbackend/kwalletbackend.cc:296
+#: kwalletbackend/kwalletbackend.cc:290
 #, kde-format
 msgid "Unknown encryption scheme."
 msgstr "এনক্রিপশনের স্কিম অজানা।"
 
-#: kwalletbackend/kwalletbackend.cc:298
+#: kwalletbackend/kwalletbackend.cc:292
 #, kde-format
 msgid "Corrupt file?"
 msgstr "ফাইল কি ক্ষতিগ্রস্ত?"
 
-#: kwalletbackend/kwalletbackend.cc:300
+#: kwalletbackend/kwalletbackend.cc:294
 #, kde-format
 msgid "Error validating wallet integrity. Possibly corrupted."
 msgstr "wallet-র অখণ্ডতা যাচাই করতে সমস্যা। সম্ভবত ক্ষতিগ্রস্ত।"
 
-#: kwalletbackend/kwalletbackend.cc:304
+#: kwalletbackend/kwalletbackend.cc:298
 #, kde-format
 msgid "Read error - possibly incorrect password."
 msgstr "পড়তে সমস্যা - সম্ভবত পাসওয়ার্ড সঠিক নয়।"
 
-#: kwalletbackend/kwalletbackend.cc:306
+#: kwalletbackend/kwalletbackend.cc:300
 #, kde-format
 msgid "Decryption error."
 msgstr "ডিক্রিপশন সংক্রান্ত ত্রুটি।"
 
-#: kwalletbackend/kwalletbackend.cc:486
+#: kwalletbackend/kwalletbackend.cc:480
 #, kde-format
 msgid ""
 "Failed to sync wallet <b>%1</b> to disk. Error codes are:\n"

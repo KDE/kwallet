@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwalletd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2009-06-26 00:18+0200\n"
 "Last-Translator: Rinse de Vries <rinsedevries@kde.nl>\n"
 "Language-Team: Frysk <kde-i18n-fry@kde.org>\n"
@@ -163,9 +163,9 @@ msgstr ""
 
 #. i18n( "&Open" ), "wallet-open"));
 #: ksecretd/ksecretd.cpp:342 ksecretd/ksecretd.cpp:429
-#: ksecretd/ksecretd.cpp:573 ksecretd/ksecretd.cpp:596
-#: ksecretd/ksecretd.cpp:607 ksecretd/ksecretd.cpp:612
-#: ksecretd/ksecretd.cpp:899 ksecretd/main.cpp:279 ksecretd/main.cpp:281
+#: ksecretd/ksecretd.cpp:562 ksecretd/ksecretd.cpp:585
+#: ksecretd/ksecretd.cpp:596 ksecretd/ksecretd.cpp:601
+#: ksecretd/ksecretd.cpp:888 ksecretd/main.cpp:271 ksecretd/main.cpp:273
 #, fuzzy, kde-format
 msgid "KDE Wallet Service"
 msgstr "KWallet Slûf-tsjinst"
@@ -209,7 +209,7 @@ msgid ""
 "request.</qt>"
 msgstr ""
 
-#: ksecretd/ksecretd.cpp:572
+#: ksecretd/ksecretd.cpp:561
 #, fuzzy, kde-format
 msgid ""
 "Unable to open wallet. The wallet must be opened in order to change the "
@@ -218,32 +218,32 @@ msgstr ""
 "Kin de slûf net iepenje. De slûf moat iepene wurde om it wachtwurd oanpasse "
 "te kinnen."
 
-#: ksecretd/ksecretd.cpp:588
+#: ksecretd/ksecretd.cpp:577
 #, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
 "<b>GPG</b> tools to change the passphrase associated to that key.</qt>"
 msgstr ""
 
-#: ksecretd/ksecretd.cpp:595
+#: ksecretd/ksecretd.cpp:584
 #, kde-format
 msgid "<qt>Please choose a new password for the wallet '<b>%1</b>'.</qt>"
 msgstr ""
 
-#: ksecretd/ksecretd.cpp:607
+#: ksecretd/ksecretd.cpp:596
 #, fuzzy, kde-format
 msgid "Error re-encrypting the wallet. Password was not changed."
 msgstr ""
 "Flater by it op 'e nij fersiferen fan de slûf. Wachtwurd is net wizige."
 
-#: ksecretd/ksecretd.cpp:612
+#: ksecretd/ksecretd.cpp:601
 #, fuzzy, kde-format
 msgid "Error reopening the wallet. Data may be lost."
 msgstr ""
 "Flater by it op 'e nij iepenjen fan de slûf. Ynformaasje is mooglik wei "
 "wurden."
 
-#: ksecretd/ksecretd.cpp:898
+#: ksecretd/ksecretd.cpp:887
 #, fuzzy, kde-format
 msgid ""
 "There have been repeated failed attempts to gain access to a wallet. An "
@@ -440,47 +440,47 @@ msgstr "Flater by it ûntsiferjen."
 msgid "More secure but requires the setup of GPG encryption keys."
 msgstr ""
 
-#: ksecretd/main.cpp:283
+#: ksecretd/main.cpp:275
 #, kde-format
 msgid "(C) 2002-2025, The KDE Developers"
 msgstr ""
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Valentin Rusu"
 msgstr ""
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, fuzzy, kde-format
 msgid "Former Maintainer, GPG backend support"
 msgstr "Eardere ûnderhâlder"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Michael Leupold"
 msgstr ""
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, fuzzy, kde-format
 msgid "Former Maintainer"
 msgstr "Eardere ûnderhâlder"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, fuzzy, kde-format
 msgid "George Staikos"
 msgstr "George Staikos"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, fuzzy, kde-format
 msgid "Former maintainer"
 msgstr "Eardere ûnderhâlder"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "Thiago Maceira"
 msgstr ""
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "D-Bus Interface"
 msgstr ""
@@ -557,53 +557,53 @@ msgid ""
 "system.</qt>"
 msgstr ""
 
-#: kwalletbackend/kwalletbackend.cc:286
+#: kwalletbackend/kwalletbackend.cc:280
 #, fuzzy, kde-format
 msgid "Already open."
 msgstr "Is al iepene."
 
-#: kwalletbackend/kwalletbackend.cc:288
+#: kwalletbackend/kwalletbackend.cc:282
 #, fuzzy, kde-format
 msgid "Error opening file."
 msgstr "Flater by it iepenjen fan triem."
 
-#: kwalletbackend/kwalletbackend.cc:290
+#: kwalletbackend/kwalletbackend.cc:284
 #, fuzzy, kde-format
 msgid "Not a wallet file."
 msgstr "Gjin slûftriem."
 
-#: kwalletbackend/kwalletbackend.cc:292
+#: kwalletbackend/kwalletbackend.cc:286
 #, fuzzy, kde-format
 msgid "Unsupported file format revision."
 msgstr "Net-stipe triem revyzje."
 
-#: kwalletbackend/kwalletbackend.cc:296
+#: kwalletbackend/kwalletbackend.cc:290
 #, fuzzy, kde-format
 msgid "Unknown encryption scheme."
 msgstr "Unbekend fersifere skema."
 
-#: kwalletbackend/kwalletbackend.cc:298
+#: kwalletbackend/kwalletbackend.cc:292
 #, fuzzy, kde-format
 msgid "Corrupt file?"
 msgstr "Triem skansearre?"
 
-#: kwalletbackend/kwalletbackend.cc:300
+#: kwalletbackend/kwalletbackend.cc:294
 #, fuzzy, kde-format
 msgid "Error validating wallet integrity. Possibly corrupted."
 msgstr ""
 "In flater by de yntegriteitkontrôle fan de slûf. Wierskynlik skansearre."
 
-#: kwalletbackend/kwalletbackend.cc:304
+#: kwalletbackend/kwalletbackend.cc:298
 #, fuzzy, kde-format
 msgid "Read error - possibly incorrect password."
 msgstr "Lêsflater - Wierskinlik in ynkorrekt wachtwurd."
 
-#: kwalletbackend/kwalletbackend.cc:306
+#: kwalletbackend/kwalletbackend.cc:300
 #, fuzzy, kde-format
 msgid "Decryption error."
 msgstr "Flater by it ûntsiferjen."
 
-#: kwalletbackend/kwalletbackend.cc:486
+#: kwalletbackend/kwalletbackend.cc:480
 #, kde-format
 msgid ""
 "Failed to sync wallet <b>%1</b> to disk. Error codes are:\n"

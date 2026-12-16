@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwalletd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2026-10-24 09:04+0200\n"
 "Last-Translator: Mincho Kondarev <mkondarev@yahoo.de>\n"
 "Language-Team: Bulgarian <kde-i18n-doc@kde.org>\n"
@@ -182,9 +182,9 @@ msgstr ""
 
 #. i18n( "&Open" ), "wallet-open"));
 #: ksecretd/ksecretd.cpp:342 ksecretd/ksecretd.cpp:429
-#: ksecretd/ksecretd.cpp:573 ksecretd/ksecretd.cpp:596
-#: ksecretd/ksecretd.cpp:607 ksecretd/ksecretd.cpp:612
-#: ksecretd/ksecretd.cpp:899 ksecretd/main.cpp:279 ksecretd/main.cpp:281
+#: ksecretd/ksecretd.cpp:562 ksecretd/ksecretd.cpp:585
+#: ksecretd/ksecretd.cpp:596 ksecretd/ksecretd.cpp:601
+#: ksecretd/ksecretd.cpp:888 ksecretd/main.cpp:271 ksecretd/main.cpp:273
 #, kde-format
 msgid "KDE Wallet Service"
 msgstr "Портфейл за KDE"
@@ -232,7 +232,7 @@ msgstr ""
 "<qt>KDE направи заявка за създаване на нов портфейл с име \"<b>%1</b>\". "
 "Изберете парола за портфейла или откажете искането на програмата.</qt>"
 
-#: ksecretd/ksecretd.cpp:572
+#: ksecretd/ksecretd.cpp:561
 #, kde-format
 msgid ""
 "Unable to open wallet. The wallet must be opened in order to change the "
@@ -241,7 +241,7 @@ msgstr ""
 "Портфейлът не може да бъде отворен. Това обаче трябва да стане, за да можете "
 "да смените паролата му."
 
-#: ksecretd/ksecretd.cpp:588
+#: ksecretd/ksecretd.cpp:577
 #, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
@@ -251,23 +251,23 @@ msgstr ""
 "инструментите на <b>GPG</b> за промяна на паролата, свързана с този ключ.</"
 "qt>"
 
-#: ksecretd/ksecretd.cpp:595
+#: ksecretd/ksecretd.cpp:584
 #, kde-format
 msgid "<qt>Please choose a new password for the wallet '<b>%1</b>'.</qt>"
 msgstr "<qt>Изберете нова парола за портфейла '<b>%1</b>'.</qt>"
 
-#: ksecretd/ksecretd.cpp:607
+#: ksecretd/ksecretd.cpp:596
 #, kde-format
 msgid "Error re-encrypting the wallet. Password was not changed."
 msgstr "Грешка при шифроване на портфейла. Паролата не беше сменена."
 
-#: ksecretd/ksecretd.cpp:612
+#: ksecretd/ksecretd.cpp:601
 #, kde-format
 msgid "Error reopening the wallet. Data may be lost."
 msgstr ""
 "Грешка при повторно отваряне на портфейла. Може да има загуба на данни."
 
-#: ksecretd/ksecretd.cpp:898
+#: ksecretd/ksecretd.cpp:887
 #, kde-format
 msgid ""
 "There have been repeated failed attempts to gain access to a wallet. An "
@@ -485,47 +485,47 @@ msgstr "Тип криптиране"
 msgid "More secure but requires the setup of GPG encryption keys."
 msgstr "По-сигурно, но изисква настройка на ключове за GPG криптиране."
 
-#: ksecretd/main.cpp:283
+#: ksecretd/main.cpp:275
 #, kde-format
 msgid "(C) 2002-2025, The KDE Developers"
 msgstr "(C) 2002-2025, Разработчиците на KDE"
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Valentin Rusu"
 msgstr "Valentin Rusu"
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Former Maintainer, GPG backend support"
 msgstr "Предишна поддръжка, поддръжка на GPG бекенда"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Michael Leupold"
 msgstr "Michael Leupold"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Former Maintainer"
 msgstr "Бивш  разработчик"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "George Staikos"
 msgstr "George Staikos"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "Former maintainer"
 msgstr "Предишна поддръжка"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "Thiago Maceira"
 msgstr "Thiago Maceira"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "D-Bus Interface"
 msgstr "Интерфейс към D-Bus"
@@ -628,52 +628,52 @@ msgstr ""
 "криптиран с помощта на идентификатора на GPG ключ <b>%2</b>, но този ключ не "
 "е намерен във вашата система.</qt>"
 
-#: kwalletbackend/kwalletbackend.cc:286
+#: kwalletbackend/kwalletbackend.cc:280
 #, kde-format
 msgid "Already open."
 msgstr "Вече е отворен."
 
-#: kwalletbackend/kwalletbackend.cc:288
+#: kwalletbackend/kwalletbackend.cc:282
 #, kde-format
 msgid "Error opening file."
 msgstr "Грешка при отваряне на файла."
 
-#: kwalletbackend/kwalletbackend.cc:290
+#: kwalletbackend/kwalletbackend.cc:284
 #, kde-format
 msgid "Not a wallet file."
 msgstr "Не портфейлен файл."
 
-#: kwalletbackend/kwalletbackend.cc:292
+#: kwalletbackend/kwalletbackend.cc:286
 #, kde-format
 msgid "Unsupported file format revision."
 msgstr "Неподдържан формат на файла."
 
-#: kwalletbackend/kwalletbackend.cc:296
+#: kwalletbackend/kwalletbackend.cc:290
 #, kde-format
 msgid "Unknown encryption scheme."
 msgstr "Неизвестна схема за шифроване."
 
-#: kwalletbackend/kwalletbackend.cc:298
+#: kwalletbackend/kwalletbackend.cc:292
 #, kde-format
 msgid "Corrupt file?"
 msgstr "Вероятно повреден файл"
 
-#: kwalletbackend/kwalletbackend.cc:300
+#: kwalletbackend/kwalletbackend.cc:294
 #, kde-format
 msgid "Error validating wallet integrity. Possibly corrupted."
 msgstr "Грешка при проверка цялостта на портфейла. Най-вероятно е повреден."
 
-#: kwalletbackend/kwalletbackend.cc:304
+#: kwalletbackend/kwalletbackend.cc:298
 #, kde-format
 msgid "Read error - possibly incorrect password."
 msgstr "Грешка при четене: най-вероятно грешна парола."
 
-#: kwalletbackend/kwalletbackend.cc:306
+#: kwalletbackend/kwalletbackend.cc:300
 #, kde-format
 msgid "Decryption error."
 msgstr "Грешки при разшифроване."
 
-#: kwalletbackend/kwalletbackend.cc:486
+#: kwalletbackend/kwalletbackend.cc:480
 #, kde-format
 msgid ""
 "Failed to sync wallet <b>%1</b> to disk. Error codes are:\n"

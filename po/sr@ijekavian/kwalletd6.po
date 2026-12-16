@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwalletd5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2026-11-14 16:15+0100\n"
 "Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
@@ -189,9 +189,9 @@ msgstr ""
 
 #. i18n( "&Open" ), "wallet-open"));
 #: ksecretd/ksecretd.cpp:342 ksecretd/ksecretd.cpp:429
-#: ksecretd/ksecretd.cpp:573 ksecretd/ksecretd.cpp:596
-#: ksecretd/ksecretd.cpp:607 ksecretd/ksecretd.cpp:612
-#: ksecretd/ksecretd.cpp:899 ksecretd/main.cpp:279 ksecretd/main.cpp:281
+#: ksecretd/ksecretd.cpp:562 ksecretd/ksecretd.cpp:585
+#: ksecretd/ksecretd.cpp:596 ksecretd/ksecretd.cpp:601
+#: ksecretd/ksecretd.cpp:888 ksecretd/main.cpp:271 ksecretd/main.cpp:273
 #, kde-format
 msgid "KDE Wallet Service"
 msgstr "КДЕ‑ов сервис новчаника"
@@ -244,7 +244,7 @@ msgstr ""
 "лозинку за овај новчаник, или кликните на <i>Одбиј</i> да одбијете захтјев.</"
 "qt>"
 
-#: ksecretd/ksecretd.cpp:572
+#: ksecretd/ksecretd.cpp:561
 #, kde-format
 msgid ""
 "Unable to open wallet. The wallet must be opened in order to change the "
@@ -253,7 +253,7 @@ msgstr ""
 "<qt>Не могу да отворим новчаник. Мора бити отворен да би се измијенила "
 "лозинка.</qt>"
 
-#: ksecretd/ksecretd.cpp:588
+#: ksecretd/ksecretd.cpp:577
 #, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
@@ -262,24 +262,24 @@ msgstr ""
 "<qt>Новчаник <b>%1</b> шифрован је ГПГ кључем <b>%2</b>. Употријебите алатке "
 "за <b>ГПГ</b> да измијените лозинку придружену овом кључу.</qt>"
 
-#: ksecretd/ksecretd.cpp:595
+#: ksecretd/ksecretd.cpp:584
 #, kde-format
 msgid "<qt>Please choose a new password for the wallet '<b>%1</b>'.</qt>"
 msgstr "<qt>Изаберите нову лозинку за новчаник <b>%1</b>.</qt>"
 
-#: ksecretd/ksecretd.cpp:607
+#: ksecretd/ksecretd.cpp:596
 #, kde-format
 msgid "Error re-encrypting the wallet. Password was not changed."
 msgstr "Грешка при поновном шифровању новчаника. Лозинка није измијењена."
 
-#: ksecretd/ksecretd.cpp:612
+#: ksecretd/ksecretd.cpp:601
 #, kde-format
 msgid "Error reopening the wallet. Data may be lost."
 msgstr ""
 "Грешка при поновном отварању новчанику. Може бити да су неки подаци "
 "изгубљени."
 
-#: ksecretd/ksecretd.cpp:898
+#: ksecretd/ksecretd.cpp:887
 #, kde-format
 msgid ""
 "There have been repeated failed attempts to gain access to a wallet. An "
@@ -496,47 +496,47 @@ msgstr "Тип шифровања"
 msgid "More secure but requires the setup of GPG encryption keys."
 msgstr "Безбједније, али захтијева припрему ГПГ кључева за шифровање."
 
-#: ksecretd/main.cpp:283
+#: ksecretd/main.cpp:275
 #, kde-format
 msgid "(C) 2002-2025, The KDE Developers"
 msgstr "© 2002–2025, КДЕ програмери"
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Valentin Rusu"
 msgstr "Валантен Ризи"
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Former Maintainer, GPG backend support"
 msgstr "бивши одржавалац, подршка за ГПГ позадину"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Michael Leupold"
 msgstr "Михаел Лојполд"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Former Maintainer"
 msgstr "бивши одржавалац"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "George Staikos"
 msgstr "Џорџ Стајкос"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "Former maintainer"
 msgstr "бивши одржавалац"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "Thiago Maceira"
 msgstr "Тијаго Масијеира"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "D-Bus Interface"
 msgstr "д‑бус сучеље"
@@ -635,52 +635,52 @@ msgstr ""
 "ГПГ кључем ИД‑а <b>%2</b>, али овај кључ није нађен на систему.</qt>"
 
 # >? Already open what? A wallet?
-#: kwalletbackend/kwalletbackend.cc:286
+#: kwalletbackend/kwalletbackend.cc:280
 #, kde-format
 msgid "Already open."
 msgstr "Већ отворен."
 
-#: kwalletbackend/kwalletbackend.cc:288
+#: kwalletbackend/kwalletbackend.cc:282
 #, kde-format
 msgid "Error opening file."
 msgstr "Грешка при отварању фајла."
 
-#: kwalletbackend/kwalletbackend.cc:290
+#: kwalletbackend/kwalletbackend.cc:284
 #, kde-format
 msgid "Not a wallet file."
 msgstr "Није фајл новчаника."
 
-#: kwalletbackend/kwalletbackend.cc:292
+#: kwalletbackend/kwalletbackend.cc:286
 #, kde-format
 msgid "Unsupported file format revision."
 msgstr "Неподржана ревизија фајл формата."
 
-#: kwalletbackend/kwalletbackend.cc:296
+#: kwalletbackend/kwalletbackend.cc:290
 #, kde-format
 msgid "Unknown encryption scheme."
 msgstr "Непозната шема шифровања."
 
-#: kwalletbackend/kwalletbackend.cc:298
+#: kwalletbackend/kwalletbackend.cc:292
 #, kde-format
 msgid "Corrupt file?"
 msgstr "Искварен фајл?"
 
-#: kwalletbackend/kwalletbackend.cc:300
+#: kwalletbackend/kwalletbackend.cc:294
 #, kde-format
 msgid "Error validating wallet integrity. Possibly corrupted."
 msgstr "Грешка при овјери цјеловитости новчаника. Можда је искварен."
 
-#: kwalletbackend/kwalletbackend.cc:304
+#: kwalletbackend/kwalletbackend.cc:298
 #, kde-format
 msgid "Read error - possibly incorrect password."
 msgstr "Грешка читања — можда је лозинка погрешна."
 
-#: kwalletbackend/kwalletbackend.cc:306
+#: kwalletbackend/kwalletbackend.cc:300
 #, kde-format
 msgid "Decryption error."
 msgstr "Грешка у дешифровању."
 
-#: kwalletbackend/kwalletbackend.cc:486
+#: kwalletbackend/kwalletbackend.cc:480
 #, kde-format
 msgid ""
 "Failed to sync wallet <b>%1</b> to disk. Error codes are:\n"

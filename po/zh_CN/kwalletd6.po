@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2024-04-23 19:24\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -169,9 +169,9 @@ msgstr "<qt>KDE 请求打开密码库“<b>%1</b>”。请输入此密码库的�
 
 #. i18n( "&Open" ), "wallet-open"));
 #: ksecretd/ksecretd.cpp:342 ksecretd/ksecretd.cpp:429
-#: ksecretd/ksecretd.cpp:573 ksecretd/ksecretd.cpp:596
-#: ksecretd/ksecretd.cpp:607 ksecretd/ksecretd.cpp:612
-#: ksecretd/ksecretd.cpp:899 ksecretd/main.cpp:279 ksecretd/main.cpp:281
+#: ksecretd/ksecretd.cpp:562 ksecretd/ksecretd.cpp:585
+#: ksecretd/ksecretd.cpp:596 ksecretd/ksecretd.cpp:601
+#: ksecretd/ksecretd.cpp:888 ksecretd/main.cpp:271 ksecretd/main.cpp:273
 #, kde-format
 msgid "KDE Wallet Service"
 msgstr "KDE 密码库服务"
@@ -216,14 +216,14 @@ msgstr ""
 "<qt>KDE 请求新建名为“<b>%1</b>”的密码库。请为此密码库选定一个密码，或者单击取"
 "消以拒绝应用程序的请求。</qt>"
 
-#: ksecretd/ksecretd.cpp:572
+#: ksecretd/ksecretd.cpp:561
 #, kde-format
 msgid ""
 "Unable to open wallet. The wallet must be opened in order to change the "
 "password."
 msgstr "无法打开密码库。只有在打开密码库之后才能更改密码。"
 
-#: ksecretd/ksecretd.cpp:588
+#: ksecretd/ksecretd.cpp:577
 #, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
@@ -232,22 +232,22 @@ msgstr ""
 "<qt>密码库 <b>%1</b> 使用 GPG 密钥 <b>%2</b> 进行加密。请使用 <b>GPG</b> 工具"
 "来更改该密钥的密码。</qt>"
 
-#: ksecretd/ksecretd.cpp:595
+#: ksecretd/ksecretd.cpp:584
 #, kde-format
 msgid "<qt>Please choose a new password for the wallet '<b>%1</b>'.</qt>"
 msgstr "<qt>请为密码库“<b>%1</b>”指定一个新密码。</qt>"
 
-#: ksecretd/ksecretd.cpp:607
+#: ksecretd/ksecretd.cpp:596
 #, kde-format
 msgid "Error re-encrypting the wallet. Password was not changed."
 msgstr "重新加密密码库时出错。密码未更改。"
 
-#: ksecretd/ksecretd.cpp:612
+#: ksecretd/ksecretd.cpp:601
 #, kde-format
 msgid "Error reopening the wallet. Data may be lost."
 msgstr "重新打开密码库时出错。数据可能丢失。"
 
-#: ksecretd/ksecretd.cpp:898
+#: ksecretd/ksecretd.cpp:887
 #, kde-format
 msgid ""
 "There have been repeated failed attempts to gain access to a wallet. An "
@@ -447,47 +447,47 @@ msgstr "加密类型"
 msgid "More secure but requires the setup of GPG encryption keys."
 msgstr "更安全，但需要设置 GPG 加密密钥。"
 
-#: ksecretd/main.cpp:283
+#: ksecretd/main.cpp:275
 #, kde-format
 msgid "(C) 2002-2025, The KDE Developers"
 msgstr "(C) 2002-2025, The KDE Developers"
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Valentin Rusu"
 msgstr "Valentin Rusu"
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Former Maintainer, GPG backend support"
 msgstr "前任维护者，GPG 后端程序支持"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Michael Leupold"
 msgstr "Michael Leupold"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Former Maintainer"
 msgstr "前任维护者"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "George Staikos"
 msgstr "George Staikos"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "Former maintainer"
 msgstr "前任维护者"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "Thiago Maceira"
 msgstr "Thiago Maceira"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "D-Bus Interface"
 msgstr "D-Bus 接口"
@@ -581,52 +581,52 @@ msgstr ""
 "<qt>尝试打开密码库 <b>%1</b> 时出错。此密码库使用 GPG 密钥 ID <b>%2</b> 进行"
 "加密，但在您的系统中无法找到该密钥。</qt>"
 
-#: kwalletbackend/kwalletbackend.cc:286
+#: kwalletbackend/kwalletbackend.cc:280
 #, kde-format
 msgid "Already open."
 msgstr "已经打开。"
 
-#: kwalletbackend/kwalletbackend.cc:288
+#: kwalletbackend/kwalletbackend.cc:282
 #, kde-format
 msgid "Error opening file."
 msgstr "打开文件时出错。"
 
-#: kwalletbackend/kwalletbackend.cc:290
+#: kwalletbackend/kwalletbackend.cc:284
 #, kde-format
 msgid "Not a wallet file."
 msgstr "这不是一个密码库文件。"
 
-#: kwalletbackend/kwalletbackend.cc:292
+#: kwalletbackend/kwalletbackend.cc:286
 #, kde-format
 msgid "Unsupported file format revision."
 msgstr "不支持的文件格式版本。"
 
-#: kwalletbackend/kwalletbackend.cc:296
+#: kwalletbackend/kwalletbackend.cc:290
 #, kde-format
 msgid "Unknown encryption scheme."
 msgstr "未知的加密方式。"
 
-#: kwalletbackend/kwalletbackend.cc:298
+#: kwalletbackend/kwalletbackend.cc:292
 #, kde-format
 msgid "Corrupt file?"
 msgstr "文件可能已经损坏。"
 
-#: kwalletbackend/kwalletbackend.cc:300
+#: kwalletbackend/kwalletbackend.cc:294
 #, kde-format
 msgid "Error validating wallet integrity. Possibly corrupted."
 msgstr "校验密码库完整性时出错。文件可能已损坏。"
 
-#: kwalletbackend/kwalletbackend.cc:304
+#: kwalletbackend/kwalletbackend.cc:298
 #, kde-format
 msgid "Read error - possibly incorrect password."
 msgstr "读取错误 - 密码可能不正确。"
 
-#: kwalletbackend/kwalletbackend.cc:306
+#: kwalletbackend/kwalletbackend.cc:300
 #, kde-format
 msgid "Decryption error."
 msgstr "解密错误。"
 
-#: kwalletbackend/kwalletbackend.cc:486
+#: kwalletbackend/kwalletbackend.cc:480
 #, kde-format
 msgid ""
 "Failed to sync wallet <b>%1</b> to disk. Error codes are:\n"

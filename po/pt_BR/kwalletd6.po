@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kwalletd5\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-05 00:51+0000\n"
+"POT-Creation-Date: 2026-12-16 00:58+0000\n"
 "PO-Revision-Date: 2026-10-24 07:50-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
@@ -185,9 +185,9 @@ msgstr ""
 
 #. i18n( "&Open" ), "wallet-open"));
 #: ksecretd/ksecretd.cpp:342 ksecretd/ksecretd.cpp:429
-#: ksecretd/ksecretd.cpp:573 ksecretd/ksecretd.cpp:596
-#: ksecretd/ksecretd.cpp:607 ksecretd/ksecretd.cpp:612
-#: ksecretd/ksecretd.cpp:899 ksecretd/main.cpp:279 ksecretd/main.cpp:281
+#: ksecretd/ksecretd.cpp:562 ksecretd/ksecretd.cpp:585
+#: ksecretd/ksecretd.cpp:596 ksecretd/ksecretd.cpp:601
+#: ksecretd/ksecretd.cpp:888 ksecretd/main.cpp:271 ksecretd/main.cpp:273
 #, kde-format
 msgid "KDE Wallet Service"
 msgstr "Serviço de Carteiras do KDE"
@@ -236,7 +236,7 @@ msgstr ""
 "Digite uma senha a ser usada com esta carteira ou clique em Cancelar para "
 "recusar a solicitação do aplicativo.</qt>"
 
-#: ksecretd/ksecretd.cpp:572
+#: ksecretd/ksecretd.cpp:561
 #, kde-format
 msgid ""
 "Unable to open wallet. The wallet must be opened in order to change the "
@@ -245,7 +245,7 @@ msgstr ""
 "Não é possível abrir a carteira. Ela precisa estar aberta para alterar a "
 "senha."
 
-#: ksecretd/ksecretd.cpp:588
+#: ksecretd/ksecretd.cpp:577
 #, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
@@ -255,25 +255,25 @@ msgstr ""
 "as ferramentas do <b>GPG</b> para alterar a senha associada a esta chave.</"
 "qt>"
 
-#: ksecretd/ksecretd.cpp:595
+#: ksecretd/ksecretd.cpp:584
 #, kde-format
 msgid "<qt>Please choose a new password for the wallet '<b>%1</b>'.</qt>"
 msgstr "<qt>Escolha uma nova senha para a carteira '<b>%1</b>'.</qt>"
 
-#: ksecretd/ksecretd.cpp:607
+#: ksecretd/ksecretd.cpp:596
 #, kde-format
 msgid "Error re-encrypting the wallet. Password was not changed."
 msgstr ""
 "Ocorreu um erro ao criptografar novamente a carteira. A senha não foi "
 "alterada."
 
-#: ksecretd/ksecretd.cpp:612
+#: ksecretd/ksecretd.cpp:601
 #, kde-format
 msgid "Error reopening the wallet. Data may be lost."
 msgstr ""
 "Ocorreu um erro ao abrir novamente a carteira. Os dados podem estar perdidos."
 
-#: ksecretd/ksecretd.cpp:898
+#: ksecretd/ksecretd.cpp:887
 #, kde-format
 msgid ""
 "There have been repeated failed attempts to gain access to a wallet. An "
@@ -491,47 +491,47 @@ msgstr "Tipo de criptografia"
 msgid "More secure but requires the setup of GPG encryption keys."
 msgstr "Mais seguro, mas exige a configuração de chaves de criptografia GPG."
 
-#: ksecretd/main.cpp:283
+#: ksecretd/main.cpp:275
 #, kde-format
 msgid "(C) 2002-2025, The KDE Developers"
 msgstr "(C) 2002-2025, os desenvolvedores do KDE"
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Valentin Rusu"
 msgstr "Valentin Rusu"
 
-#: ksecretd/main.cpp:284
+#: ksecretd/main.cpp:276
 #, kde-format
 msgid "Former Maintainer, GPG backend support"
 msgstr "Antigo mantenedor, suporte à infraestrutura GPG"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Michael Leupold"
 msgstr "Michael Leupold"
 
-#: ksecretd/main.cpp:285
+#: ksecretd/main.cpp:277
 #, kde-format
 msgid "Former Maintainer"
 msgstr "Mantenedor anterior"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "George Staikos"
 msgstr "George Staikos"
 
-#: ksecretd/main.cpp:286
+#: ksecretd/main.cpp:278
 #, kde-format
 msgid "Former maintainer"
 msgstr "Mantenedor anterior"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "Thiago Maceira"
 msgstr "Thiago Maceira"
 
-#: ksecretd/main.cpp:287
+#: ksecretd/main.cpp:279
 #, kde-format
 msgid "D-Bus Interface"
 msgstr "Interface D-Bus"
@@ -634,54 +634,54 @@ msgstr ""
 "criptografada com o ID de chave GPG <b>%2</b>, mas esta chave não foi "
 "encontrada no seu sistema.</qt>"
 
-#: kwalletbackend/kwalletbackend.cc:286
+#: kwalletbackend/kwalletbackend.cc:280
 #, kde-format
 msgid "Already open."
 msgstr "Já está aberta."
 
-#: kwalletbackend/kwalletbackend.cc:288
+#: kwalletbackend/kwalletbackend.cc:282
 #, kde-format
 msgid "Error opening file."
 msgstr "Erro ao abrir o arquivo."
 
-#: kwalletbackend/kwalletbackend.cc:290
+#: kwalletbackend/kwalletbackend.cc:284
 #, kde-format
 msgid "Not a wallet file."
 msgstr "Não é um arquivo de carteira."
 
-#: kwalletbackend/kwalletbackend.cc:292
+#: kwalletbackend/kwalletbackend.cc:286
 #, kde-format
 msgid "Unsupported file format revision."
 msgstr "A versão do formato do arquivo não é suportada."
 
-#: kwalletbackend/kwalletbackend.cc:296
+#: kwalletbackend/kwalletbackend.cc:290
 #, kde-format
 msgid "Unknown encryption scheme."
 msgstr "Esquema de criptografia desconhecido."
 
-#: kwalletbackend/kwalletbackend.cc:298
+#: kwalletbackend/kwalletbackend.cc:292
 #, kde-format
 msgid "Corrupt file?"
 msgstr "O arquivo está corrompido?"
 
-#: kwalletbackend/kwalletbackend.cc:300
+#: kwalletbackend/kwalletbackend.cc:294
 #, kde-format
 msgid "Error validating wallet integrity. Possibly corrupted."
 msgstr ""
 "Ocorreu um erro ao validar a integridade da carteira. Ela pode estar "
 "corrompida."
 
-#: kwalletbackend/kwalletbackend.cc:304
+#: kwalletbackend/kwalletbackend.cc:298
 #, kde-format
 msgid "Read error - possibly incorrect password."
 msgstr "Erro de leitura - a senha pode estar incorreta."
 
-#: kwalletbackend/kwalletbackend.cc:306
+#: kwalletbackend/kwalletbackend.cc:300
 #, kde-format
 msgid "Decryption error."
 msgstr "Ocorreu um erro na descriptografia."
 
-#: kwalletbackend/kwalletbackend.cc:486
+#: kwalletbackend/kwalletbackend.cc:480
 #, kde-format
 msgid ""
 "Failed to sync wallet <b>%1</b> to disk. Error codes are:\n"
