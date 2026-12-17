@@ -6,7 +6,6 @@ Dependencies:
     'frameworks/kconfig': '@same'
     'frameworks/kcoreaddons': '@same'
     'frameworks/kdbusaddons': '@same'
-    'frameworks/kiconthemes': '@same'
     'frameworks/ki18n': '@same'
     'frameworks/knotifications': '@same'
     'frameworks/kwindowsystem': '@same'
