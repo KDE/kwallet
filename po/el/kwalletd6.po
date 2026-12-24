@@ -6,20 +6,21 @@
 # Antonis Geralis <capoiosct@gmail.com>, 2013, 2014.
 # Dimitris Kardarakos <dimkard@gmail.com>, 2014, 2015, 2016.
 # Stelios <sstavra@gmail.com>, 2020, 2021.
+# SPDX-FileCopyrightText: 2026 Petros Vidalis <pvidalis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kwalletd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 00:58+0000\n"
-"PO-Revision-Date: 2021-07-04 09:26+0300\n"
-"Last-Translator: Stelios <sstavra@gmail.com>\n"
+"PO-Revision-Date: 2026-12-23 23:42+0200\n"
+"Last-Translator: Petros Vidalis <pvidalis@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
 "Language: el\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 20.04.2\n"
+"X-Generator: Lokalize 25.12.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -32,22 +33,18 @@ msgid "Your emails"
 msgstr "manolis@koppermind.homelinux.org"
 
 #: ksecretd/knewwalletdialog.cpp:51
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt>KDE has requested to create a new wallet named '<b>%1</b>'. This is "
-#| "used to store sensitive data in a secure fashion. Please choose the new "
-#| "wallet's type below or click cancel to deny the application's request.</"
-#| "qt>"
+#, kde-format
 msgid ""
 "<qt>KDE has requested to create a new wallet named '<b>%1</b>'. This is used "
 "to securely store sensitive data, such as account passwords. Choose the type "
 "of the new wallet below or click Cancel to deny the application's request.</"
 "qt>"
 msgstr ""
-"<qt>Το KDE ζήτησε τη δημιουργία ενός νέου πορτοφολιού με όνομα '<b>%1</b>'. "
-"Αυτό χρησιμοποιείται για την αποθήκευση ευαίσθητων δεδομένων με έναν ασφαλή "
-"τρόπο. Παρακαλώ επιλέξτε τον τύπο του νέου πορτοφολιού ή πατήστε ακύρωση για "
-"να αρνηθείτε την αίτηση της εφαρμογής.</qt>"
+"<qt>Το KDE ζήτησε να δημιουργηθεί ένα νέο πορτοφόλι με όνομα «<b>%1</b>». Το "
+"πορτοφόλι χρησιμεύει για την ασφαλή αποθήκευση ευαίσθητων δεδομένων, όπως οι "
+"κωδικοί πρόσβασης σε λογαριασμούς. Επιλέξτε παρακάτω τον τύπο του νέου "
+"πορτοφολιού ή πατήστε «Ακύρωση» για να απορρίψετε το αίτημα της εφαρμογής.</"
+"qt>"
 
 #: ksecretd/knewwalletdialog.cpp:115 ksecretd/knewwalletdialog.cpp:122
 #: ksecretd/kwalletwizard.cpp:151 ksecretd/kwalletwizard.cpp:157
@@ -71,27 +68,31 @@ msgid ""
 "back and use Blowfish encryption instead, which only requires a password.</"
 "item></list>"
 msgstr ""
+"Δεν βρέθηκαν κατάλληλα κλειδιά κρυπτογράφησης GPG. Για να δημιουργήσετε ένα "
+"κλειδί, επιλέξτε μία από τις παρακάτω δυνατότητες:<list><item>Εγκαταστήστε "
+"το Kleopatra και χρησιμοποιήστε το για να δημιουργήσετε ένα νέο κλειδί. "
+"Δείτε τις <link url='https://docs.kde.org/stable_kf6/en/kleopatra/kleopatra/"
+"functions-newkey.html'>οδηγίες</link>.</item><item>Ανοίξτε ένα τερματικό και "
+"πληκτρολογήστε <command>gpg --full-gen-key</command>.</item><item>Επιστρέψτε "
+"στο προηγούμενο βήμα και επιλέξτε κρυπτογράφηση Blowfish, η οποία απαιτεί "
+"μόνο έναν κωδικό πρόσβασης.</item></list>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ksecretd/knewwalletdialoggpg.ui:17
-#, fuzzy, kde-format
-#| msgid "Please select the signing key from the list below:"
+#, kde-format
 msgid "Select the signing key from the list below:"
 msgstr "Παρακαλώ επιλέξτε το κλειδί υπογραφής από την παρακάτω λίστα:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ksecretd/knewwalletdialoggpg.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><span style=\" font-weight:600;\">NOTE:</span> this "
-#| "list shows only &quot;ultimate-level&quot; trusted keys</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p><span style=\" font-weight:600;\">Note:</span> this "
 "list shows only &quot;ultimate-level&quot; trusted keys</p></body></html>"
 msgstr ""
-"<html><head/><body><p><span style=\" font-weight:600;\">ΣΗΜΕΙΩΣΗ:</span> η "
-"λίστα αυτή περιέχει μόνο τα έμπιστα κλειδιά &quot;απόλυτου επιπέδου "
-"(ultimate)&quot; </p></body></html>"
+"<html><head/><body><p><span style=\" font-weight:600;\">Σημείωση:</span> Στη "
+"λίστα εμφανίζονται μόνο κλειδιά με επίπεδο εμπιστοσύνης &quot;Απόλυτη&quot;</"
+"p></body></html>"
 
 #. i18n: ectx: property (text), widget (QTableWidget, listCertificates)
 #: ksecretd/knewwalletdialoggpg.ui:59
@@ -115,13 +116,13 @@ msgstr "Key-ID"
 #: ksecretd/knewwalletdialoggpg.ui:77
 #, kde-format
 msgid "Refresh"
-msgstr ""
+msgstr "Ανανέωση"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, reloadCertificates)
 #: ksecretd/knewwalletdialoggpg.ui:80
 #, kde-format
 msgid "Refresh the list of GPG certificates."
-msgstr ""
+msgstr "Ανανέωση της λίστας πιστοποιητικών GPG."
 
 #. i18n: ectx: property (comment), widget (KTitleWidget, ktitlewidget)
 #: ksecretd/knewwalletdialogintro.ui:17 ksecretd/kwalletwizardpageintro.ui:17
@@ -131,32 +132,26 @@ msgstr "Το σύστημα πορτοφολιού του KDE"
 
 #. i18n: ectx: property (text), widget (QLabel, labelIntro)
 #: ksecretd/knewwalletdialogintro.ui:30
-#, fuzzy, no-c-format, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The application '<span style=\" font-weight:600;\">"
-#| "%1</span>' has requested to open the KDE wallet. This is used to store "
-#| "sensitive data in a secure fashion. Please choose the new wallet's type "
-#| "below or click cancel to deny the application's request.</p></body></html>"
+#, no-c-format, kde-format
 msgid ""
 "<html><head/><body><p>The application '<span style=\" font-weight:600;\">%1</"
 "span>' has requested to open the KDE wallet. This is used to securely store "
 "sensitive data, such as account passwords. Choose the type of the new wallet "
 "below or click Cancel to deny the application's request.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Η εφαρμογή '<span style=\" font-weight:600;\">%1</"
-"span>' ζήτησε το άνοιγμα του πορτοφολιού του KDE. Αυτό χρησιμοποιείται για "
-"την αποθήκευση ευαίσθητων δεδομένων με έναν ασφαλή τρόπο. Παρακαλώ επιλέξτε "
-"τον τύπο του νέου πορτοφολιού ή πατήστε ακύρωση για να αρνηθείτε την αίτηση "
-"της εφαρμογής.</p></body></html>"
+"<html><head/><body><p>Η εφαρμογή «<span style=\" font-weight:600;\">%1</"
+"span>» ζήτησε να ανοίξει το πορτοφόλι του KDE. Το πορτοφόλι χρησιμεύει για "
+"την ασφαλή αποθήκευση ευαίσθητων δεδομένων, όπως οι κωδικοί πρόσβασης σε "
+"λογαριασμούς. Επιλέξτε παρακάτω τον τύπο του νέου πορτοφολιού ή πατήστε "
+"«Ακύρωση» για να απορρίψετε το αίτημα της εφαρμογής.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioBlowfish)
 #. i18n: ectx: property (text), widget (QRadioButton, _radioBlowfish)
 #: ksecretd/knewwalletdialogintro.ui:66
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:55
-#, fuzzy, kde-format
-#| msgid "Classic, blowfish encrypted file"
+#, kde-format
 msgid "Blowfish encryption"
-msgstr "Κλασσική διαμόρφωση, αρχείο κρυπτογραφημένο με blowfish"
+msgstr "Κρυπτογράφηση Blowfish"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/knewwalletdialogintro.ui:73
@@ -165,6 +160,8 @@ msgstr "Κλασσική διαμόρφωση, αρχείο κρυπτογραφ
 msgid ""
 "Password-protected, so it does not require the setup of encryption keys."
 msgstr ""
+"Προστατεύεται με κωδικό πρόσβασης, οπότε δεν χρειάζεται να ρυθμίσετε κλειδιά "
+"κρυπτογράφησης."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioGpg)
 #. i18n: ectx: property (text), widget (QRadioButton, _radioGpg)
@@ -172,13 +169,15 @@ msgstr ""
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:72
 #, kde-format
 msgid "GPG encryption"
-msgstr ""
+msgstr "Κρυπτογράφηση GPG"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/knewwalletdialogintro.ui:90
 #, kde-format
 msgid "More secure, but requires the setup of GPG encryption keys."
 msgstr ""
+"Παρέχει μεγαλύτερη ασφάλεια, αλλά απαιτεί τη ρύθμιση κλειδιών κρυπτογράφησης "
+"GPG."
 
 #: ksecretd/ksecretd.cpp:334
 #, kde-format
@@ -253,18 +252,14 @@ msgstr ""
 "τροποποιηθεί ο κωδικός πρόσβασης."
 
 #: ksecretd/ksecretd.cpp:577
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
-#| "<b>GPG</b> tools (such as <b>kleopatra</b>) to change the passphrase "
-#| "associated to that key.</qt>"
+#, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
 "<b>GPG</b> tools to change the passphrase associated to that key.</qt>"
 msgstr ""
-"<qt>Το <b>%1</b> πορτοφόλι είναι κρυπτογραφημένο με τη χρήση κλειδιού GPG <b>"
-"%2</b>. Παρακαλώ χρησιμοποιήστε εργαλεία <b>GPG</b> (όπως το <b>kleopatra</"
-"b>) για να αλλάξετε το συνθηματικό που σχετίζεται με αυτό το κλειδί.</qt>"
+"<qt>Το πορτοφόλι <b>%1</b> είναι κρυπτογραφημένο με το κλειδί GPG <b>%2</b>. "
+"Χρησιμοποιήστε τα εργαλεία του <b>GPG</b> για να αλλάξετε το συνθηματικό "
+"αυτού του κλειδιού.</qt>"
 
 #: ksecretd/ksecretd.cpp:584
 #, kde-format
@@ -318,17 +313,7 @@ msgstr "Οι κωδικοί πρόσβασης δεν ταιριάζουν."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_3)
 #: ksecretd/kwalletwizardpageexplanation.ui:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The KDE Wallet system stores your data in a <span "
-#| "style=\" font-style:italic;\">wallet</span> file on your local hard disk. "
-#| "The data is only written in the encrypted form of your choice - blowfish "
-#| "algorithm with your password as the key or using a GPG encryption key. "
-#| "When a wallet is opened, the wallet manager application will launch and "
-#| "display an icon in the system tray. You can use this application to "
-#| "manage all of your wallets. It even permits you to drag wallets and "
-#| "wallet contents, allowing you to easily copy a wallet to a remote system."
-#| "</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>The KDE Wallet system stores your data in a <span "
 "style=\" font-style:italic;\">wallet</span> file on your local hard disk. "
@@ -340,27 +325,19 @@ msgid ""
 "easily copy a wallet to a remote system.</p></body></html>"
 msgstr ""
 "<html><head/><body><p>Το σύστημα πορτοφολιού του KDE αποθηκεύει τα δεδομένα "
-"σας σε ένα αρχείο <span style=\" font-style:italic;\">πορτοφόλι</span> στον "
-"τοπικό σκληρό σας δίσκο. Τα δεδομένα γράφονται μόνο σε κρυπτογραφημένη μορφή "
-"της επιλογής σας - με τον αλγόριθμο blowfish με τον κωδικό σας να "
-"χρησιμοποιείται για κλειδί ή με κλειδί κρυπτογράφησης GPG. Όταν ανοιχτεί το "
-"πορτοφόλι, η εφαρμογή διαχειριστή πορτοφολιού θα εκτελέσει και εμφανίσει ένα "
-"εικονίδιο στο πλαίσιο συστήματος. Μπορείτε να χρησιμοποιήσετε αυτή την "
-"εφαρμογή για τη διαχείριση των πορτοφολιών σας. Σας επιτρέπει ακόμα να "
-"σύρετε πορτοφόλια και περιεχόμενα πορτοφολιού, για την εύκολη αντιγραφή ενός "
-"πορτοφολιού σε ένα απομακρυσμένο σύστημα.</p></body></html>"
+"σας σε ένα αρχείο <span style=\" font-style:italic;\">πορτοφολιού</span> "
+"στον τοπικό σας σκληρό δίσκο. Τα δεδομένα κρυπτογραφούνται με τη μέθοδο που "
+"επιλέγετε, είτε με τον αλγόριθμο Blowfish και τον κωδικό πρόσβασής σας ως "
+"κλειδί είτε με το GPG και ένα κλειδί κρυπτογράφησης. Όταν ανοίγετε ένα "
+"πορτοφόλι, ξεκινά ο διαχειριστής πορτοφολιών και εμφανίζεται το εικονίδιό "
+"του στο πλαίσιο συστήματος. Με αυτή την εφαρμογή μπορείτε να διαχειρίζεστε "
+"όλα τα πορτοφόλια σας. Υποστηρίζει επίσης τη μεταφορά και απόθεση "
+"πορτοφολιών και των περιεχομένων τους, ώστε να αντιγράφετε εύκολα ένα "
+"πορτοφόλι σε απομακρυσμένο σύστημα.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ksecretd/kwalletwizardpagegpgkey.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The GPG-based wallet use a GPG encryption key to "
-#| "securely encrypt data on disk. The key must be available when decrypting "
-#| "is needed or your wallet will not be accessible. For example, if you "
-#| "choose a SmartCard-based encryption key, the GPG system will prompt you "
-#| "to enter it and its associated PIN when attempting to open the wallet. "
-#| "<span style=\" font-weight:600;\">NOTE:</span> this list contains only "
-#| "&quot;ultimate-level&quot; trusted keys.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>The GPG-based wallet uses a GPG encryption key to "
 "securely encrypt data on disk. The key must be available when the wallet is "
@@ -370,33 +347,25 @@ msgid ""
 "font-weight:600;\">Note:</span> this list contains only &quot;ultimate-"
 "level&quot; trusted keys.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Το πορτοφόλι με βάση το GPG χρησιμοποιεί ένα κλειδί "
-"κρυπτογράφησης GPG για την ασφαλή κρυπτογράφηση δεδομένων στο δίσκο. Το "
-"κλειδί πρέπει να είναι διαθέσιμο όταν επιχειρείται αποκρυπτογράφηση αλλιώς "
-"το πορτοφόλι σας δεν θα είναι προσβάσιμο. Για παράδειγμα, αν επιλέξετε ένα "
-"κλειδί κρυπτογράφησης με βάση την Έξυπνη κάρτα, το σύστημα GPG θα σας "
-"ζητήσει να την εισάγετε και το σχετικό PIN, στην προσπάθεια σας να ανοίξετε "
-"το πορτοφόλι. <span style=\" font-weight:600;\">ΣΗΜΕΙΩΣΗ:</span> η λίστα "
-"αυτή περιέχει μόνο τα έμπιστα κλειδιά &quot;απόλυτου επιπέδου "
-"(ultimate)&quot; .</p></body></html>"
+"<html><head/><body><p>Το πορτοφόλι GPG χρησιμοποιεί ένα κλειδί "
+"κρυπτογράφησης GPG για να κρυπτογραφεί με ασφάλεια τα δεδομένα στον δίσκο. "
+"Για να έχετε πρόσβαση στο πορτοφόλι σας, το κλειδί πρέπει να είναι διαθέσιμο "
+"κατά την αποκρυπτογράφηση. Για παράδειγμα, αν επιλέξετε κλειδί "
+"κρυπτογράφησης που βρίσκεται σε έξυπνη κάρτα, όταν επιχειρήσετε να ανοίξετε "
+"το πορτοφόλι θα σας ζητηθεί να εισαγάγετε την κάρτα και να πληκτρολογήσετε "
+"το PIN της. <span style=\" font-weight:600;\">Σημείωση:</span> Η λίστα "
+"περιλαμβάνει μόνο κλειδιά με επίπεδο εμπιστοσύνης &quot;Απόλυτη&quot;.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ksecretd/kwalletwizardpagegpgkey.ui:42
-#, fuzzy, kde-format
-#| msgid "Select encryption GPG key:"
+#, kde-format
 msgid "Select GPG encryption key:"
 msgstr "Επιλέξτε κλειδί κρυπτογράφησης GPG:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ksecretd/kwalletwizardpagegpgkey.ui:81
-#, fuzzy, kde-format
-#| msgid ""
-#| "Unable to locate at least one <b>encrypting GPG key</b>. KDE Wallet needs "
-#| "such <b>encrypting key</b> to securely store passwords or other sensitive "
-#| "data on disk. If you still want to setup a GPG-based wallet, then cancel "
-#| "this wizard, set-up an <b>encrypting GPG key</b>, then retry this "
-#| "assistant. Otherwise, you may still click back, then choose a classic, "
-#| "blowfish encrypted file format on the previous page."
+#, kde-format
 msgid ""
 "Unable to locate at least one GPG encryption key. KDE Wallet needs a GPG "
 "encryption key to securely store passwords or other sensitive data on disk. "
@@ -405,34 +374,28 @@ msgid ""
 "previous page and select Blowfish encryption, which does not require an "
 "encryption key."
 msgstr ""
-"Αδύνατος ο εντοπισμός ενός <b>κλειδιού κρυπτογράφησης GPG</b>. Το πορτοφόλι "
-"του KDE χρησιμοποιεί ένα <b>κλειδί κρυπτογράφησης</b> για την αποθήκευση "
-"κωδικών και άλλων ευαίσθητων δεδομένων με ασφάλεια στο δίσκο. Εάν θέλετε "
-"ακόμα να ρυθμίσετε ένα πορτοφόλι με βάση το GPG, τότε ακυρώστε αυτόν τον "
-"βοηθό, διαμορφώστε ένα <b>κλειδί κρυπτογράφησης GPG</b> και προσπαθήστε "
-"ξανά. Διαφορετικά, μπορείτε ακόμα να κάνετε κλικ στο προηγούμενο και "
-"επιλέξτε την κλασσική διαμόρφωση αρχείου κρυπτογραφημένου με blowfish στην "
-"προηγούμενη σελίδα."
+"Δεν βρέθηκε κανένα κλειδί κρυπτογράφησης GPG. Το πορτοφόλι του KDE "
+"χρειάζεται ένα κλειδί κρυπτογράφησης GPG για να αποθηκεύει με ασφάλεια "
+"κωδικούς πρόσβασης ή άλλα ευαίσθητα δεδομένα στον δίσκο. Αν εξακολουθείτε να "
+"θέλετε να ρυθμίσετε ένα πορτοφόλι GPG, κλείστε αυτόν τον οδηγό, δημιουργήστε "
+"ένα κλειδί κρυπτογράφησης και επιστρέψτε στον οδηγό. Διαφορετικά, μπορείτε "
+"να επιστρέψετε στην προηγούμενη σελίδα και να επιλέξετε κρυπτογράφηση "
+"Blowfish, η οποία δεν απαιτεί κλειδί κρυπτογράφησης."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: ksecretd/kwalletwizardpageintro.ui:30
-#, fuzzy, kde-format
-#| msgid ""
-#| "Welcome to KWallet, the KDE Wallet System.  KWallet allows you to store "
-#| "your passwords and other personal information on disk in an encrypted "
-#| "file, preventing others from viewing the information.  This wizard will "
-#| "tell you about KWallet and help you configure it for the first time."
+#, kde-format
 msgid ""
 "Welcome to KWallet, the KDE Wallet System. KWallet allows you to store your "
 "passwords and other sensitive information on disk in an encrypted file, "
 "preventing unauthorized access. This wizard will help you set up KWallet for "
 "the first time."
 msgstr ""
-"Καλώς ήρθατε στο KWallet, το σύστημα πορτοφολιού του KDE. Το  KWallet σας "
-"επιτρέπει να αποθηκεύσετε κωδικούς και άλλες προσωπικές πληροφορίες στο "
-"δίσκο σε ένα κρυπτογραφημένο αρχείο, εμποδίζοντας τους άλλους να δουν αυτές "
-"τις πληροφορίες. Αυτός ο μάγος θα σας ενημερώσει σχετικά με το KWallet και "
-"θα σας βοηθήσει στη ρύθμισή του για την πρώτη φορά."
+"Καλώς ήρθατε στο KWallet, το σύστημα πορτοφολιού του KDE. Με το KWallet "
+"μπορείτε να αποθηκεύετε τους κωδικούς πρόσβασης και άλλες ευαίσθητες "
+"πληροφορίες σε ένα κρυπτογραφημένο αρχείο στον δίσκο, ώστε να αποτρέπεται η "
+"μη εξουσιοδοτημένη πρόσβαση. Αυτός ο οδηγός θα σας βοηθήσει με την αρχική "
+"ρύθμιση του KWallet."
 
 #. i18n: ectx: property (text), widget (QRadioButton, _basic)
 #: ksecretd/kwalletwizardpageintro.ui:69
@@ -454,6 +417,10 @@ msgid ""
 "default settings work for most users, you can modify them if needed. "
 "Additional adjustments can be made on the KWallet settings page."
 msgstr ""
+"Με το KWallet μπορείτε να ρυθμίσετε το επίπεδο ασφάλειας των προσωπικών σας "
+"δεδομένων. Οι προεπιλεγμένες ρυθμίσεις καλύπτουν τους περισσότερους χρήστες, "
+"αλλά μπορείτε να τις αλλάξετε αν χρειάζεται. Θα βρείτε περισσότερες επιλογές "
+"στη σελίδα ρυθμίσεων του KWallet."
 
 #. i18n: ectx: property (text), widget (QCheckBox, _closeIdle)
 #: ksecretd/kwalletwizardpageoptions.ui:48
@@ -471,37 +438,27 @@ msgstr ""
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: ksecretd/kwalletwizardpagepassword.ui:16
-#, fuzzy, kde-format
-#| msgid ""
-#| "Various applications may attempt to use the KDE wallet to store passwords "
-#| "or other information such as web form data and cookies.  If you would "
-#| "like these applications to use the wallet, you must enable it now and "
-#| "choose a password.  The password you choose <i>cannot</i> be recovered if "
-#| "it is lost, and will allow anyone who knows it to obtain all the "
-#| "information contained in the wallet."
+#, kde-format
 msgid ""
 "Various applications may request access to the KDE wallet to store "
 "passwords, web form data, or cookies. To allow this, enable the wallet and "
 "set a password. Note that the password <i>cannot</i> be recovered if lost "
 "and grants full access to all information stored in the wallet."
 msgstr ""
-"Διάφορες εφαρμογές μπορεί να προσπαθήσουν να χρησιμοποιήσουν το πορτοφόλι "
-"του KDE για την αποθήκευση κωδικών ή άλλων πληροφοριών όπως δεδομένα από "
-"φόρμες ιστού και cookies. Αν επιθυμείτε αυτές οι εφαρμογές να χρησιμοποιούν "
-"το πορτοφόλι, πρέπει να το ενεργοποιήσετε και να επιλέξετε έναν κωδικό. Ο "
-"κωδικός που θα επιλέξετε <i>δεν μπορεί</i> να επανέλθει αν χαθεί, και θα "
-"επιτρέπει σε οποιονδήποτε τον γνωρίζει να ανακτήσει όλες τις πληροφορίες που "
-"περιέχονται στο πορτοφόλι."
+"Διάφορες εφαρμογές ενδέχεται να ζητήσουν πρόσβαση στο πορτοφόλι του KDE για "
+"να αποθηκεύσουν κωδικούς πρόσβασης, δεδομένα από φόρμες ιστού ή cookies. Για "
+"να το επιτρέψετε, ενεργοποιήστε το πορτοφόλι και ορίστε έναν κωδικό "
+"πρόσβασης. Λάβετε υπόψη ότι αν χάσετε τον κωδικό, <i>δεν μπορείτε</i> να τον "
+"ανακτήσετε. Όποιος τον γνωρίζει έχει πλήρη πρόσβαση σε όλες τις πληροφορίες "
+"που είναι αποθηκευμένες στο πορτοφόλι."
 
 #. i18n: ectx: property (text), widget (QCheckBox, _useWallet)
 #: ksecretd/kwalletwizardpagepassword.ui:29
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:30
-#, fuzzy, kde-format
-#| msgid "Yes, I wish to use the KDE wallet to store my personal information."
+#, kde-format
 msgid "Use the KDE wallet to store sensitive information"
 msgstr ""
-"Ναι, επιθυμώ να χρησιμοποιήσω το πορτοφόλι του KDE για την αποθήκευση των "
-"προσωπικών μου πληροφοριών."
+"Χρήση του πορτοφολιού του KDE για την αποθήκευση ευαίσθητων πληροφοριών"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
 #: ksecretd/kwalletwizardpagepassword.ui:88
@@ -519,17 +476,7 @@ msgstr "Επαλήθευση κωδικού πρόσβασης:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Various applications may attempt to use the KDE "
-#| "wallet to store passwords or other information such as web form data and "
-#| "cookies. If you would like these applications to use the wallet, you must "
-#| "enable it now and choose method for its encryption.</p><p>GPG method is "
-#| "more secure, but you must have configured at least one encrypting key on "
-#| "your system.</p><p>If you choose the classic format, be warned that the "
-#| "password you choose <span style=\" font-style:italic;\">cannot</span> be "
-#| "recovered if it is lost, and will allow anyone who knows it to obtain all "
-#| "the information contained in the wallet.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Various applications may request access to the KDE "
 "wallet to store passwords, web form data, or cookies. To allow this, enable "
@@ -539,36 +486,35 @@ msgid ""
 "style=\" font-style:italic;\">cannot</span> be recovered if lost and grants "
 "full access to all information stored in the wallet.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Διάφορες εφαρμογές μπορεί να προσπαθήσουν να "
-"χρησιμοποιήσουν το πορτοφόλι του KDE για την αποθήκευση κωδικών ή άλλων "
-"πληροφοριών όπως δεδομένα από φόρμες ιστού και cookies. Αν επιθυμείτε αυτές "
-"οι εφαρμογές να χρησιμοποιούν το πορτοφόλι, πρέπει να το ενεργοποιήσετε και "
-"να επιλέξετε μία μέθοδο για την κρυπτογράφηση.</p><p>Η μέθοδος GPG είναι "
-"περισσότερο ασφαλής αλλά θα πρέπει να έχει διαμορφωθεί τουλάχιστον ένα "
-"κλειδί κρυπτογράφησης στο σύστημά σας.</p><p>Εάν επιλέξετε την κλασσική "
-"διαμόρφωση, θα πρέπει να σας ενημερώσουμε ότι ο κωδικός που θα επιλέξετε "
-"<span style=\" font-style:italic;\">δεν μπορεί</span> να επανέλθει αν χαθεί, "
-"και θα επιτρέπει σε οποιονδήποτε τον γνωρίζει να ανακτήσει όλες τις "
-"πληροφορίες που περιέχονται στο πορτοφόλι.</p></body></html>"
+"<html><head/><body><p>Διάφορες εφαρμογές ενδέχεται να ζητήσουν πρόσβαση στο "
+"πορτοφόλι του KDE για να αποθηκεύσουν κωδικούς πρόσβασης, δεδομένα από "
+"φόρμες ιστού ή cookies. Για να το επιτρέψετε, ενεργοποιήστε το πορτοφόλι και "
+"επιλέξτε μέθοδο κρυπτογράφησης. </p><p>Η κρυπτογράφηση GPG είναι πιο "
+"ασφαλής, αλλά πρέπει να έχετε ρυθμίσει τουλάχιστον ένα κλειδί κρυπτογράφησης "
+"στο σύστημά σας.</p><p>Αν επιλέξετε την κλασική μορφή, λάβετε υπόψη ότι αν "
+"χάσετε τον κωδικό πρόσβασης, <span style=\" font-style:italic;\">δεν "
+"μπορείτε</span> να τον ανακτήσετε. Όποιος τον γνωρίζει έχει πλήρη πρόσβαση "
+"σε όλες τις πληροφορίες που είναι αποθηκευμένες στο πορτοφόλι.</p></body></"
+"html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, _groupBox)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:46
-#, fuzzy, kde-format
-#| msgid "Decryption error."
+#, kde-format
 msgid "Encryption type"
-msgstr "Σφάλμα αποκρυπτογράφησης."
+msgstr "Τύπος κρυπτογράφησης"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:82
 #, kde-format
 msgid "More secure but requires the setup of GPG encryption keys."
 msgstr ""
+"Παρέχει μεγαλύτερη ασφάλεια, αλλά απαιτεί τη ρύθμιση κλειδιών κρυπτογράφησης "
+"GPG."
 
 #: ksecretd/main.cpp:275
-#, fuzzy, kde-format
-#| msgid "(C) 2002-2013, The KDE Developers"
+#, kde-format
 msgid "(C) 2002-2025, The KDE Developers"
-msgstr "(C) 2002-2013, Οι προγραμματιστές του KDE"
+msgstr "(C) 2002-2025, Οι προγραμματιστές του KDE"
 
 #: ksecretd/main.cpp:276
 #, kde-format
@@ -576,10 +522,9 @@ msgid "Valentin Rusu"
 msgstr "Valentin Rusu"
 
 #: ksecretd/main.cpp:276
-#, fuzzy, kde-format
-#| msgid "Maintainer, GPG backend support"
+#, kde-format
 msgid "Former Maintainer, GPG backend support"
-msgstr "Συντηρητής, σύστημα υποστήριξης GPG"
+msgstr "Πρώην συντηρητής, σύστημα υποστήριξης GPG"
 
 #: ksecretd/main.cpp:277
 #, kde-format
@@ -771,6 +716,8 @@ msgstr ""
 #, kde-format
 msgid "Migrating the wallet \"%1\". Please provide the password to unlock."
 msgstr ""
+"Γίνεται μεταφορά του πορτοφολιού «%1». Δώστε τον κωδικό πρόσβασης για να το "
+"ξεκλειδώσετε."
 
 #: kwalletd/main.cpp:31
 #, kde-format
@@ -780,82 +727,78 @@ msgstr "kwalletd"
 #: kwalletd/main.cpp:33
 #, kde-format
 msgid "A KWallet compatibility service, wrapping upon Secret Service"
-msgstr ""
+msgstr "Υπηρεσία συμβατότητας του KWallet που χρησιμοποιεί το Secret Service"
 
 #: kwalletd/main.cpp:35
-#, fuzzy, kde-format
-#| msgid "(C) 2002-2013, The KDE Developers"
+#, kde-format
 msgid "(C) 2025, The KDE Developers"
-msgstr "(C) 2002-2013, Οι προγραμματιστές του KDE"
+msgstr "(C) 2025, Οι προγραμματιστές του KDE"
 
 #: kwalletd/main.cpp:37
 #, kde-format
 msgid "Marco Martin"
-msgstr ""
+msgstr "Marco Martin"
 
 #: kwalletd/main.cpp:37
 #, kde-format
 msgid "Author"
-msgstr ""
+msgstr "Συγγραφέας"
 
 #: kwalletd/secretserviceclient.cpp:262
 #, kde-format
 msgid "Item not found"
-msgstr ""
+msgstr "Το αντικείμενο δεν βρέθηκε"
 
 #: kwalletd/secretserviceclient.cpp:282
 #, kde-format
 msgid "Could not connect to Secret Service"
-msgstr ""
+msgstr "Αδυναμία σύνδεσης με το Secret Service"
 
 #: kwalletd/secretserviceclient.cpp:482
 #, kde-format
 msgid "Unable to unlock collectionName %1"
-msgstr ""
+msgstr "Αδυναμία ξεκλειδώματος της συλλογής «%1»"
 
 #: kwalletd/secretserviceclient.cpp:575
 #, kde-format
 msgid "No collections"
-msgstr ""
+msgstr "Δεν υπάρχουν συλλογές"
 
 #: kwalletd/secretserviceclient.cpp:612 kwalletd/secretserviceclient.cpp:659
 #: kwalletd/secretserviceclient.cpp:762
 #, kde-format
 msgid "No entries"
-msgstr ""
+msgstr "Δεν υπάρχουν καταχωρίσεις"
 
 #: kwalletd/secretserviceclient.cpp:677
 #, kde-format
 msgid "Entry not found, key: %1, folder: %2"
-msgstr ""
+msgstr "Η καταχώριση δεν βρέθηκε, κλειδί: %1, φάκελος: %2"
 
 #: kwalletd/secretserviceclient.cpp:786
 #, kde-format
 msgid "Unable to unlock item"
-msgstr ""
+msgstr "Αδυναμία ξεκλειδώματος του αντικειμένου"
 
 #: kwalletd/secretserviceclient.cpp:829 kwalletd/secretserviceclient.cpp:947
 #, kde-format
 msgid "Entry to rename not found"
-msgstr ""
+msgstr "Δεν βρέθηκε η καταχώριση προς μετονομασία"
 
 #: kwalletd/secretserviceclient.cpp:836
-#, fuzzy, kde-format
-#| msgid "* SKIPPING entry %1 in folder %2 as it seems already migrated"
+#, kde-format
 msgid "Entry named %1 in folder %2 and wallet %3 already exists."
-msgstr ""
-"* ΠΑΡΑΒΛΕΨΗ καταχώρησης %1 για τον φάκελο %2 καθώς φαίνεται πως έχει ήδη "
-"μεταφερθεί"
+msgstr "Υπάρχει ήδη καταχώριση με όνομα %1 στον φάκελο %2 του πορτοφολιού %3."
 
 #: kwalletd/secretserviceclient.cpp:851 kwalletd/secretserviceclient.cpp:866
 #, kde-format
 msgid "Entry to rename incomplete"
-msgstr ""
+msgstr "Η καταχώριση προς μετονομασία είναι ελλιπής"
 
 #: kwalletd/secretserviceclient.cpp:911
 #, kde-format
 msgid "Failed to create SecretValue"
-msgstr ""
+msgstr "Αποτυχία δημιουργίας του SecretValue"
 
 #~ msgid ""
 #~ "Seems that your system has no keys suitable for encryption. Please set-up "
