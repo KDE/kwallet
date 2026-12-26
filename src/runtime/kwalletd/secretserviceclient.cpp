@@ -539,7 +539,7 @@ void SecretServiceClient::setDefaultCollection(const QString &collectionName, bo
 
     *ok = secret_service_set_alias_sync(m_service.get(), "default", collection, nullptr, &error);
 
-    *ok = *ok && wasErrorFree(&error);
+    *ok = wasErrorFree(&error) && *ok;
 }
 
 QStringList SecretServiceClient::listCollections(bool *ok)
@@ -723,8 +723,8 @@ void SecretServiceClient::deleteCollection(const QString &collectionName, bool *
     m_openCollections.erase(collectionName);
     m_watchedCollections.remove(collectionName);
 
-    *ok = *ok && wasErrorFree(&error);
-    if (ok) {
+    *ok = wasErrorFree(&error) && *ok;
+    if (*ok) {
         Q_EMIT collectionDeleted(collectionName);
     }
 }
@@ -782,7 +782,7 @@ SecretServiceClient::readEntry(const QString &key, const SecretServiceClient::Ty
         if (secret_item_get_locked(item.get())) {
             secret_service_unlock_sync(m_service.get(), g_list_append(nullptr, item.get()), nullptr, nullptr, &error);
             *ok = wasErrorFree(&error);
-            if (!ok) {
+            if (!*ok) {
                 qCWarning(KWALLETD_LOG) << i18n("Unable to unlock item");
                 return data;
             }

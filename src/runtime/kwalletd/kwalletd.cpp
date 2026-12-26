@@ -259,7 +259,7 @@ QByteArray KWalletD::readBinary(const QString &key, const QString &folder, const
 {
     // Try first to read the base64 version, if fails, read the raw binary version as legacy fallback
     QByteArray ret = m_backend->readEntry(key, SecretServiceClient::Base64, folder, wallet, ok);
-    if (!ok || ret.isEmpty()) {
+    if (!*ok || ret.isEmpty()) {
         ret = m_backend->readEntry(key, SecretServiceClient::Binary, folder, wallet, ok);
     }
     return ret;
