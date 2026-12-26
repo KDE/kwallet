@@ -7,7 +7,7 @@
 #ifndef __TESTHELPERS_HPP__
 #define __TESTHELPERS_HPP__
 
-#include <../kwalletfreedesktopservice.h>
+#include "../kwalletfreedesktopservice.h"
 #include <QTest>
 #include <string>
 #include <tuple>
