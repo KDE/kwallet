@@ -4,21 +4,22 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008, 2009.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kwalletd\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-16 00:58+0000\n"
-"PO-Revision-Date: 2024-02-23 14:41+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-27 16:52+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 23.08.5\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -31,21 +32,17 @@ msgid "Your emails"
 msgstr "viesturs.zarins@mii.lu.lv, toms.trasuns@posteo.net"
 
 #: ksecretd/knewwalletdialog.cpp:51
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt>KDE has requested to create a new wallet named '<b>%1</b>'. This is "
-#| "used to store sensitive data in a secure fashion. Please choose the new "
-#| "wallet's type below or click cancel to deny the application's request.</"
-#| "qt>"
+#, kde-format
 msgid ""
 "<qt>KDE has requested to create a new wallet named '<b>%1</b>'. This is used "
 "to securely store sensitive data, such as account passwords. Choose the type "
 "of the new wallet below or click Cancel to deny the application's request.</"
 "qt>"
 msgstr ""
-"<qt>KDE pieprasīja jauna maka izveidi ar nosaukumu „<b>%1</b>“. Maka mērķis "
-"ir droši glabāt sensitīvu informāciju. Izvēlieties jaunā maka tipu vai "
-"spiediet uz atcelšanas pogas, lai noraidītu programmas pieprasījumu.</qt>"
+"<qt>KDE pieprasīja izveidot jaunu maku ar nosaukumu „<b>%1</b>“. To izmanto, "
+"lai droši glabātu sensitīvus datus, piemēram, kontu paroles. Zemāk "
+"izvēlieties jaunā maka tipu vai spiediet „Atcelt“, lai noraidītu lietotnes "
+"pieprasījumu.</qt>"
 
 #: ksecretd/knewwalletdialog.cpp:115 ksecretd/knewwalletdialog.cpp:122
 #: ksecretd/kwalletwizard.cpp:151 ksecretd/kwalletwizard.cpp:157
@@ -69,27 +66,30 @@ msgid ""
 "back and use Blowfish encryption instead, which only requires a password.</"
 "item></list>"
 msgstr ""
+"Netika atrasta neviena piemērota GPG šifrēšanas atslēga. Lai to izveidotu, "
+"izvēlieties kādu no šīm iespējām:<list><item>Instalējiet „Kleopatra“ un "
+"izveidojiet ar to jaunu atslēgu. Skatiet šos <link url='https://docs.kde.org/"
+"stable_kf6/en/kleopatra/kleopatra/functions-newkey.html'>norādījumus</link>."
+"</item><item>Atveriet termināli un ievadiet <command>gpg --full-gen-key</"
+"command>.</item><item>Atgriezieties un tā vietā izmantojiet „Blowfish“ "
+"šifrēšanu, kurai vajadzīga tikai parole.</item></list>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ksecretd/knewwalletdialoggpg.ui:17
-#, fuzzy, kde-format
-#| msgid "Please select the signing key from the list below:"
+#, kde-format
 msgid "Select the signing key from the list below:"
 msgstr "Zemāk esošajā sarakstā atlasiet parakstīšanas atslēgu:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ksecretd/knewwalletdialoggpg.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p><span style=\" font-weight:600;\">NOTE:</span> this "
-#| "list shows only &quot;ultimate-level&quot; trusted keys</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p><span style=\" font-weight:600;\">Note:</span> this "
 "list shows only &quot;ultimate-level&quot; trusted keys</p></body></html>"
 msgstr ""
-"<html><head/><body><p><span style=\" font-weight:600;\">PIEZĪME:</span> šajā "
-"sarakstā ir redzamas tikai &quot;augstākā līmeņa&quot; uzticamas atslēgas</"
-"p></body></html>"
+"<html><head/><body><p><span style=\" font-weight:600;\">Piezīme:</span> šajā "
+"sarakstā ir redzamas tikai „augstākā līmeņa“ uzticamas atslēgas</p></body></"
+"html>"
 
 #. i18n: ectx: property (text), widget (QTableWidget, listCertificates)
 #: ksecretd/knewwalletdialoggpg.ui:59
@@ -113,13 +113,13 @@ msgstr "Atslēgas ID"
 #: ksecretd/knewwalletdialoggpg.ui:77
 #, kde-format
 msgid "Refresh"
-msgstr ""
+msgstr "Atsvaidzināt"
 
 #. i18n: ectx: property (toolTip), widget (QPushButton, reloadCertificates)
 #: ksecretd/knewwalletdialoggpg.ui:80
 #, kde-format
 msgid "Refresh the list of GPG certificates."
-msgstr ""
+msgstr "Atsvaidzināt GPG sertifikātu sarakstu."
 
 #. i18n: ectx: property (comment), widget (KTitleWidget, ktitlewidget)
 #: ksecretd/knewwalletdialogintro.ui:17 ksecretd/kwalletwizardpageintro.ui:17
@@ -129,31 +129,25 @@ msgstr "KDE maka sistēma"
 
 #. i18n: ectx: property (text), widget (QLabel, labelIntro)
 #: ksecretd/knewwalletdialogintro.ui:30
-#, fuzzy, no-c-format, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The application '<span style=\" font-weight:600;\">"
-#| "%1</span>' has requested to open the KDE wallet. This is used to store "
-#| "sensitive data in a secure fashion. Please choose the new wallet's type "
-#| "below or click cancel to deny the application's request.</p></body></html>"
+#, no-c-format, kde-format
 msgid ""
 "<html><head/><body><p>The application '<span style=\" font-weight:600;\">%1</"
 "span>' has requested to open the KDE wallet. This is used to securely store "
 "sensitive data, such as account passwords. Choose the type of the new wallet "
 "below or click Cancel to deny the application's request.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Programma „<span style=\" font-weight:600;\">%1</"
-"span>“ pieprasīja atvērt KDE maku. Maka mērķis ir droši glabāt sensitīvu "
-"informāciju. Izvēlieties jaunā maka tipu vai spiediet uz atcelšanas pogas, "
-"lai noraidītu programmas pieprasījumu.</p></body></html>"
+"<html><head/><body><p>Lietotne „<span style=\" font-weight:600;\">%1</span>“ "
+"pieprasīja atvērt KDE maku. To izmanto, lai droši glabātu sensitīvus datus, "
+"piemēram, kontu paroles. Zemāk izvēlieties jaunā maka tipu vai spiediet "
+"„Atcelt“, lai noraidītu lietotnes pieprasījumu.</p></body></html>"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioBlowfish)
 #. i18n: ectx: property (text), widget (QRadioButton, _radioBlowfish)
 #: ksecretd/knewwalletdialogintro.ui:66
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:55
-#, fuzzy, kde-format
-#| msgid "Classic, blowfish encrypted file"
+#, kde-format
 msgid "Blowfish encryption"
-msgstr "Klasiska „Blowfish“ šifrēta datne"
+msgstr "„Blowfish“ šifrēšana"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/knewwalletdialogintro.ui:73
@@ -161,7 +155,7 @@ msgstr "Klasiska „Blowfish“ šifrēta datne"
 #, kde-format
 msgid ""
 "Password-protected, so it does not require the setup of encryption keys."
-msgstr ""
+msgstr "Aizsargāts ar paroli, tāpēc nav jāiestata šifrēšanas atslēgas."
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioGpg)
 #. i18n: ectx: property (text), widget (QRadioButton, _radioGpg)
@@ -169,13 +163,13 @@ msgstr ""
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:72
 #, kde-format
 msgid "GPG encryption"
-msgstr ""
+msgstr "GPG šifrēšana"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/knewwalletdialogintro.ui:90
 #, kde-format
 msgid "More secure, but requires the setup of GPG encryption keys."
-msgstr ""
+msgstr "Drošāka, taču jāiestata GPG šifrēšanas atslēgas."
 
 #: ksecretd/ksecretd.cpp:334
 #, kde-format
@@ -192,12 +186,12 @@ msgstr ""
 #: ksecretd/ksecretd.cpp:888 ksecretd/main.cpp:271 ksecretd/main.cpp:273
 #, kde-format
 msgid "KDE Wallet Service"
-msgstr "KDE maka serviss"
+msgstr "KDE maka pakalpojums"
 
 #: ksecretd/ksecretd.cpp:356
 #, kde-format
 msgid "An application has requested to open a wallet (%1)."
-msgstr "Programma pieprasa atvērt maku (%1)."
+msgstr "Lietotne pieprasa atvērt maku (%1)."
 
 #: ksecretd/ksecretd.cpp:357
 #, kde-format
@@ -213,8 +207,8 @@ msgid ""
 "<qt>Error opening the wallet '<b>%1</b>'. Please try again.<br />(Error code "
 "%2: %3)</qt>"
 msgstr ""
-"<qt>Kļūda, atverot maku „<b>%1</b>“. Mēģiniet vēlreiz. <br />(Kļūdas kods "
-"%2: %3)</qt>"
+"<qt>Kļūda, atverot maku „<b>%1</b>“. Mēģiniet vēlreiz.<br />(Kļūdas kods %2: "
+"%3)</qt>"
 
 #: ksecretd/ksecretd.cpp:420
 #, kde-format
@@ -225,7 +219,7 @@ msgid ""
 msgstr ""
 "KDE pieprasa atvērt maku. Maka mērķis ir droši glabāt sensitīvus datus. "
 "Ievadiet šī maka paroli vai spiediet uz atcelšanas pogas, lai noraidītu "
-"programmas pieprasījumu."
+"lietotnes pieprasījumu."
 
 #: ksecretd/ksecretd.cpp:425
 #, kde-format
@@ -246,18 +240,13 @@ msgid ""
 msgstr "Neizdodas atvērt maku. Maks ir jāatver, lai mainītu paroli."
 
 #: ksecretd/ksecretd.cpp:577
-#, fuzzy, kde-format
-#| msgid ""
-#| "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
-#| "<b>GPG</b> tools (such as <b>kleopatra</b>) to change the passphrase "
-#| "associated to that key.</qt>"
+#, kde-format
 msgid ""
 "<qt>The <b>%1</b> wallet is encrypted using GPG key <b>%2</b>. Please use "
 "<b>GPG</b> tools to change the passphrase associated to that key.</qt>"
 msgstr ""
 "<qt>Maks „<b>%1</b>“ ir šifrēts ar GPG atslēgu <b>%2</b>. Izmantojiet "
-"<b>GPG</b> rīkus (piemēram, „<b>kleopatra</b>“), lai mainītu ar šo atslēgu "
-"saistīto paroli.</qt>"
+"<b>GPG</b> rīkus, lai mainītu ar šo atslēgu saistīto paroles frāzi.</qt>"
 
 #: ksecretd/ksecretd.cpp:584
 #, kde-format
@@ -281,7 +270,7 @@ msgid ""
 "application may be misbehaving."
 msgstr ""
 "Konstatēti daudzkārtīgi mēģinājumi piekļūt makam. Iespējams, ka kāda no "
-"programmām darbojas neatbilstoši."
+"lietotnēm darbojas neatbilstoši."
 
 #: ksecretd/kwalletwizard.cpp:40
 #, kde-format
@@ -305,17 +294,7 @@ msgstr "Paroles nesakrīt."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2_3)
 #: ksecretd/kwalletwizardpageexplanation.ui:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The KDE Wallet system stores your data in a <span "
-#| "style=\" font-style:italic;\">wallet</span> file on your local hard disk. "
-#| "The data is only written in the encrypted form of your choice - blowfish "
-#| "algorithm with your password as the key or using a GPG encryption key. "
-#| "When a wallet is opened, the wallet manager application will launch and "
-#| "display an icon in the system tray. You can use this application to "
-#| "manage all of your wallets. It even permits you to drag wallets and "
-#| "wallet contents, allowing you to easily copy a wallet to a remote system."
-#| "</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>The KDE Wallet system stores your data in a <span "
 "style=\" font-style:italic;\">wallet</span> file on your local hard disk. "
@@ -326,25 +305,18 @@ msgid ""
 "permits you to drag-and-drop wallets and their contents, allowing you to "
 "easily copy a wallet to a remote system.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>KDE maka sistēma uzglabā jūsu datus<span style=\" font-"
-"style:italic;\">maka</span> datnē jūsu ierīces cietajā diskā. Šie dati tiek "
-"saglabāti tikai šifrētā veidā pēc jūsu izvēles — ar „Blowfish“ algoritmu ar "
-"paroli kā atslēgu vai ar GPG šifrēšanas atslēgu. Kad maks ir atvērts, maka "
-"pārvaldīšanas programma parādīs ikonu sistēmas ikonu joslā. Šo programmu "
-"varat lietot, lai pārvaldītu visus savus makus. Tā ļauj arī vilkt makus un "
-"maku saturu, lai to varētu viegli kopēt attālinātā sistēmā.</p></body></html>"
+"<html><head/><body><p>KDE maka sistēma glabā jūsu datus <span style=\" font-"
+"style:italic;\">maka</span> datnē jūsu lokālajā cietajā diskā. Dati tiek "
+"šifrēti ar jūsu izvēlēto metodi: ar „Blowfish“ algoritmu, izmantojot jūsu "
+"paroli kā atslēgu, vai ar GPG šifrēšanas atslēgu. Kad maks tiek atvērts, "
+"palaižas maku pārvaldnieks un parāda ikonu sistēmas ikonu joslā. Ar šo "
+"lietotni varat pārvaldīt visus savus makus. Tā ļauj arī vilkt un nomest "
+"makus un to saturu, lai maku varētu viegli kopēt uz attālu sistēmu.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label_3)
 #: ksecretd/kwalletwizardpagegpgkey.ui:24
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>The GPG-based wallet use a GPG encryption key to "
-#| "securely encrypt data on disk. The key must be available when decrypting "
-#| "is needed or your wallet will not be accessible. For example, if you "
-#| "choose a SmartCard-based encryption key, the GPG system will prompt you "
-#| "to enter it and its associated PIN when attempting to open the wallet. "
-#| "<span style=\" font-weight:600;\">NOTE:</span> this list contains only "
-#| "&quot;ultimate-level&quot; trusted keys.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>The GPG-based wallet uses a GPG encryption key to "
 "securely encrypt data on disk. The key must be available when the wallet is "
@@ -354,31 +326,23 @@ msgid ""
 "font-weight:600;\">Note:</span> this list contains only &quot;ultimate-"
 "level&quot; trusted keys.</p></body></html>"
 msgstr ""
-"<html><head/><body><p> GPG balstītais maks izmanto GPG šifrēšanas atslēgu, "
-"lai droši šifrētu datus diskā. Atslēgai ir jābūt pieejamai brīdī, kad maks "
-"ir jāatšifrē, jo pretējā gadījumā tam nevarēs piekļūt. Piemēram, ja "
-"izvēlaties viedkartē balstītu šifrēšanas atslēgu, GPG sistēma lūgs ievadīt "
-"ar to saistīto PIN kodu, kad būs nepieciešamība piekļūt makam. <span style="
-"\" font-weight:600;\">PIEZĪME:</span> šis saraksts satur tikai &quot;"
-"augstākā līmeņa&quot; uzticamas atslēgas.</p></body></html>"
+"<html><head/><body><p>GPG balstītais maks izmanto GPG šifrēšanas atslēgu, "
+"lai droši šifrētu datus diskā. Atslēgai ir jābūt pieejamai, kad maks tiek "
+"atšifrēts, citādi makam nevarēs piekļūt. Piemēram, ja izvēlaties viedkartē "
+"balstītu šifrēšanas atslēgu, mēģinot atvērt maku, jums lūgs to ievietot un "
+"ievadīt ar to saistīto PIN kodu. <span style=\" font-weight:600;\">Piezīme:</"
+"span> šajā sarakstā ir tikai „augstākā līmeņa“ uzticamas atslēgas.</p></"
+"body></html>"
 
 #. i18n: ectx: property (text), widget (QLabel, label)
 #: ksecretd/kwalletwizardpagegpgkey.ui:42
-#, fuzzy, kde-format
-#| msgid "Select encryption GPG key:"
+#, kde-format
 msgid "Select GPG encryption key:"
-msgstr "Atlasiet GPG atslēgu šifrēšanai:"
+msgstr "Atlasiet GPG šifrēšanas atslēgu:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: ksecretd/kwalletwizardpagegpgkey.ui:81
-#, fuzzy, kde-format
-#| msgid ""
-#| "Unable to locate at least one <b>encrypting GPG key</b>. KDE Wallet needs "
-#| "such <b>encrypting key</b> to securely store passwords or other sensitive "
-#| "data on disk. If you still want to setup a GPG-based wallet, then cancel "
-#| "this wizard, set-up an <b>encrypting GPG key</b>, then retry this "
-#| "assistant. Otherwise, you may still click back, then choose a classic, "
-#| "blowfish encrypted file format on the previous page."
+#, kde-format
 msgid ""
 "Unable to locate at least one GPG encryption key. KDE Wallet needs a GPG "
 "encryption key to securely store passwords or other sensitive data on disk. "
@@ -387,44 +351,37 @@ msgid ""
 "previous page and select Blowfish encryption, which does not require an "
 "encryption key."
 msgstr ""
-"Neizdodas atrast vismaz vienu <b>GPG atslēgu šifrēšanai</b>. KDE makam ir "
-"nepieciešama šāda <b>šifrēšanas atslēga</b>, lai diskā droši glabātu paroles "
-"vai citu sensitīvu informāciju. Ja joprojām vēlaties izveidot GPG balstītu "
-"maku, atceliet šo vedni, sagatavojiet <b>GPG šifrēšanas atslēgu</b> un "
-"atkārtoti palaidiet šo asistentu. Pretējā gadījumā joprojām varat  iet "
-"atpakaļ un iepriekšējā lapā izvēlēties klasisku „Blowfish“ šifrēšanas datnes "
-"formātu."
+"Neizdodas atrast nevienu GPG šifrēšanas atslēgu. KDE makam ir vajadzīga GPG "
+"šifrēšanas atslēga, lai diskā droši glabātu paroles vai citus sensitīvus "
+"datus. Ja tomēr vēlaties iestatīt GPG balstītu maku, aizveriet šo vedni, "
+"izveidojiet šifrēšanas atslēgu un atgriezieties šajā vednī. Citādi varat "
+"atgriezties iepriekšējā lapā un izvēlēties „Blowfish“ šifrēšanu, kurai "
+"šifrēšanas atslēga nav vajadzīga."
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: ksecretd/kwalletwizardpageintro.ui:30
-#, fuzzy, kde-format
-#| msgid ""
-#| "Welcome to KWallet, the KDE Wallet System.  KWallet allows you to store "
-#| "your passwords and other personal information on disk in an encrypted "
-#| "file, preventing others from viewing the information.  This wizard will "
-#| "tell you about KWallet and help you configure it for the first time."
+#, kde-format
 msgid ""
 "Welcome to KWallet, the KDE Wallet System. KWallet allows you to store your "
 "passwords and other sensitive information on disk in an encrypted file, "
 "preventing unauthorized access. This wizard will help you set up KWallet for "
 "the first time."
 msgstr ""
-"Sveicināti „KWallet“ — KDE maka sistēmā. „KWallet“ ļauj jums saglabāt jūsu "
-"paroles un citu personīgo informāciju šifrētā datnē uz diska, neļaujot "
-"citiem piekļūt šai informācijai. Šis vednis jums pastāstīs par „KWallet“ un "
-"palīdzēs to sagatavot lietošanai."
+"Sveicināti „KWallet“ — KDE maka sistēmā. „KWallet“ ļauj glabāt jūsu paroles "
+"un citu sensitīvu informāciju diskā šifrētā datnē, novēršot nesankcionētu "
+"piekļuvi. Šis vednis palīdzēs jums pirmo reizi iestatīt „KWallet“."
 
 #. i18n: ectx: property (text), widget (QRadioButton, _basic)
 #: ksecretd/kwalletwizardpageintro.ui:69
 #, kde-format
 msgid "&Basic setup (recommended)"
-msgstr "&Vienkārša sagatavošana (rekomendēta)"
+msgstr "&Vienkārša iestatīšana (ieteicama)"
 
 #. i18n: ectx: property (text), widget (QRadioButton, _advanced)
 #: ksecretd/kwalletwizardpageintro.ui:79
 #, kde-format
 msgid "&Advanced setup"
-msgstr "&Paplašināta sagatavošana"
+msgstr "&Papildu iestatīšana"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
 #: ksecretd/kwalletwizardpageoptions.ui:16
@@ -434,6 +391,9 @@ msgid ""
 "default settings work for most users, you can modify them if needed. "
 "Additional adjustments can be made on the KWallet settings page."
 msgstr ""
+"„KWallet“ ļauj pielāgot jūsu personīgo datu drošību. Noklusējuma iestatījumi "
+"der lielākajai daļai lietotāju, bet vajadzības gadījumā tos varat mainīt. "
+"Papildu pielāgojumus var veikt „KWallet“ iestatījumu lapā."
 
 #. i18n: ectx: property (text), widget (QCheckBox, _closeIdle)
 #: ksecretd/kwalletwizardpageoptions.ui:48
@@ -449,33 +409,24 @@ msgstr "Glabāt tīkla un lokālās paroles atsevišķās datnēs"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: ksecretd/kwalletwizardpagepassword.ui:16
-#, fuzzy, kde-format
-#| msgid ""
-#| "Various applications may attempt to use the KDE wallet to store passwords "
-#| "or other information such as web form data and cookies.  If you would "
-#| "like these applications to use the wallet, you must enable it now and "
-#| "choose a password.  The password you choose <i>cannot</i> be recovered if "
-#| "it is lost, and will allow anyone who knows it to obtain all the "
-#| "information contained in the wallet."
+#, kde-format
 msgid ""
 "Various applications may request access to the KDE wallet to store "
 "passwords, web form data, or cookies. To allow this, enable the wallet and "
 "set a password. Note that the password <i>cannot</i> be recovered if lost "
 "and grants full access to all information stored in the wallet."
 msgstr ""
-"Dažādas programmas var mēģināt izmantot KDE maku lai glabātu paroles vai "
-"citus datus, piemēram, tīmekļa formu datus un sīkdatnes. Ja vēlaties atļaut "
-"šīm programmām lietot maku, jums tas tagad  jāieslēdz un jāizvēlas parole. "
-"Jūsu izvēlēto paroli <i>nebūs</i> iespējams atgūt pazaudēšanas gadījumā un "
-"tā ļaus ikvienam kas to zin iegūt visu makā esošo informāciju."
+"Dažādas lietotnes var pieprasīt piekļuvi KDE makam, lai glabātu paroles, "
+"tīmekļa veidlapu datus vai sīkdatnes. Lai to atļautu, ieslēdziet maku un "
+"iestatiet paroli. Ņemiet vērā, ka pazaudētu paroli <i>nevar</i> atgūt un ka "
+"tā dod pilnu piekļuvi visai makā glabātajai informācijai."
 
 #. i18n: ectx: property (text), widget (QCheckBox, _useWallet)
 #: ksecretd/kwalletwizardpagepassword.ui:29
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:30
-#, fuzzy, kde-format
-#| msgid "Yes, I wish to use the KDE wallet to store my personal information."
+#, kde-format
 msgid "Use the KDE wallet to store sensitive information"
-msgstr "Jā, vēlos izmantot KDE maku personīgās informācijas glabāšanai."
+msgstr "Izmantot KDE maku sensitīvas informācijas glabāšanai"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
 #: ksecretd/kwalletwizardpagepassword.ui:88
@@ -493,17 +444,7 @@ msgstr "Paroles pārbaude:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel3)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:17
-#, fuzzy, kde-format
-#| msgid ""
-#| "<html><head/><body><p>Various applications may attempt to use the KDE "
-#| "wallet to store passwords or other information such as web form data and "
-#| "cookies. If you would like these applications to use the wallet, you must "
-#| "enable it now and choose method for its encryption.</p><p>GPG method is "
-#| "more secure, but you must have configured at least one encrypting key on "
-#| "your system.</p><p>If you choose the classic format, be warned that the "
-#| "password you choose <span style=\" font-style:italic;\">cannot</span> be "
-#| "recovered if it is lost, and will allow anyone who knows it to obtain all "
-#| "the information contained in the wallet.</p></body></html>"
+#, kde-format
 msgid ""
 "<html><head/><body><p>Various applications may request access to the KDE "
 "wallet to store passwords, web form data, or cookies. To allow this, enable "
@@ -513,33 +454,30 @@ msgid ""
 "style=\" font-style:italic;\">cannot</span> be recovered if lost and grants "
 "full access to all information stored in the wallet.</p></body></html>"
 msgstr ""
-"<html><head/><body><p>Dažādas programmas var mēģināt izmantot KDE maku, lai "
-"glabātu paroles vai citus datus, piemēram, tīmekļa formu datus un sīkdatnes. "
-"Ja vēlaties atļaut lai šīm programmām lietot maku, jums tas ir jāieslēdz un "
-"jāizvēlas tā šifrēšanas metode.</p><p>GPG metode ir drošāka, tomēr sistēmā "
-"ir jābūt konfigurētai vismaz vienai šifrēšanas atslēgai.</p><p>Ja "
-"izvēlēsities klasisko formātu, ievērojiet, ka izvēlēto paroli nozaudēšanas "
-"gadījumā <span style=\" font-style:italic;\">nevarēsiet</span> atgūt, kā arī "
-"visas personas, kas to zinās, varēs piekļūt maka saturam.</p></body></html>"
+"<html><head/><body><p>Dažādas lietotnes var pieprasīt piekļuvi KDE makam, "
+"lai glabātu paroles, tīmekļa veidlapu datus vai sīkdatnes. Lai to atļautu, "
+"ieslēdziet maku un izvēlieties šifrēšanas metodi. </p><p>GPG šifrēšana ir "
+"drošāka, taču sistēmā ir jābūt iestatītai vismaz vienai šifrēšanas atslēgai."
+"</p><p>Ja izvēlaties klasisko formātu, ņemiet vērā, ka pazaudētu paroli "
+"<span style=\" font-style:italic;\">nevar</span> atgūt un ka tā dod pilnu "
+"piekļuvi visai makā glabātajai informācijai.</p></body></html>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, _groupBox)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:46
-#, fuzzy, kde-format
-#| msgid "Decryption error."
+#, kde-format
 msgid "Encryption type"
-msgstr "Atšifrēšanas kļūda."
+msgstr "Šifrēšanas tips"
 
 #. i18n: ectx: property (text), widget (QLabel)
 #: ksecretd/kwalletwizardpagepasswordgpg.ui:82
 #, kde-format
 msgid "More secure but requires the setup of GPG encryption keys."
-msgstr ""
+msgstr "Drošāka, taču jāiestata GPG šifrēšanas atslēgas."
 
 #: ksecretd/main.cpp:275
-#, fuzzy, kde-format
-#| msgid "(C) 2002-2013, The KDE Developers"
+#, kde-format
 msgid "(C) 2002-2025, The KDE Developers"
-msgstr "(C) 2002–2013, KDE izstrādātāji"
+msgstr "(C) 2002–2025, KDE izstrādātāji"
 
 #: ksecretd/main.cpp:276
 #, kde-format
@@ -640,7 +578,7 @@ msgid ""
 "<qt>Error when attempting to initialize OpenPGP while attempting to open the "
 "wallet <b>%1</b>. Please fix your system configuration, then try again.</qt>"
 msgstr ""
-"<qt>Kļūda, mēģinot inicializēt „OpenPGP“ un atverot maku <b>%1</b> . "
+"<qt>Kļūda, mēģinot inicializēt „OpenPGP“ un atverot maku <b>%1</b>. "
 "Salabojiet sistēmas konfigurāciju un mēģiniet vēlreiz.</qt>"
 
 #: kwalletbackend/backendpersisthandler.cpp:535
@@ -655,9 +593,9 @@ msgid ""
 "you're using a SmartCard, please ensure it's inserted then try again."
 "<br><br>GPG error was <b>%2</b></qt>"
 msgstr ""
-"<qt>Kļūda, mēģinot atšifrēt maku <b>%1</b> ar GPG. Ja izmantojot viedkarti, "
-"pārliecinieties, ka tā ir ievietota un mēģiniet vēlreiz.<br><br>GPG kļūda ir "
-"<b>%2</b></qt>"
+"<qt>Kļūda, mēģinot atšifrēt maku <b>%1</b> ar GPG. Ja izmantojat viedkarti, "
+"pārliecinieties, ka tā ir ievietota, un mēģiniet vēlreiz.<br><br>GPG kļūda "
+"ir <b>%2</b></qt>"
 
 #: kwalletbackend/backendpersisthandler.cpp:544
 #, kde-format
@@ -734,90 +672,88 @@ msgstr ""
 #: kwalletd/kwalletd.cpp:103
 #, kde-format
 msgid "Migrating the wallet \"%1\". Please provide the password to unlock."
-msgstr ""
+msgstr "Migrē maku „%1“. Ievadiet paroli, lai to atslēgtu."
 
 #: kwalletd/main.cpp:31
-#, fuzzy, kde-format
-#| msgid "KWallet"
+#, kde-format
 msgid "kwalletd"
-msgstr "KWallet"
+msgstr "kwalletd"
 
 #: kwalletd/main.cpp:33
 #, kde-format
 msgid "A KWallet compatibility service, wrapping upon Secret Service"
-msgstr ""
+msgstr "„KWallet“ saderības pakalpojums, kas darbojas virs „Secret Service“"
 
 #: kwalletd/main.cpp:35
-#, fuzzy, kde-format
-#| msgid "(C) 2002-2013, The KDE Developers"
+#, kde-format
 msgid "(C) 2025, The KDE Developers"
-msgstr "(C) 2002–2013, KDE izstrādātāji"
+msgstr "(C) 2025, KDE izstrādātāji"
 
 #: kwalletd/main.cpp:37
 #, kde-format
 msgid "Marco Martin"
-msgstr ""
+msgstr "Marco Martin"
 
 #: kwalletd/main.cpp:37
 #, kde-format
 msgid "Author"
-msgstr ""
+msgstr "Autors"
 
 #: kwalletd/secretserviceclient.cpp:262
 #, kde-format
 msgid "Item not found"
-msgstr ""
+msgstr "Vienums nav atrasts"
 
 #: kwalletd/secretserviceclient.cpp:282
 #, kde-format
 msgid "Could not connect to Secret Service"
-msgstr ""
+msgstr "Neizdevās savienoties ar „Secret Service“"
 
 #: kwalletd/secretserviceclient.cpp:482
 #, kde-format
 msgid "Unable to unlock collectionName %1"
-msgstr ""
+msgstr "Neizdodas atslēgt kolekciju %1"
 
 #: kwalletd/secretserviceclient.cpp:575
 #, kde-format
 msgid "No collections"
-msgstr ""
+msgstr "Nav kolekciju"
 
 #: kwalletd/secretserviceclient.cpp:612 kwalletd/secretserviceclient.cpp:659
 #: kwalletd/secretserviceclient.cpp:762
 #, kde-format
 msgid "No entries"
-msgstr ""
+msgstr "Nav ierakstu"
 
 #: kwalletd/secretserviceclient.cpp:677
 #, kde-format
 msgid "Entry not found, key: %1, folder: %2"
-msgstr ""
+msgstr "Ieraksts nav atrasts, atslēga: %1, mape: %2"
 
 #: kwalletd/secretserviceclient.cpp:786
 #, kde-format
 msgid "Unable to unlock item"
-msgstr ""
+msgstr "Neizdodas atslēgt vienumu"
 
 #: kwalletd/secretserviceclient.cpp:829 kwalletd/secretserviceclient.cpp:947
 #, kde-format
 msgid "Entry to rename not found"
-msgstr ""
+msgstr "Pārdēvējamais ieraksts nav atrasts"
 
 #: kwalletd/secretserviceclient.cpp:836
 #, kde-format
 msgid "Entry named %1 in folder %2 and wallet %3 already exists."
-msgstr ""
+msgstr "Ieraksts ar nosaukumu %1 mapē %2 un makā %3 jau pastāv."
 
 #: kwalletd/secretserviceclient.cpp:851 kwalletd/secretserviceclient.cpp:866
 #, kde-format
 msgid "Entry to rename incomplete"
-msgstr ""
+msgstr "Pārdēvējamais ieraksts nav pilnīgs"
 
 #: kwalletd/secretserviceclient.cpp:911
 #, kde-format
 msgid "Failed to create SecretValue"
-msgstr ""
+msgstr "Neizdevās izveidot „SecretValue“"
 
 #~ msgid ""
 #~ "Seems that your system has no keys suitable for encryption. Please set-up "
@@ -913,7 +849,6 @@ msgstr ""
 #~ "</qt>"
 
 #, fuzzy
-#~| msgid "KDE Wallet Service"
 #~ msgid "KDE Wallet Migration Agent"
 #~ msgstr "KDE maka serviss"
 
@@ -928,7 +863,6 @@ msgstr ""
 #~ msgstr "Izv&eidot"
 
 #, fuzzy
-#~| msgid "(C) 2002-2008 George Staikos, Michael Leupold, Thiago Maceira"
 #~ msgid ""
 #~ "(C) 2002-2008 George Staikos, Michael Leupold, Thiago Maceira, Valentin "
 #~ "Rusu"
