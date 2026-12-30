@@ -64,8 +64,8 @@ msgid ""
 "write secrets to the given <entry>. The values are read from the standard "
 "input. IMPORTANT: previous wallet entry value will be overwritten!"
 msgstr ""
-"berilgan <entry> ga maxfiy maʼlumotlarni yozadi. QIYMATLAR STANDART KIRIŞDAN "
-"ÖQILADI."
+"berilgan <entry> ga maxfiy maʼlumotlarni yozadi. Qiymatlar standart kirişdan "
+"öqiladi. MUHIM: avvalgi hamyon yozuvi qiymati ustiga yoziladi!"
 
 #: main.cpp:36
 #, kde-format
